@@ -1,0 +1,5003 @@
+{
+ "kind": "daily",
+ "id": "2026-12-15",
+ "date": "2026-12-15",
+ "generated_at": "2026-12-15T03:57:37Z",
+ "scope": [
+  "cs.LG",
+  "cs.AI",
+  "cs.CL",
+  "cs.CV",
+  "stat.ML",
+  "cs.RO",
+  "cs.IR",
+  "cs.NE",
+  "cs.MA"
+ ],
+ "models": {
+  "root": "deepseek-v4-pro",
+  "sub": "deepseek-flash"
+ },
+ "announcement": {
+  "datestamp": "2026-12-15",
+  "papers": 372
+ },
+ "paper_ids": [
+  "2612.19047",
+  "2612.19048",
+  "2612.19049",
+  "2612.19050",
+  "2612.19051",
+  "2612.19053",
+  "2612.19055",
+  "2612.19056",
+  "2612.19057",
+  "2612.19059",
+  "2612.19065",
+  "2612.19066",
+  "2612.19067",
+  "2612.19068",
+  "2612.19069",
+  "2612.19070",
+  "2612.19075",
+  "2612.19079",
+  "2612.19084",
+  "2612.19085",
+  "2612.19087",
+  "2612.19088",
+  "2612.19091",
+  "2612.19098",
+  "2612.19100",
+  "2612.19103",
+  "2612.19105",
+  "2612.19106",
+  "2612.19108",
+  "2612.19110",
+  "2612.19114",
+  "2612.19115",
+  "2612.19124",
+  "2612.19125",
+  "2612.19127",
+  "2612.19128",
+  "2612.19129",
+  "2612.19130",
+  "2612.19131",
+  "2612.19132",
+  "2612.19134",
+  "2612.19135",
+  "2612.19138",
+  "2612.19140",
+  "2612.19141",
+  "2612.19142",
+  "2612.19143",
+  "2612.19145",
+  "2612.19146",
+  "2612.19150",
+  "2612.19151",
+  "2612.19152",
+  "2612.19153",
+  "2612.19154",
+  "2612.19155",
+  "2612.19157",
+  "2612.19160",
+  "2612.19163",
+  "2612.19165",
+  "2612.19168",
+  "2612.19169",
+  "2612.19171",
+  "2612.19173",
+  "2612.19174",
+  "2612.19176",
+  "2612.19178",
+  "2612.19179",
+  "2612.19180",
+  "2612.19181",
+  "2612.19185",
+  "2612.19188",
+  "2612.19189",
+  "2612.19190",
+  "2612.19192",
+  "2612.19193",
+  "2612.19194",
+  "2612.19197",
+  "2612.19199",
+  "2612.19200",
+  "2612.19202",
+  "2612.19203",
+  "2612.19204",
+  "2612.19206",
+  "2612.19209",
+  "2612.19212",
+  "2612.19213",
+  "2612.19214",
+  "2612.19215",
+  "2612.19216",
+  "2612.19218",
+  "2612.19220",
+  "2612.19221",
+  "2612.19223",
+  "2612.19224",
+  "2612.19225",
+  "2612.19226",
+  "2612.19228",
+  "2612.19229",
+  "2612.19230",
+  "2612.19231",
+  "2612.19232",
+  "2612.19233",
+  "2612.19234",
+  "2612.19235",
+  "2612.19236",
+  "2612.19271",
+  "2612.19275",
+  "2612.19276",
+  "2612.19277",
+  "2612.19281",
+  "2612.19293",
+  "2612.19294",
+  "2612.19296",
+  "2612.19299",
+  "2612.19300",
+  "2612.19301",
+  "2612.19302",
+  "2612.19303",
+  "2612.19307",
+  "2612.19309",
+  "2612.19310",
+  "2612.19311",
+  "2612.19313",
+  "2612.19314",
+  "2612.19323",
+  "2612.19325",
+  "2612.19328",
+  "2612.19332",
+  "2612.19334",
+  "2612.19335",
+  "2612.19337",
+  "2612.19342",
+  "2612.19345",
+  "2612.19348",
+  "2612.19352",
+  "2612.19355",
+  "2612.19362",
+  "2612.19363",
+  "2612.19364",
+  "2612.19368",
+  "2612.19370",
+  "2612.19374",
+  "2612.19378",
+  "2612.19380",
+  "2612.19381",
+  "2612.19383",
+  "2612.19386",
+  "2612.19398",
+  "2612.19399",
+  "2612.19402",
+  "2612.19403",
+  "2612.19405",
+  "2612.19407",
+  "2612.19408",
+  "2612.19410",
+  "2612.19411",
+  "2612.19412",
+  "2612.19414",
+  "2612.19415",
+  "2612.19419",
+  "2612.19421",
+  "2612.19422",
+  "2612.19424",
+  "2612.19425",
+  "2612.19432",
+  "2612.19433",
+  "2612.19434",
+  "2612.19439",
+  "2612.19445",
+  "2612.19448",
+  "2612.19456",
+  "2612.19458",
+  "2612.19468",
+  "2612.19470",
+  "2612.19471",
+  "2612.19473",
+  "2612.19475",
+  "2612.19481",
+  "2612.19482",
+  "2612.19487",
+  "2612.19495",
+  "2612.19497",
+  "2612.19499",
+  "2612.19505",
+  "2612.19506",
+  "2612.19509",
+  "2612.19511",
+  "2612.19513",
+  "2612.19514",
+  "2612.19516",
+  "2612.19518",
+  "2612.19520",
+  "2612.19522",
+  "2612.19523",
+  "2612.19524",
+  "2612.19525",
+  "2612.19529",
+  "2612.19530",
+  "2612.19531",
+  "2612.19535",
+  "2612.19543",
+  "2612.19545",
+  "2612.19549",
+  "2612.19550",
+  "2612.19552",
+  "2612.19553",
+  "2612.19554",
+  "2612.19555",
+  "2612.19557",
+  "2612.19560",
+  "2612.19564",
+  "2612.19565",
+  "2612.19566",
+  "2612.19569",
+  "2612.19570",
+  "2612.19573",
+  "2612.19575",
+  "2612.19580",
+  "2612.19583",
+  "2612.19585",
+  "2612.19586",
+  "2612.19588",
+  "2612.19590",
+  "2612.19599",
+  "2612.19606",
+  "2612.19608",
+  "2612.19610",
+  "2612.19612",
+  "2612.19615",
+  "2612.19621",
+  "2612.19624",
+  "2612.19625",
+  "2612.19627",
+  "2612.19628",
+  "2612.19629",
+  "2612.19630",
+  "2612.19633",
+  "2612.19635",
+  "2612.19636",
+  "2612.19637",
+  "2612.19641",
+  "2612.19642",
+  "2612.19644",
+  "2612.19646",
+  "2612.19647",
+  "2612.19650",
+  "2612.19652",
+  "2612.19654",
+  "2612.19655",
+  "2612.19656",
+  "2612.19659",
+  "2612.19664",
+  "2612.19665",
+  "2612.19667",
+  "2612.19669",
+  "2612.19674",
+  "2612.19677",
+  "2612.19679",
+  "2612.19683",
+  "2612.19684",
+  "2612.19685",
+  "2612.19690",
+  "2612.19693",
+  "2612.19694",
+  "2612.19701",
+  "2612.19702",
+  "2612.19703",
+  "2612.19709",
+  "2612.19711",
+  "2612.19713",
+  "2612.19714",
+  "2612.19715",
+  "2612.19716",
+  "2612.19717",
+  "2612.19718",
+  "2612.19719",
+  "2612.19722",
+  "2612.19725",
+  "2612.19727",
+  "2612.19728",
+  "2612.19729",
+  "2612.19731",
+  "2612.19732",
+  "2612.19733",
+  "2612.19734",
+  "2612.19736",
+  "2612.19737",
+  "2612.19738",
+  "2612.19742",
+  "2612.19747",
+  "2612.19749",
+  "2612.19752",
+  "2612.19753",
+  "2612.19754",
+  "2612.19756",
+  "2612.19757",
+  "2612.19758",
+  "2612.19760",
+  "2612.19762",
+  "2612.19764",
+  "2612.19766",
+  "2612.19774",
+  "2612.19776",
+  "2612.19778",
+  "2612.19785",
+  "2612.19790",
+  "2612.19794",
+  "2612.19797",
+  "2612.19798",
+  "2612.19799",
+  "2612.19805",
+  "2612.19806",
+  "2612.19814",
+  "2612.19815",
+  "2612.19817",
+  "2612.19818",
+  "2612.19824",
+  "2612.19826",
+  "2612.19828",
+  "2612.19830",
+  "2612.19841",
+  "2612.19845",
+  "2612.19850",
+  "2612.19852",
+  "2612.19853",
+  "2612.19854",
+  "2612.19860",
+  "2612.19862",
+  "2612.19864",
+  "2612.19865",
+  "2612.19867",
+  "2612.19868",
+  "2612.19869",
+  "2612.19870",
+  "2612.19876",
+  "2612.19880",
+  "2612.19882",
+  "2612.19886",
+  "2612.19887",
+  "2612.19892",
+  "2612.19893",
+  "2612.19896",
+  "2612.19899",
+  "2612.19902",
+  "2612.19903",
+  "2612.19907",
+  "2612.19910",
+  "2612.19911",
+  "2612.19912",
+  "2612.19916",
+  "2612.19919",
+  "2612.19920",
+  "2612.19921",
+  "2612.19935",
+  "2612.19937",
+  "2612.19938",
+  "2612.19939",
+  "2612.19943",
+  "2612.19947",
+  "2612.19948",
+  "2612.19949",
+  "2612.19950",
+  "2612.19952",
+  "2612.19953",
+  "2612.19954",
+  "2612.19956",
+  "2612.19959",
+  "2612.19966",
+  "2612.19969",
+  "2612.19971",
+  "2612.20022",
+  "2612.20031"
+ ],
+ "sources": {
+  "hf": [
+   {
+    "date": "2026-12-14",
+    "status": 200,
+    "sha": "de8fd2acc46ad82fb0b01b737e5f50e1c85f95cfea6fb8ec3fb20bc4e94a2823",
+    "n": 48
+   },
+   {
+    "date": "2026-12-15",
+    "status": 200,
+    "sha": "ae2f395be705ef43aac97254fd6c2ad3914ecc2d967c12d5a839bff259f4677d",
+    "n": 4
+   }
+  ],
+  "news": [
+   {
+    "name": "OpenAI",
+    "url": "https://openai.com/news/rss.xml",
+    "kind": "feed",
+    "status": 200,
+    "error": "",
+    "sha": "4cb485cd9c46f0fcf1fc4b066381d8fb6d30e4b91023ddbcefe7d5ac34039ecb",
+    "items": 1466,
+    "in_window": 4
+   },
+   {
+    "name": "Google DeepMind",
+    "url": "https://deepmind.google/blog/rss.xml",
+    "kind": "feed",
+    "status": 200,
+    "error": "",
+    "sha": "1076d34e962ee34cdf24451307479e6c491b5f3ecc9c1fea94005d3e4d8e2a90",
+    "items": 100,
+    "in_window": 0
+   },
+   {
+    "name": "Google Research",
+    "url": "https://research.google/blog/rss/",
+    "kind": "feed",
+    "status": 200,
+    "error": "",
+    "sha": "f838a28a12bc7e67aeb7a55c01380ff451ec69680396b98984755bb8ff9e23f3",
+    "items": 100,
+    "in_window": 0
+   },
+   {
+    "name": "Google AI",
+    "url": "https://blog.google/technology/ai/rss/",
+    "kind": "feed",
+    "status": 200,
+    "error": "",
+    "sha": "cbc11ca70c83b074da34a29acdb039320c7a55f87840a48a31e8324fbb9373c8",
+    "items": 20,
+    "in_window": 0
+   },
+   {
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com/news",
+    "kind": "page",
+    "status": 200,
+    "error": "",
+    "sha": "b655a90b3bf7f7d71522df43a473c5fd0a44b5ca2a04cf4955dfea9e9014004b",
+    "items": 20,
+    "in_window": 0
+   },
+   {
+    "name": "Meta AI",
+    "url": "https://ai.meta.com/blog/",
+    "kind": "page",
+    "status": 200,
+    "error": "",
+    "sha": "6e714dd97bc48916754f5e69da743ecb2abbdee77d3cc8b346ac1fb9ce888b21",
+    "items": 10,
+    "in_window": 0
+   },
+   {
+    "name": "Microsoft Research",
+    "url": "https://www.microsoft.com/en-us/research/feed/",
+    "kind": "feed",
+    "status": 200,
+    "error": "",
+    "sha": "b33276f121037fc86658a80f67d2c07675f6eb404802c8982b26afe88b5595b1",
+    "items": 10,
+    "in_window": 1
+   },
+   {
+    "name": "NVIDIA",
+    "url": "https://blogs.nvidia.com/feed/",
+    "kind": "feed",
+    "status": 200,
+    "error": "",
+    "sha": "7509cf9cc32fcb0b7a5b21f20eb25d3b6dd86d64934296ef0539109a26267a94",
+    "items": 18,
+    "in_window": 1
+   },
+   {
+    "name": "NVIDIA Developer",
+    "url": "https://developer.nvidia.com/blog/feed",
+    "kind": "feed",
+    "status": 200,
+    "error": "",
+    "sha": "d27f8822f3c09783d765c6fae494b98817833170d9215857c3f11c34d6219ff3",
+    "items": 100,
+    "in_window": 2
+   },
+   {
+    "name": "Hugging Face",
+    "url": "https://huggingface.co/blog/feed.xml",
+    "kind": "feed",
+    "status": 200,
+    "error": "",
+    "sha": "80ad577aa6bcac2d46eb84ed0551760ba33e89008b37b1da4d140d38fec49a88",
+    "items": 937,
+    "in_window": 1
+   },
+   {
+    "name": "Apple Machine Learning Research",
+    "url": "https://machinelearning.apple.com/rss.xml",
+    "kind": "feed",
+    "status": 200,
+    "error": "",
+    "sha": "9ceddae08c98c0b9371dc159631f58ecaba144a97718f6b31cb163188466998f",
+    "items": 10,
+    "in_window": 0
+   },
+   {
+    "name": "AWS Machine Learning",
+    "url": "https://aws.amazon.com/blogs/machine-learning/feed/",
+    "kind": "feed",
+    "status": 200,
+    "error": "",
+    "sha": "f451d912884c626342563055c01e32d8aeda19aabbf2e7fbc3f145c1c1995302",
+    "items": 20,
+    "in_window": 2
+   },
+   {
+    "name": "BAIR",
+    "url": "https://bair.berkeley.edu/blog/feed.xml",
+    "kind": "feed",
+    "status": 200,
+    "error": "",
+    "sha": "da266a42a6842c12047f8bbbb49979734239058b6780ed1acb4aedf688099268",
+    "items": 10,
+    "in_window": 2
+   },
+   {
+    "name": "AINews (smol.ai)",
+    "url": "https://news.smol.ai/rss.xml",
+    "kind": "feed",
+    "status": 200,
+    "error": "",
+    "sha": "0b0025b703f93bef5c6e24572afe0bc3a81283ee79c00dcfe461b91addbb690b",
+    "items": 716,
+    "in_window": 0
+   }
+  ],
+  "news_window": [
+   "2026-12-14T00:00:00Z",
+   "2026-12-15T00:00:00Z"
+  ]
+ },
+ "daily_4w": {
+  "2026-11-17": 1210,
+  "2026-11-18": 637,
+  "2026-11-19": 651,
+  "2026-11-20": 671,
+  "2026-11-23": 536,
+  "2026-11-24": 1351,
+  "2026-11-25": 803,
+  "2026-11-26": 754,
+  "2026-11-27": 0,
+  "2026-11-30": 1446,
+  "2026-12-01": 1613,
+  "2026-12-02": 993,
+  "2026-12-03": 722,
+  "2026-12-04": 792,
+  "2026-12-07": 632,
+  "2026-12-08": 1625,
+  "2026-12-09": 790,
+  "2026-12-10": 707,
+  "2026-12-11": 686,
+  "2026-12-14": 676
+ },
+ "rlm": {
+  "trajectory_sha": "b45de14023ca33a76a19c76d0fa8ef9bf56399702e187d14c04d9ce6fdd692e3",
+  "iterations": 5,
+  "sub_calls": 8
+ },
+ "keywords": {
+  "rule": "Counts are papers whose title or abstract contains one of the keyword's phrases (porter-stemmed, as the theme trends); the baseline is the papers in scope first submitted in the 12 weeks before the issue, its own papers excluded. new: fewer than 5 baseline papers; rising: at least 5 papers and a rate at least 1.5 times the baseline rate; hot: at least 15 papers (and 1% of the issue) at a rate at least 0.67 times the baseline rate; steady: otherwise.",
+  "score": "log2(1 + n) · log2(1 + (n + 3) / (E + 3)), E = issue papers × (baseline papers with the phrase + 0.5) / baseline papers",
+  "issue_papers": 372,
+  "baseline": {
+   "since": "2026-09-22",
+   "until": "2026-12-15",
+   "papers": 47245,
+   "other_fields": 43400
+  },
+  "candidates": [
+   {
+    "phrase": "Dice",
+    "label": "rising",
+    "n": 13,
+    "of": 372,
+    "per_1k": 34.95,
+    "baseline": {
+     "n": 266,
+     "papers": 47245,
+     "per_1k": 5.63,
+     "weeks": 12
+    },
+    "lift": 6.2,
+    "score": 7.801
+   },
+   {
+    "phrase": "base model",
+    "label": "rising",
+    "n": 21,
+    "of": 372,
+    "per_1k": 56.45,
+    "baseline": {
+     "n": 1301,
+     "papers": 47245,
+     "per_1k": 27.54,
+     "weeks": 12
+    },
+    "lift": 2.05,
+    "score": 6.651
+   },
+   {
+    "phrase": "foundation model",
+    "label": "rising",
+    "n": 24,
+    "of": 372,
+    "per_1k": 64.52,
+    "baseline": {
+     "n": 1976,
+     "papers": 47245,
+     "per_1k": 41.82,
+     "weeks": 12
+    },
+    "lift": 1.54,
+    "score": 6.016
+   },
+   {
+    "phrase": "imaging modalities",
+    "label": "rising",
+    "n": 7,
+    "of": 372,
+    "per_1k": 18.82,
+    "baseline": {
+     "n": 76,
+     "papers": 47245,
+     "per_1k": 1.61,
+     "weeks": 12
+    },
+    "lift": 11.62,
+    "score": 5.751
+   },
+   {
+    "phrase": "feature extraction",
+    "label": "rising",
+    "n": 8,
+    "of": 372,
+    "per_1k": 21.51,
+    "baseline": {
+     "n": 219,
+     "papers": 47245,
+     "per_1k": 4.64,
+     "weeks": 12
+    },
+    "lift": 4.63,
+    "score": 5.497
+   },
+   {
+    "phrase": "anatomical",
+    "label": "rising",
+    "n": 10,
+    "of": 372,
+    "per_1k": 26.88,
+    "baseline": {
+     "n": 448,
+     "papers": 47245,
+     "per_1k": 9.48,
+     "weeks": 12
+    },
+    "lift": 2.83,
+    "score": 5.467
+   },
+   {
+    "phrase": "lesion",
+    "label": "rising",
+    "n": 8,
+    "of": 372,
+    "per_1k": 21.51,
+    "baseline": {
+     "n": 245,
+     "papers": 47245,
+     "per_1k": 5.19,
+     "weeks": 12
+    },
+    "lift": 4.14,
+    "score": 5.362
+   },
+   {
+    "phrase": "whole-body",
+    "label": "rising",
+    "n": 8,
+    "of": 372,
+    "per_1k": 21.51,
+    "baseline": {
+     "n": 374,
+     "papers": 47245,
+     "per_1k": 7.92,
+     "weeks": 12
+    },
+    "lift": 2.71,
+    "score": 4.788
+   },
+   {
+    "phrase": "transformer-based",
+    "label": "rising",
+    "n": 8,
+    "of": 372,
+    "per_1k": 21.51,
+    "baseline": {
+     "n": 376,
+     "papers": 47245,
+     "per_1k": 7.96,
+     "weeks": 12
+    },
+    "lift": 2.7,
+    "score": 4.78
+   },
+   {
+    "phrase": "ViT",
+    "label": "rising",
+    "n": 8,
+    "of": 372,
+    "per_1k": 21.51,
+    "baseline": {
+     "n": 382,
+     "papers": 47245,
+     "per_1k": 8.09,
+     "weeks": 12
+    },
+    "lift": 2.66,
+    "score": 4.757
+   },
+   {
+    "phrase": "anatomy",
+    "label": "rising",
+    "n": 7,
+    "of": 372,
+    "per_1k": 18.82,
+    "baseline": {
+     "n": 269,
+     "papers": 47245,
+     "per_1k": 5.69,
+     "weeks": 12
+    },
+    "lift": 3.3,
+    "score": 4.686
+   },
+   {
+    "phrase": "vision-language models",
+    "label": "hot",
+    "n": 19,
+    "of": 372,
+    "per_1k": 51.08,
+    "baseline": {
+     "n": 2137,
+     "papers": 47245,
+     "per_1k": 45.23,
+     "weeks": 12
+    },
+    "lift": 1.13,
+    "score": 4.654
+   },
+   {
+    "phrase": "failure modes",
+    "label": "rising",
+    "n": 10,
+    "of": 372,
+    "per_1k": 26.88,
+    "baseline": {
+     "n": 718,
+     "papers": 47245,
+     "per_1k": 15.2,
+     "weeks": 12
+    },
+    "lift": 1.77,
+    "score": 4.576
+   },
+   {
+    "phrase": "keyframes",
+    "label": "rising",
+    "n": 6,
+    "of": 372,
+    "per_1k": 16.13,
+    "baseline": {
+     "n": 175,
+     "papers": 47245,
+     "per_1k": 3.7,
+     "weeks": 12
+    },
+    "lift": 4.34,
+    "score": 4.522
+   },
+   {
+    "phrase": "MoE",
+    "label": "rising",
+    "n": 8,
+    "of": 372,
+    "per_1k": 21.51,
+    "baseline": {
+     "n": 456,
+     "papers": 47245,
+     "per_1k": 9.65,
+     "weeks": 12
+    },
+    "lift": 2.23,
+    "score": 4.488
+   },
+   {
+    "phrase": "RTX",
+    "label": "rising",
+    "n": 6,
+    "of": 372,
+    "per_1k": 16.13,
+    "baseline": {
+     "n": 205,
+     "papers": 47245,
+     "per_1k": 4.34,
+     "weeks": 12
+    },
+    "lift": 3.71,
+    "score": 4.38
+   },
+   {
+    "phrase": "LLM-Generated",
+    "label": "rising",
+    "n": 7,
+    "of": 372,
+    "per_1k": 18.82,
+    "baseline": {
+     "n": 364,
+     "papers": 47245,
+     "per_1k": 7.7,
+     "weeks": 12
+    },
+    "lift": 2.44,
+    "score": 4.305
+   },
+   {
+    "phrase": "task success",
+    "label": "rising",
+    "n": 10,
+    "of": 372,
+    "per_1k": 26.88,
+    "baseline": {
+     "n": 834,
+     "papers": 47245,
+     "per_1k": 17.65,
+     "weeks": 12
+    },
+    "lift": 1.52,
+    "score": 4.282
+   },
+   {
+    "phrase": "medical image",
+    "label": "rising",
+    "n": 7,
+    "of": 372,
+    "per_1k": 18.82,
+    "baseline": {
+     "n": 373,
+     "papers": 47245,
+     "per_1k": 7.9,
+     "weeks": 12
+    },
+    "lift": 2.38,
+    "score": 4.272
+   },
+   {
+    "phrase": "70B",
+    "label": "rising",
+    "n": 5,
+    "of": 372,
+    "per_1k": 13.44,
+    "baseline": {
+     "n": 99,
+     "papers": 47245,
+     "per_1k": 2.1,
+     "weeks": 12
+    },
+    "lift": 6.38,
+    "score": 4.237
+   },
+   {
+    "phrase": "key-value",
+    "label": "rising",
+    "n": 7,
+    "of": 372,
+    "per_1k": 18.82,
+    "baseline": {
+     "n": 387,
+     "papers": 47245,
+     "per_1k": 8.19,
+     "weeks": 12
+    },
+    "lift": 2.29,
+    "score": 4.222
+   },
+   {
+    "phrase": "parameter count",
+    "label": "rising",
+    "n": 6,
+    "of": 372,
+    "per_1k": 16.13,
+    "baseline": {
+     "n": 243,
+     "papers": 47245,
+     "per_1k": 5.14,
+     "weeks": 12
+    },
+    "lift": 3.13,
+    "score": 4.214
+   },
+   {
+    "phrase": "intact",
+    "label": "rising",
+    "n": 6,
+    "of": 372,
+    "per_1k": 16.13,
+    "baseline": {
+     "n": 244,
+     "papers": 47245,
+     "per_1k": 5.16,
+     "weeks": 12
+    },
+    "lift": 3.12,
+    "score": 4.209
+   },
+   {
+    "phrase": "IoU",
+    "label": "rising",
+    "n": 6,
+    "of": 372,
+    "per_1k": 16.13,
+    "baseline": {
+     "n": 267,
+     "papers": 47245,
+     "per_1k": 5.65,
+     "weeks": 12
+    },
+    "lift": 2.85,
+    "score": 4.116
+   },
+   {
+    "phrase": "DeepSeek",
+    "label": "rising",
+    "n": 7,
+    "of": 372,
+    "per_1k": 18.82,
+    "baseline": {
+     "n": 419,
+     "papers": 47245,
+     "per_1k": 8.87,
+     "weeks": 12
+    },
+    "lift": 2.12,
+    "score": 4.113
+   },
+   {
+    "phrase": "official",
+    "label": "rising",
+    "n": 7,
+    "of": 372,
+    "per_1k": 18.82,
+    "baseline": {
+     "n": 429,
+     "papers": 47245,
+     "per_1k": 9.08,
+     "weeks": 12
+    },
+    "lift": 2.07,
+    "score": 4.08
+   },
+   {
+    "phrase": "FLOPs",
+    "label": "rising",
+    "n": 6,
+    "of": 372,
+    "per_1k": 16.13,
+    "baseline": {
+     "n": 286,
+     "papers": 47245,
+     "per_1k": 6.05,
+     "weeks": 12
+    },
+    "lift": 2.66,
+    "score": 4.041
+   },
+   {
+    "phrase": "clearly",
+    "label": "rising",
+    "n": 6,
+    "of": 372,
+    "per_1k": 16.13,
+    "baseline": {
+     "n": 288,
+     "papers": 47245,
+     "per_1k": 6.1,
+     "weeks": 12
+    },
+    "lift": 2.64,
+    "score": 4.034
+   },
+   {
+    "phrase": "narratives",
+    "label": "rising",
+    "n": 6,
+    "of": 372,
+    "per_1k": 16.13,
+    "baseline": {
+     "n": 304,
+     "papers": 47245,
+     "per_1k": 6.43,
+     "weeks": 12
+    },
+    "lift": 2.5,
+    "score": 3.974
+   },
+   {
+    "phrase": "tool calling",
+    "label": "rising",
+    "n": 7,
+    "of": 372,
+    "per_1k": 18.82,
+    "baseline": {
+     "n": 469,
+     "papers": 47245,
+     "per_1k": 9.93,
+     "weeks": 12
+    },
+    "lift": 1.89,
+    "score": 3.954
+   },
+   {
+    "phrase": "next-token",
+    "label": "rising",
+    "n": 6,
+    "of": 372,
+    "per_1k": 16.13,
+    "baseline": {
+     "n": 316,
+     "papers": 47245,
+     "per_1k": 6.69,
+     "weeks": 12
+    },
+    "lift": 2.41,
+    "score": 3.93
+   },
+   {
+    "phrase": "visual observations",
+    "label": "rising",
+    "n": 6,
+    "of": 372,
+    "per_1k": 16.13,
+    "baseline": {
+     "n": 319,
+     "papers": 47245,
+     "per_1k": 6.75,
+     "weeks": 12
+    },
+    "lift": 2.39,
+    "score": 3.919
+   },
+   {
+    "phrase": "Vision Transformers",
+    "label": "rising",
+    "n": 6,
+    "of": 372,
+    "per_1k": 16.13,
+    "baseline": {
+     "n": 320,
+     "papers": 47245,
+     "per_1k": 6.77,
+     "weeks": 12
+    },
+    "lift": 2.38,
+    "score": 3.915
+   },
+   {
+    "phrase": "real-robot",
+    "label": "rising",
+    "n": 8,
+    "of": 372,
+    "per_1k": 21.51,
+    "baseline": {
+     "n": 653,
+     "papers": 47245,
+     "per_1k": 13.82,
+     "weeks": 12
+    },
+    "lift": 1.55,
+    "score": 3.908
+   },
+   {
+    "phrase": "Ventricular",
+    "label": "steady",
+    "n": 4,
+    "of": 372,
+    "per_1k": 10.75,
+    "baseline": {
+     "n": 22,
+     "papers": 47245,
+     "per_1k": 0.47,
+     "weeks": 12
+    },
+    "lift": 22.58,
+    "score": 3.9
+   },
+   {
+    "phrase": "articulated",
+    "label": "rising",
+    "n": 6,
+    "of": 372,
+    "per_1k": 16.13,
+    "baseline": {
+     "n": 333,
+     "papers": 47245,
+     "per_1k": 7.05,
+     "weeks": 12
+    },
+    "lift": 2.28,
+    "score": 3.87
+   },
+   {
+    "phrase": "pathology",
+    "label": "rising",
+    "n": 6,
+    "of": 372,
+    "per_1k": 16.13,
+    "baseline": {
+     "n": 343,
+     "papers": 47245,
+     "per_1k": 7.26,
+     "weeks": 12
+    },
+    "lift": 2.22,
+    "score": 3.835
+   },
+   {
+    "phrase": "LLM reasoning",
+    "label": "rising",
+    "n": 5,
+    "of": 372,
+    "per_1k": 13.44,
+    "baseline": {
+     "n": 189,
+     "papers": 47245,
+     "per_1k": 4.0,
+     "weeks": 12
+    },
+    "lift": 3.35,
+    "score": 3.814
+   },
+   {
+    "phrase": "LLM agents",
+    "label": "steady",
+    "n": 12,
+    "of": 372,
+    "per_1k": 32.26,
+    "baseline": {
+     "n": 1449,
+     "papers": 47245,
+     "per_1k": 30.67,
+     "weeks": 12
+    },
+    "lift": 1.05,
+    "score": 3.808
+   },
+   {
+    "phrase": "forward pass",
+    "label": "steady",
+    "n": 9,
+    "of": 372,
+    "per_1k": 24.19,
+    "baseline": {
+     "n": 876,
+     "papers": 47245,
+     "per_1k": 18.54,
+     "weeks": 12
+    },
+    "lift": 1.3,
+    "score": 3.805
+   }
+  ],
+  "left_out": [
+   {
+    "phrase": "base model",
+    "count": 21,
+    "reason": "Generic model-family phrase; papers span unrelated LLM, watermark, and animation topics."
+   },
+   {
+    "phrase": "transformer-based",
+    "count": 8,
+    "reason": "Generic architecture descriptor; papers span unrelated tasks."
+   },
+   {
+    "phrase": "ViT",
+    "count": 8,
+    "reason": "Generic vision architecture label, not a distinct today topic."
+   },
+   {
+    "phrase": "keyframes",
+    "count": 6,
+    "reason": "A video cue, not a coherent topic; papers span retrieval, colorization, and reconstruction."
+   },
+   {
+    "phrase": "RTX",
+    "count": 6,
+    "reason": "Hardware brand, not a research topic."
+   },
+   {
+    "phrase": "LLM-Generated",
+    "count": 7,
+    "reason": "Generic provenance phrase; papers are unrelated."
+   },
+   {
+    "phrase": "task success",
+    "count": 10,
+    "reason": "Evaluation boilerplate."
+   },
+   {
+    "phrase": "70B",
+    "count": 5,
+    "reason": "Model-size label, not a topic."
+   },
+   {
+    "phrase": "parameter count",
+    "count": 6,
+    "reason": "Generic efficiency metric."
+   },
+   {
+    "phrase": "intact",
+    "count": 6,
+    "reason": "Generic adjective."
+   },
+   {
+    "phrase": "IoU",
+    "count": 6,
+    "reason": "Generic segmentation metric."
+   },
+   {
+    "phrase": "DeepSeek",
+    "count": 7,
+    "reason": "Vendor/model name, not a topic."
+   },
+   {
+    "phrase": "official",
+    "count": 7,
+    "reason": "Generic adjective."
+   },
+   {
+    "phrase": "FLOPs",
+    "count": 6,
+    "reason": "Generic efficiency metric."
+   },
+   {
+    "phrase": "clearly",
+    "count": 6,
+    "reason": "Generic adverb."
+   },
+   {
+    "phrase": "narratives",
+    "count": 6,
+    "reason": "Generic word; papers are unrelated."
+   },
+   {
+    "phrase": "next-token",
+    "count": 6,
+    "reason": "Generic language-modeling objective."
+   },
+   {
+    "phrase": "Vision Transformers",
+    "count": 6,
+    "reason": "Duplicate of ViT; generic vision architecture family."
+   },
+   {
+    "phrase": "articulated",
+    "count": 6,
+    "reason": "Generic adjective; only some papers concern dexterous manipulation."
+   }
+  ]
+ },
+ "titles": {
+  "2612.19047": "The Correlation Mirage: Benchmark Dependence Collapses for Top-Performing LLMs",
+  "2612.19048": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
+  "2612.19049": "HOJO-ASR Technical Report",
+  "2612.19050": "Future-Context Requirements for Streaming Accent Conversion: A Controlled Study Using Causal Phone Translation",
+  "2612.19051": "From Games to Frictional Markets: How Experience Organization Governs the Transfer of Self-Discovered RL Rules",
+  "2612.19053": "Revision Provably Reduces Sequential Computation in Diffusion Language Models",
+  "2612.19056": "BioLT: Streaming Biosignal Modeling",
+  "2612.19057": "The Last Mile of Model Safety: Targeted Model Repair",
+  "2612.19059": "Distribution strategy and planning by optimising the algorithm to distribute relief items in disaster environments",
+  "2612.19065": "Minara Agent: A Finance-Native Runtime with Outcome-Gated Self-Improvement",
+  "2612.19067": "CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?",
+  "2612.19068": "Sorting, Not Calibration: A Price-Blind Comparison of Language Models and Prediction Markets",
+  "2612.19069": "PoliRAG-Bench: A Multi-Domain Benchmark for Citation-Aware Retrieval-Augmented Generation in Polish",
+  "2612.19079": "1STAR: Narrative Story Structuring for Operator-Centric Interactive Video Event Retrieval System",
+  "2612.19087": "Tokenomics 1: The Arithmetic of Large Language Model Inference -- Roofline Limits, KV-Cache Economics, and What API Prices Reveal about Model Size",
+  "2612.19091": "Surya 2.0: Beyond 3 Million Tokens - A Multimodal Foundation Model for Full Resolution Heliophysics",
+  "2612.19098": "Superposition and Dilution of Language-Model Watermarks under Multi-Teacher Distillation",
+  "2612.19100": "A BIT-TOKEN Theory of Artificial Intelligence",
+  "2612.19105": "Mind the Gap: Unraveling Cross-Modal Interference and Evidence Attribution in Omni Models",
+  "2612.19106": "Latent-Space Data Assimilation and Bias Correction via a Conditional Denoising Diffusion Probabilistic Model",
+  "2612.19108": "Predicting Brain Functional Connectivity beyond Population Mean from SNP Profile",
+  "2612.19110": "Skip-RoPE: understanding long-range genomic interactions using skip-wise training",
+  "2612.19114": "Domain as a service in self-evolving ocean acoustic agents: Application and practice",
+  "2612.19115": "DLAMP: Dual-Length Transformer-VAE and Latent Diffusion for Multi-Objective Antimicrobial Peptide Design",
+  "2612.19124": "AgenticST: Rethinking Style Transfer with Multi-Agent Collaboration",
+  "2612.19125": "UC-DiffuMambaNet: a diffusion-aware Mamba--attention network for Mayo endoscopic severity grading in ulcerative colitis",
+  "2612.19127": "Solar Radio Burst Detection Based on Multi-Prototype Guided Semi-Supervised DETR",
+  "2612.19128": "Finite-Bit Predictive Capacity for Sequential Models",
+  "2612.19129": "Image Detail Lets Models Read What a Table Would Say",
+  "2612.19130": "Extreme Omnimodal Video Token Reduction via State-Space Scanning",
+  "2612.19131": "Watching More or Saying Less? Auditing a Counterfactual Reward for Video-Language RL",
+  "2612.19132": "LightningHead: Audio-Driven DiT with Motion-Appearance Warping for Real-Time One-Shot Portrait Animation",
+  "2612.19134": "Physiologically Guided Assessment of Left Ventricular Function and Measurement Reliability in Echocardiography",
+  "2612.19135": "SurgBoardBench: A Multimodal Benchmark of Surgical Knowledge Work Across the Course of the Surgical Patient",
+  "2612.19138": "Same Glass, Different Risk: Scanner Shift Destabilises Foundation-Model Survival Risk Groups",
+  "2612.19140": "GUI-TELL: Explaining Actions from GUI Interaction Logs",
+  "2612.19141": "CLASP: Codebook-Locality-Aware Salience Pruning of Visual Tokens for Medical Vision-Language Models",
+  "2612.19142": "Omni Referring Expression Segmentation for Earth Observation",
+  "2612.19143": "ScopeGuard: Defending Vision-Language Models against Video Jailbreaks via Temporal Scoping",
+  "2612.19146": "Acquisition-Consistent Evidence Assessment for Local Findings in Sparse-View Computed Tomography",
+  "2612.19150": "Generalized Multimodal Industrial Anomaly Detection",
+  "2612.19152": "DCDformer: All-in-One Weather Restoration with Cross-Scale Linear Log-Normal Attention",
+  "2612.19153": "When Do Tools Help? Post-Training a 4B Vision-Language Agent for Brain MRI Lesion Localisation",
+  "2612.19154": "Cellular programmes sense their own loss across perturbation atlases",
+  "2612.19155": "DIRA: An Agentic Feedback Loop for Earth Mapping",
+  "2612.19157": "ProSGS: Spatiotemporal Turbulence Generation via Probabilistic Subgrid-Scale Closure",
+  "2612.19160": "Cross-Marker Correlation Improves Masked Autoencoding of Multiplexed Images",
+  "2612.19163": "JEPAGeneralist: Generalizing Action-Conditioned Latent World Models with Video Model Rewards",
+  "2612.19165": "Exploring Contextual and Interpretable Spectral Learning for Active Fire Segmentation using Multi-Sensor Landsat-8 and Sentinel-2 Data",
+  "2612.19168": "Detecting Visual Prompt Injection in Vision Language Models with a Recall Guarantee",
+  "2612.19169": "PB-Flow: Preserving Background via Spatial Proximal Control for Flow-Based Local Image Editing",
+  "2612.19171": "KwaiMuse Technical Report",
+  "2612.19174": "Checkpoint-selection strategies can strongly impact generalization and hyperparameter selection in molecular machine learning",
+  "2612.19176": "KRIOS: Knowledge Boundary-Grounded On-Policy Self-Distillation for Medical Vision-Language Models",
+  "2612.19178": "Lossless Compression of NVFP4 Expert Scales for Long-Context MoE Serving",
+  "2612.19179": "Reference key and value guidance for rectified flow image editing with latent look ahead",
+  "2612.19180": "CoQMoE-FS: Towards Full-Stack Acceleration of Mixture-of-Experts Vision Transformers on FPGA via Deep Algorithm-Hardware Co-Design",
+  "2612.19181": "A Generalizable Cell Segmentation Foundation Model Enables Cell-resolved Profiling across Microscopy Modalities",
+  "2612.19185": "Beyond Language Comprehension: Evaluating Linguistic and Literary Competence of Large Language Models in Punjabi Using UGC-NET Examinations",
+  "2612.19188": "Anatomical relation graphs and certified relaxation for structure-consistent multi-class segmentation of tomographic images",
+  "2612.19189": "One Detector Can Catch Them All: Unified On-device AI Audio Detection",
+  "2612.19190": "Promptable interactive segmentation for 3D tumour delineation: a systematic benchmark and international multi-reader study",
+  "2612.19192": "REFORM: Read-Only Error-Weighted Fusion of Regional Maps for Medical Vision-Language Segmentation",
+  "2612.19193": "MEATUS: Motion-compensated Ensemble Aggregation for Temporally Unified Segmentation of Purulence in Nasal Endoscopy",
+  "2612.19194": "Where Does the Entropy Go? An Entropy Ledger for Reinforcement Learning with Verifiable Rewards",
+  "2612.19197": "Human-Robot Collaboration Performance and Failure Taxonomy in Generative Visuomotor Models",
+  "2612.19199": "GAMBIT: Co-evolutionary Multi-turn Red Teaming of Large Language Models against a Utility-Gated Adaptive Defender",
+  "2612.19200": "Position: A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures",
+  "2612.19202": "How much ground truth does a zero-cost proxy need? A benchmark and specialization study for speech architectures",
+  "2612.19203": "Haemorrhagic Transformation Segmentation Under Multicentre Heterogeneity in the ESCAPE-NA1 Trial",
+  "2612.19204": "LuckySpec: Window-Aware Expert Pruning for Speculative Decoding in Sparse Mixture-of-Experts Models",
+  "2612.19206": "Spike-driven Drifting Model for Image Generation",
+  "2612.19209": "Mitigating Overfitting in Recursive Self-Improvement via Information-Theoretic and Calibrated Semantic Verification",
+  "2612.19212": "Quantifying Identity Leakage in Repeated-Measurement Machine Learning",
+  "2612.19213": "Separating Batch Drift from User Awareness: Identification Limits and Interleaved Designs for LLM Audits",
+  "2612.19214": "ForgeNet: A Deep Learning-Based Surrogate Model for Cold Forging Simulation With Adaptive Remeshing",
+  "2612.19216": "EA-ChebyKANConv: A Kolmogorov--Arnold Convolutional Layer with Learnable Local Normalisation for Image Classification and Physics-Informed PDE Solving",
+  "2612.19218": "Synthetic Physics as Supervision: Learning Real-World Physical Reasoning in Vision-Language Models",
+  "2612.19220": "AI-based classification and prioritization of melanocytic skin lesions from histopathology images",
+  "2612.19223": "Fast and Reliable TCAD Surrogate Modeling for Design-Technology Co-Optimization with Uncertainty-Guided Recovery",
+  "2612.19224": "Forward Proposals, Backward Anchors: Bidirectional Planning in Hierarchical World Models",
+  "2612.19225": "Transferable Adversarial Attacks via Evidence-Augmented Gradient Construction",
+  "2612.19226": "Do Echocardiography Foundation Models Read Ejection Fraction off Ventricular Size? A Preregistered Audit",
+  "2612.19229": "TRACE: LLM-Orchestrated Bayesian Optimization for Analog Circuit Sizing",
+  "2612.19230": "cohere-transcribe-2.0: Robust speech recognition with timestamps",
+  "2612.19231": "RedTideBench: How Far Beyond Persistence and Climatology Can Learned Models Go?",
+  "2612.19232": "CRARL: Certified, Reliability-Aware Amortised Optimisation of Airfoil Shapes",
+  "2612.19233": "Agentic AI for Automated Foundation Model Analysis in HEP",
+  "2612.19234": "Can Multimodal Large Language Models Empathize with You? A Physiology-Oriented, Privacy-Preserving Benchmark for Empathy Accuracy",
+  "2612.19235": "Survival Meta-Learning for Time-to-Event Treatment Effect: A Theory-to-Practice Blueprint",
+  "2612.19275": "Measuring Rare Events with LLM Judges: Challenges and Practical Mitigations",
+  "2612.19276": "Continual evolution of TCR-pMHC binding prediction with a multi-agent virtual dry-wet loop",
+  "2612.19277": "Restorative Swarming: Decomposing Behavioral Rehabilitation in LLM Agent Networks",
+  "2612.19281": "SoK: Evaluation of Jailbreak Attacks on LLMs is Flawed (and How to Fix It)",
+  "2612.19293": "Myocardial Infarction Detection from Dual-View Echocardiographic Clips by Intermediate Fusion of Deep Convolutional Embeddings",
+  "2612.19294": "Silent Miscompilation and Prompt Injection in LLM-Based Compiler Optimization: A Case Study",
+  "2612.19296": "Online RL Must Earn Control of the Robot",
+  "2612.19299": "PaperPush: A Toolkit and AI Companion for Scientific Publishing",
+  "2612.19300": "Decodable Semantics, Divergent Decisions: Plural Homogeneity in Language Models",
+  "2612.19301": "Gradient-Descent Based Convergence, Error Analysis, and Sampling Guarantees for Flow Matching in Deep ReLU Networks",
+  "2612.19302": "Fast Fourier Transform-Based Denoising and Unsupervised Geological Interpretation of Well Logs: Stratigraphic and Facies Characterisation in Well C, Offshore Keta Basin",
+  "2612.19309": "CELAD: Compositional Evaluation for Logical Anomaly Detection",
+  "2612.19310": "Reliability for Analytics Agents: One-Hop Retrieval, Deterministic Computation, and Single-Source Truth Maintenance",
+  "2612.19311": "Lessons Learnt and Quantified: Residual Connections, Similarity Losses and Cross-Modality Reuse",
+  "2612.19313": "Adaptive banding and tapering estimation for high-dimensional covariance matrices under operator norm",
+  "2612.19314": "Robotic Reward-R1: RL-Based Reward Model Training for World-Model-Driven VLA Policy",
+  "2612.19323": "Action-Free Spatial Supervision Boosts Hand-Eye Generalization",
+  "2612.19325": "Toward Observability in Physical AI: Offline Diagnostics for Imitation-Learning Policies in Robotics",
+  "2612.19332": "Ixtli: Thumbnail-Guided Tile Selection for Efficient Whole-Slide Image Classification",
+  "2612.19334": "When the Base Model Disbelieves the User: The Authenticity Gap in LLM Personalization",
+  "2612.19335": "The Promises and Perils of Numerical Readouts for Language Model Forecasters",
+  "2612.19337": "Mean-Field Variational Training of Bayesian Convolutional Neural Networks",
+  "2612.19342": "3D Value Maps from Human Demonstrations for Learning Scene-Aware Humanoid Locomotion",
+  "2612.19345": "Automating Auditing Games of Sandbagging",
+  "2612.19352": "MTC 2.0: An Immersive Data Collection System for Humanoid Tasks in Cluttered Spaces",
+  "2612.19355": "Tree-based transformed gradient boosting",
+  "2612.19362": "Sand-shale Lithofacies Characterization with Machine Learning Using Well-logs and Seismic Post-Stack Attributes: Application to an underground thermal energy system in Utrecht",
+  "2612.19363": "Weight-Space Programming for Autonomous Driving: From Benchmarks to a Real Car",
+  "2612.19364": "Vision Transformer-Based Hand Gesture Classification using Surface Electromyography Signals and Time-Frequency Analysis",
+  "2612.19368": "ReCast: Error-Compensating Weight Shaping for Ultra-Low-Bit Quantization",
+  "2612.19370": "Tangent-Actor: Learning to Linearize High-Dimensional Semilinear PDEs",
+  "2612.19374": "From Representation Learning to Reshaping Latent Geometry in World Models",
+  "2612.19378": "Large Language Model Disagreement Reflects Code Definition Complexity and Human Coding Difficulty",
+  "2612.19380": "PurCA: a physics-based generative model for cardiac digital twins",
+  "2612.19383": "Adaptive Supervision Helps Tiny Recursive Models Learn Better",
+  "2612.19386": "A Diffusion Method for Nonmonotone General-Sum Games with Population Convergence Analysis",
+  "2612.19398": "Human-in-the-loop instance dataset curation for sticky-trap pest imagery using segmentation proposals and active learning",
+  "2612.19399": "ExTENDS: Empowering Domain Experts to Build Personalized AI Proxies for Asynchronous Patient Care",
+  "2612.19403": "CoEgoGuide: Learning Handler-Aware Navigation for Robot Guide Dogs from Paired Robot and Human Egocentric Views",
+  "2612.19407": "When Do Redundancy Diagnostics for Frozen Representations Agree? A Preregistered, Cross-Domain Evaluation and a Shared Failure Mode",
+  "2612.19408": "Robust and accurate physics-informed neural networks",
+  "2612.19411": "Beyond the Reward Curve: Profiling and Predicting the Systems Cost of RL Post-Training",
+  "2612.19412": "Consolidating Specialized Drafters for Multi-Domain Speculative Decoding",
+  "2612.19414": "Where Does Multi-Agent Help? Ceiling Effects, Verified Repair, and a Safety-Refusal Confound",
+  "2612.19415": "MLIP Embeddings Predict Extraordinary Material Properties",
+  "2612.19419": "ToolHammer: Hijacking Agentic AI Tool-Calls via Rowhammer",
+  "2612.19421": "Coherent Parallel Drafting for Speculative Decoding in Looped Language Models",
+  "2612.19422": "Generative Aircraft Trajectory Prediction with Flow Matching Conditioned on Air Traffic Control Transcription",
+  "2612.19424": "When Do Explicit Verifier Verdicts Help LLM Agents? Evidence Quality and Repair in Self-Correction",
+  "2612.19425": "Floating-Base Distillation: Accelerating RL Skill Training over Humanoid Whole-Body Controllers",
+  "2612.19433": "OpenOCRv2 Technical Report: Towards the 2.0 Era of Open-Source General OCR Systems",
+  "2612.19434": "Leveraging Joint Subject-Preheader-Sender Encoding for Transformer based Email Open Rate Prediction",
+  "2612.19439": "One Model, Two Verdicts: When GRPO Sharpens and When It Expands, Measured Against Exact Luck Baselines",
+  "2612.19445": "The Anatomy of AI-Assisted Mathematical Discovery: What Works, What Fails, and Why",
+  "2612.19448": "Disagreement in, Disagreement Out? Uneven Downstream Effects of Harm Classifier Differences",
+  "2612.19456": "SEMix3D: Statistical-Energy Multiscale Mixing for Efficient 3D Medical Image Segmentation",
+  "2612.19458": "Real-Time Volumetric Prediction of Intrinsic Tissue Deformation in 4D Optical Coherence Tomography for Robot Motion Planning",
+  "2612.19471": "The Commitment Tail: Do In-Flight LLM Requests Need Rescue When an Edge Digital Twin Goes Stale?",
+  "2612.19473": "Navigate By Abstraction: Learning Accurate Quadruped Navigation on Rough Terrain",
+  "2612.19475": "Bri4Dge: Bridging Agent Reasoning with World Model Prediction through 4D Point Steering",
+  "2612.19481": "Evaluating the Realism, Utility, Diversity and Coherence of Synthetic Inertial Driving Data from CARLA and SUMO",
+  "2612.19482": "MR-World: An Evidence Dynamics World Model for Active Multi-Task MRI Understanding",
+  "2612.19487": "Learned Euler-Lagrange Equilibria Across Tokamaks",
+  "2612.19495": "Multi-Agent Cautious Model Predictive Control via Distributed Gaussian Processes",
+  "2612.19497": "A Workforce Agent for Labor Market Question and Answering",
+  "2612.19499": "Just Redefine the Portal: Freeing Agent Context Management from Prefix-Cache Awareness",
+  "2612.19505": "Understanding Complementarity Among Process Reward Models",
+  "2612.19506": "Patch-Shuffle Counterfactual Distillation for Visual Reasoning",
+  "2612.19511": "From Scenes to Semantics: PersianClevr for Bilingual 3D Visual Reasoning",
+  "2612.19513": "Auditable vision language model consensus for citywide property condition monitoring",
+  "2612.19514": "Cross-Subject Visual Brain Decoding from Unlabeled Sessions",
+  "2612.19520": "ChassisHarness: Physics-Aware Safe Coordination of Autonomous Driving and Intelligent Chassis",
+  "2612.19522": "Specializing Language Models for Cyber Threat Intelligence Synthesis via AI-Driven Preference Optimization",
+  "2612.19523": "NeuroWave: A Hybrid Foundation Model and Wavelet Framework for EEG-Based Parkinson's Disease Detection",
+  "2612.19524": "Iso-Riemannian Newton's Method",
+  "2612.19530": "Two Views, One Truth: Dual Visual Representation for Video Deepfake Detection",
+  "2612.19531": "Tabletop Benchmarks Hide the Gap: Evaluating Frontier LLMs on Real Humanoids and Dexterous Hands",
+  "2612.19535": "Learning Lagrangians as Transferable Material Primitives for Manipulating Flexible Objects",
+  "2612.19543": "Deer AI: Supporting Invasive Axis Deer Mitigation with Automated Detection from Aerial Videos in Maui County, Hawaii",
+  "2612.19545": "Symbolic Harness: A Topology-Agnostic Derive-and-Reason Framework for Analog Design",
+  "2612.19549": "Physics-Informed Learning for Quadrotor Dynamics",
+  "2612.19550": "DemoEvo: Agentic Evolution beyond a Single Human Demonstration toward Deployable Robot Skills",
+  "2612.19552": "Towards Empathetic AI: MITI-Guided Evaluation of Large Language Models for Motivational Interviewing",
+  "2612.19553": "Privileged Semantic Information Bottleneck for Efficient Low-Light Image Enhancement",
+  "2612.19554": "Toward scalable virtual imaging trials: Synthesizing virtual patient populations using guided diffusion models informed by body size",
+  "2612.19555": "A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing",
+  "2612.19557": "AIMS-Matter: An AI Agent for First-Principles Calculations in Materials Science",
+  "2612.19560": "SAFIB: Spectral Adaptive Fusion with Information Bottleneck for Incomplete Multimodal Recommendation",
+  "2612.19564": "RACE: Reliability-Aware Clinical Evidence Collaboration for Longitudinal Radiology Report Generation",
+  "2612.19565": "Fidelity-Aware Diffusion for All-in-One Image Restoration",
+  "2612.19566": "MERA: Learning to Remember and Respond in Streaming Video",
+  "2612.19569": "Cheap Physics and Costly Labels in Neural Operators: How Much Physics Pretraining Is a Label Worth?",
+  "2612.19570": "Evidence-Gated Lifecycle Decision Framework for LoRA Adapter Ecosystems",
+  "2612.19573": "Mask First, Attribute Second: Training-free Joint Salient and Camouflaged Object Detection",
+  "2612.19575": "Clean accuracy does not predict how a virtual sensor responds to one faulty sensor",
+  "2612.19585": "Learning-Based Adaptive Use of Appearance Features for Efficient Multi-Object Tracking",
+  "2612.19588": "When Are Lifted Schr\\\"odinger Bridges between Gaussian Mixtures Optimal? Sharp Asymptotics and Two-Sided Bounds",
+  "2612.19590": "Beyond Task Completion: Measuring AI's Ability to Anticipate Human Work",
+  "2612.19599": "Multi-agent Quadruped Cooperation: How Contact Choice and Team Size Affect Delivery",
+  "2612.19606": "Risk-Sensitive Bayesian Optimization with Unknown Random Covariates",
+  "2612.19608": "Nex N3-266B-Base Technical Report: Scaling Human Supervision to the Full Pre-training Corpus",
+  "2612.19610": "jamica: A JAX-Based Implementation of Adaptive Mixture ICA with an MNE-Python Interface",
+  "2612.19612": "Learning Where to Look: Privileged Observation-Goal Distillation for Active VLA Manipulation",
+  "2612.19615": "SHAPE: Scaling Collaborative Planning in LLM-Powered Heterogeneous Multi-Robot Systems",
+  "2612.19621": "MCP-Web: Effortlessly Exposing Frontend State, Actions, and UIs as Tools to AI Agents at Scale",
+  "2612.19624": "Measuring Contextual Privacy in Post-Trained LLM Agents: From Probabilistic Decisions to Tool Actions",
+  "2612.19625": "Debate, Distill, Deploy: LLM-Generated Product Titles in Web-Scale E-Commerce Advertising",
+  "2612.19627": "Information Geometry of Neyman Orthogonality: Finite Displacements and Higher-Order Structure in Double/Debiased Machine Learning",
+  "2612.19628": "Anchor-Segment Consolidation for Token-Efficient Omni-Model Video Understanding",
+  "2612.19629": "Hard Cases Need More Experts: Boundary-Aware MoE for Action Quality Assessment",
+  "2612.19635": "Registers Are More Valuable Than You Think: Out-of-Distribution Robustness in Pathology Foundation Models",
+  "2612.19636": "LapDiGS: Real-Time Anatomy-Consistent Laparoscopic Simulation via Video Diffusion and Relightable Gaussian Splatting",
+  "2612.19637": "Identity Lives in the Task Outputs: Measuring Re-identification Risk in Multitask Face and Body Embeddings",
+  "2612.19641": "Exponentially Sharp Mixing Bounds for Non-Convex Projected Langevin Monte Carlo",
+  "2612.19646": "Documented False Conductors as Negative Labels for Copper Prospect Ranking in Massive Sulfide Exploration",
+  "2612.19650": "PACO: Partial-order-Augmented Continuous Optimization for Differentiable Causal Discovery",
+  "2612.19652": "Reading Space, Learning Regions: Grounding and Policy Optimization for Medical Reasoning Segmentation",
+  "2612.19654": "Convergence Dynamics of LLM-Augmented Reinforcement Learning",
+  "2612.19655": "BENI Parkour: Depth-Based Obstacle Crossing for a Wheel-Legged Robot",
+  "2612.19656": "Simulating Patient Trajectories at Health-System Scale with a Generative EHR Foundation Model",
+  "2612.19659": "Robust Tensor Autoregression with Heavy-Tailed Losses",
+  "2612.19665": "Delay-Aware Online Distillation Scheduling for Continual Adaptation of Edge LLMs",
+  "2612.19674": "Puget: A Spatiotemporal-Relevance Patch Pruner for High-Throughput Video LLMs",
+  "2612.19677": "Align-TAILOR: Aligning VLMs through Audio-Guided Test-Time Personalization for Fine-Grained Emotion Recognition",
+  "2612.19683": "CapKV: Caption-Indexed Sparse Visual KV Memory for Streaming Video Understanding",
+  "2612.19690": "Beyond Graph Vocabulary: Embedded Token Flow for Graph Foundation Models",
+  "2612.19693": "Beyond Temporal Compression: Accelerating Visuomotor Policy Execution through Multi-Timescale Coordination",
+  "2612.19694": "microHAR: Pushing the Limits of Human Activity Recognition with Under 5K Parameters",
+  "2612.19702": "CKKStream: Memory-Efficient Fully Homomorphic LLM Inference via Quantized Plaintext Streaming",
+  "2612.19709": "Your KV Cache Quantizer Forgot to Subtract the Mean: Pre-RoPE Offset Removal with PRO-KV",
+  "2612.19711": "Passive-Action Residual Flow Matching for Agent-Responsive Limit Order Book Simulation",
+  "2612.19714": "Annealed Adaptive R\\'enyi Divergence for High-dimensional Variational Inference",
+  "2612.19715": "EASE: Guiding Vision-Language-Action Model Quantization with Execution-Aware Sensitivity",
+  "2612.19716": "FlexVAD: Flexible Video Anomaly Detection with a Mixture of Anomaly Experts",
+  "2612.19717": "KeyTree: Efficient RL Post-Training for Interactive Robot World Models with Adaptive Prefix Trees",
+  "2612.19718": "SARA: Stepwise Advisory Agent with Counterfactual Repair Augmentation",
+  "2612.19719": "Validation-Selected Post-Hoc Calibration of Joint Crash Risk in Multi-Asset Scenario Generators",
+  "2612.19722": "Beyond Correctness: Benchmarking and Improving API-Level Efficiency in LLM-Generated Code",
+  "2612.19725": "Dynamic Model Placement for Edge LLM Inference: Benefits and Operating Limits",
+  "2612.19727": "The Epistemological Ladder: descent for scale, ascent for understanding in AI-enabled biomedical research",
+  "2612.19729": "Resource-Bounded Adaptive AI for Fraud Detection: Prevalence-Aware Retraining under Delayed Supervision",
+  "2612.19731": "A Calibrated Canary: Per-Input Verification for Sub-8-Bit KV Compression in On-Device Agents",
+  "2612.19732": "Yimao: Goal-Centered Agents for Long-Horizon Tasks in Open Environments",
+  "2612.19733": "DuoCache: Sparse Evaluation Grid Caching for Accelerating Diffusion Models",
+  "2612.19734": "The Safety Tax Squeeze: Autonomous Post-Training Agents Pass Safety Gates but Forgo Robustness to Unseen Attacks",
+  "2612.19737": "Free the Normal: Semantic Decoupled Multiple Instance Learning for Weakly Supervised Fine-Grained Video Anomaly Detection",
+  "2612.19738": "CAESR-Bench: Benchmarking Coding Agents for Executable Scene Replication",
+  "2612.19742": "Tactile sensors on Fin-Ray fingers for high-speed, high-accuracy robotic assembly",
+  "2612.19747": "ForensicWorld: A Residual World Model of Authentic Imaging for Generalizable Image Manipulation Localization",
+  "2612.19749": "LRTI: Latent Real-Time Iteration for Per-Step Feedback in World-Model Planning",
+  "2612.19752": "ChemVerse: Benchmarking Scientific Discovery within Random Worlds",
+  "2612.19753": "TutorStress: Stress-Testing LLM Teachers' Instructional Competence, Emotional Support, and Professional Boundaries with Dynamic At-Risk Students",
+  "2612.19754": "When Step-Level Gains Vanish: Serving Limits of Self-Speculative Decoding and Conditional Recurrence in a Hybrid Block-Diffusion MoE",
+  "2612.19756": "Future-Action-Aware Grasp Intent Reasoning for Multi-Step Service Robot Manipulation",
+  "2612.19762": "Whose Rule Is It Anyway? Shared Labels Mix and Names Separate Source-Specific Rules in In-Context Learning",
+  "2612.19764": "Kerf: Paired Evaluation of Early Stopping and Trajectory-Specific Timing in Reasoning Models",
+  "2612.19774": "Knowledge Evolution and Multi-aspect Cognitive Integration for Autonomous Robots in Complex Environments",
+  "2612.19776": "Smart Laziness Makes Efficient Spatial Intelligence: Exploring View Compensation for Spatial MLLMs",
+  "2612.19785": "BlenderArena: A Professional-Pipeline Benchmark for 3D Agents",
+  "2612.19790": "Soft Order-Preserving Imitation Learning from Observations",
+  "2612.19794": "Understanding Cross-Modal Interaction in Multimodal Deep Learning: A Study in PET/CT Segmentation",
+  "2612.19798": "Reshaping Action Flow: Behavior Correction for Flow-Matching Vision-Language-Action Policies",
+  "2612.19799": "FullDexArt: Full-Body Dexterous Manipulation of Articulated Objects",
+  "2612.19805": "What Closes the Gap from PraNet to Polyp-PVT? A Controlled Study of Coarse-to-Fine Polyp Segmentation",
+  "2612.19814": "On the identifiability of autonomous stochastic differential equations from time marginals",
+  "2612.19815": "LesionParse: Learning 3D Lesion Segmentation from Masks and Routine Radiology Reports through Visual Understanding",
+  "2612.19817": "CoastCast: An AI Surrogate for Coastal Storm Surge and Water Level Prediction",
+  "2612.19818": "Gaussian Process Regression with Fairness Objectives",
+  "2612.19826": "Similar but Not Asserted: RELEVER, a Benchmark for Relation Evidence Retrieval",
+  "2612.19828": "FlowPPO: Proximal Policy Optimization for Deterministic Flow Models",
+  "2612.19830": "Associate, Match, and Propagate: Full-Spectrum Guidance for Training-free Zero-Shot Hyperspectral Classification",
+  "2612.19845": "DermCBPF-Net: Multiscale Cross-Backbone Feature Fusion for Skin Lesion Classification",
+  "2612.19850": "SHINE: Uncertainty-Aware Specular Reflection Removal in Endoscopic Imaging with Cascaded State-Space Models",
+  "2612.19852": "DSparse: A Block Diffusion Drafter with Block-Shared Sparse Attention",
+  "2612.19853": "APEX: Adaptively Balancing Off-Policy Guidance and On-Policy Exploration for LLM Reasoning",
+  "2612.19854": "Finite-Sample Correspondences between Variational Gradient Estimators and Interacting Particle Flows",
+  "2612.19860": "Which Images to Add? Evaluating Image Domains for Ecological Web-Based Models",
+  "2612.19862": "Anatomy-Guided Tokenization for 3D Medical Vision-Language Learning",
+  "2612.19864": "Are We Testing the Target or the Stub? A Study of LLM-Generated Fuzz Harnesses for Autonomous Driving Software Stack",
+  "2612.19868": "Towards Physical Self-Augmentation in Agentic Robots: Artifact Creation for Everyday Interaction",
+  "2612.19869": "ARD-Review: Generating Accurate, Reasonable, and Diverse AI Peer Reviews",
+  "2612.19870": "Distributional Sobolev Training for Singular Fields",
+  "2612.19876": "Sys0.5: Decoupling Action Generation from Physical Execution for Dexterous Manipulation",
+  "2612.19880": "What Does a Language Model Mean by \"Almost Certain\"? A Measurement Model for Verbal Uncertainty",
+  "2612.19882": "AI Agent Governance with Formal Verification",
+  "2612.19886": "Rescaling Removes Most of the Rounded-Loss Advantage of Training Under NVFP4",
+  "2612.19887": "QoSkill: Unifying Skill Selection and Execution for QoS-Aware LLM Agents",
+  "2612.19892": "Ego-MINT: Learning Generalist Manipulation Policies from Ego-Centric Human and Robot Data",
+  "2612.19893": "Ariadne: Discrete Tokenization for the Physical Sciences on Arbitrary Domains",
+  "2612.19896": "NeuroState: Robust Attribution of Neural Context Transitions under Delayed and Unreliable EEG-fMRI Observations",
+  "2612.19902": "Distance-Dependent Angular Resolution for Equivariant Interatomic Potentials",
+  "2612.19903": "NaCo: Visual Context Compression for Native MLLMs via Atomic Cluster--Singleton Coverage",
+  "2612.19910": "Vec-DESPOT: Vectorized Belief-Tree Search on CPUs for Online POMDP Planning",
+  "2612.19911": "CG-DIS: Confidence-Gated Dynamic Inference for Energy-Efficient Large Language Models on Consumer Laptops",
+  "2612.19912": "GRAB: Risk-Aware Online Decision Making with High-Dimensional Covariates",
+  "2612.19916": "FuseCorrect: Beyond Pointwise Recovery for Layer-Pruned LLMs via Causal Token-Graph Unrolling",
+  "2612.19919": "LatentCycle: Multi-Step Correspondence Guidance for Coherent Video Generation",
+  "2612.19921": "Predictive Sparse Autoencoders: A JEPA Objective for Mechanistic Interpretability of Time-Series Foundation Models",
+  "2612.19935": "Listening to the Motion: Audio-Conditioned Kinematic Verification for Robust Audio-Visual Segmentation",
+  "2612.19937": "Graph Descriptors and Scaling Laws for Electrospun Nanofibrous Membranes",
+  "2612.19943": "Beyond News Sentiment: Decoupling Fact, Belief, and Price for Uncertainty-Aware LLM Trading",
+  "2612.19947": "Knowing When to Stop: Risk-Controlled Internal Stopping for Vision-Language-Action Policies",
+  "2612.19949": "ToTo: Token Topology Evolution for Unified Multimodal Personalization",
+  "2612.19950": "Autonomous Self-Optimization of a Variable-Loop Transformer",
+  "2612.19954": "Do Foundation Models Converge to the Same Representation of Fetal Ultrasound?",
+  "2612.19956": "Trajectory-Consistent Dropout for Uncertainty Decomposition in Hamiltonian Neural Networks",
+  "2612.19959": "When Conditions Change: Measuring Target-Set Robustness in Visual Grounding",
+  "2612.19966": "Bayes Prior Selection by Alpha Divergence",
+  "2612.19969": "ToolRoute: QoS-Aware Context Routing for Agent-as-a-Service Runtimes",
+  "2612.19971": "Unbiased Estimation of the Fr\\'echet Inception Distance Between Gaussian Feature Distributions",
+  "2612.20022": "Bringing Wireless Lookahead to Open-Ear Active Noise Control",
+  "2612.20031": "Amortized Generalized Degrees of Freedom for Total Variation Denoising"
+ },
+ "en": {
+  "stats": {
+   "total": 372,
+   "per_category": [
+    {
+     "category": "cs.AI",
+     "n": 135,
+     "primary": 55
+    },
+    {
+     "category": "cs.LG",
+     "n": 134,
+     "primary": 70
+    },
+    {
+     "category": "cs.CV",
+     "n": 121,
+     "primary": 105
+    },
+    {
+     "category": "cs.CL",
+     "n": 54,
+     "primary": 31
+    },
+    {
+     "category": "cs.RO",
+     "n": 39,
+     "primary": 33
+    },
+    {
+     "category": "stat.ML",
+     "n": 18,
+     "primary": 10
+    },
+    {
+     "category": "cs.IR",
+     "n": 10,
+     "primary": 7
+    },
+    {
+     "category": "cs.MA",
+     "n": 7,
+     "primary": 1
+    },
+    {
+     "category": "cs.NE",
+     "n": 5,
+     "primary": 0
+    }
+   ],
+   "avg_4w": 864.8,
+   "days_4w": 20,
+   "vs_avg": 0.43
+  },
+  "keywords": [
+   {
+    "name": "Medical image segmentation",
+    "about": "Segmentation models delineate tumours, lesions, cells, and anatomy across medical imaging modalities.",
+    "terms": [
+     "Dice",
+     "imaging modalities",
+     "lesion",
+     "medical image"
+    ],
+    "paper_ids": [
+     "2612.19188",
+     "2612.19203",
+     "2612.19190",
+     "2612.19181",
+     "2612.19456",
+     "2612.19125",
+     "2612.19153",
+     "2612.19176",
+     "2612.19192",
+     "2612.19193",
+     "2612.19220",
+     "2612.19311",
+     "2612.19398",
+     "2612.19482",
+     "2612.19564",
+     "2612.19652",
+     "2612.19794",
+     "2612.19805",
+     "2612.19815",
+     "2612.19845",
+     "2612.19850",
+     "2612.19954",
+     "2612.20031"
+    ],
+    "count": 23,
+    "trend": {
+     "label": "rising",
+     "n": 23,
+     "of": 372,
+     "per_1k": 61.83,
+     "baseline": {
+      "n": 799,
+      "papers": 47245,
+      "per_1k": 16.91,
+      "weeks": 12
+     },
+     "lift": 3.65,
+     "score": 8.826
+    }
+   },
+   {
+    "name": "Speech and biosignal modeling",
+    "about": "Streaming biosignal models and robust speech recognition handle physiological signals and timestamped transcription.",
+    "terms": [
+     "foundation model",
+     "feature extraction"
+    ],
+    "paper_ids": [
+     "2612.19056",
+     "2612.19049",
+     "2612.19057",
+     "2612.19091",
+     "2612.19138",
+     "2612.19142",
+     "2612.19160",
+     "2612.19165",
+     "2612.19181",
+     "2612.19192",
+     "2612.19220",
+     "2612.19226",
+     "2612.19233",
+     "2612.19332",
+     "2612.19364",
+     "2612.19434",
+     "2612.19473",
+     "2612.19520",
+     "2612.19523",
+     "2612.19553",
+     "2612.19573",
+     "2612.19585",
+     "2612.19635",
+     "2612.19656",
+     "2612.19690",
+     "2612.19727",
+     "2612.19752",
+     "2612.19876",
+     "2612.19921",
+     "2612.19954"
+    ],
+    "count": 30,
+    "trend": {
+     "label": "rising",
+     "n": 30,
+     "of": 372,
+     "per_1k": 80.65,
+     "baseline": {
+      "n": 2178,
+      "papers": 47245,
+      "per_1k": 46.1,
+      "weeks": 12
+     },
+     "lift": 1.75,
+     "score": 6.932
+    }
+   },
+   {
+    "name": "Anatomical modeling and simulation",
+    "about": "Anatomical priors, digital twins, and simulated patients support medical imaging and surgery.",
+    "terms": [
+     "anatomical",
+     "anatomy"
+    ],
+    "paper_ids": [
+     "2612.19554",
+     "2612.19636",
+     "2612.19380",
+     "2612.19482",
+     "2612.19135",
+     "2612.19188",
+     "2612.19311",
+     "2612.19445",
+     "2612.19652",
+     "2612.19794",
+     "2612.19815",
+     "2612.19850",
+     "2612.19862",
+     "2612.19954"
+    ],
+    "count": 14,
+    "trend": {
+     "label": "rising",
+     "n": 14,
+     "of": 372,
+     "per_1k": 37.63,
+     "baseline": {
+      "n": 577,
+      "papers": 47245,
+      "per_1k": 12.21,
+      "weeks": 12
+     },
+     "lift": 3.08,
+     "score": 6.648
+    }
+   },
+   {
+    "name": "VLA manipulation",
+    "about": "Vision-language-action policies improve manipulation through spatial supervision, quantization, and demonstration evolution.",
+    "terms": [
+     "visual observations",
+     "real-robot"
+    ],
+    "paper_ids": [
+     "2612.19612",
+     "2612.19323",
+     "2612.19715",
+     "2612.19550",
+     "2612.19717",
+     "2612.19352",
+     "2612.19531",
+     "2612.19636",
+     "2612.19738",
+     "2612.19756",
+     "2612.19785",
+     "2612.19892",
+     "2612.19910"
+    ],
+    "count": 13,
+    "trend": {
+     "label": "rising",
+     "n": 13,
+     "of": 372,
+     "per_1k": 34.95,
+     "baseline": {
+      "n": 946,
+      "papers": 47245,
+      "per_1k": 20.02,
+      "weeks": 12
+     },
+     "lift": 1.74,
+     "score": 5.1
+    }
+   },
+   {
+    "name": "Humanoid whole-body control",
+    "about": "Humanoid and quadruped controllers learn locomotion and skills from demonstrations and RL.",
+    "terms": [
+     "whole-body"
+    ],
+    "paper_ids": [
+     "2612.19342",
+     "2612.19352",
+     "2612.19425",
+     "2612.19473",
+     "2612.19531",
+     "2612.19554",
+     "2612.19794",
+     "2612.19799"
+    ],
+    "count": 8,
+    "trend": {
+     "label": "rising",
+     "n": 8,
+     "of": 372,
+     "per_1k": 21.51,
+     "baseline": {
+      "n": 374,
+      "papers": 47245,
+      "per_1k": 7.92,
+      "weeks": 12
+     },
+     "lift": 2.71,
+     "score": 4.788
+    }
+   },
+   {
+    "name": "Vision-language models",
+    "about": "Vision-language models handle OCR, GUI action explanation, table reading, and medical segmentation.",
+    "terms": [
+     "vision-language models"
+    ],
+    "paper_ids": [
+     "2612.19433",
+     "2612.19129",
+     "2612.19140",
+     "2612.19141",
+     "2612.19135",
+     "2612.19143",
+     "2612.19153",
+     "2612.19155",
+     "2612.19168",
+     "2612.19176",
+     "2612.19192",
+     "2612.19218",
+     "2612.19314",
+     "2612.19511",
+     "2612.19513",
+     "2612.19677",
+     "2612.19683",
+     "2612.19830",
+     "2612.19862"
+    ],
+    "count": 19,
+    "trend": {
+     "label": "hot",
+     "n": 19,
+     "of": 372,
+     "per_1k": 51.08,
+     "baseline": {
+      "n": 2137,
+      "papers": 47245,
+      "per_1k": 45.23,
+      "weeks": 12
+     },
+     "lift": 1.13,
+     "score": 4.654
+    }
+   },
+   {
+    "name": "Benchmark auditing",
+    "about": "Audits expose sandbagging, batch drift, and disagreeing redundancy diagnostics in LLM evaluation.",
+    "terms": [
+     "failure modes"
+    ],
+    "paper_ids": [
+     "2612.19213",
+     "2612.19345",
+     "2612.19407",
+     "2612.19108",
+     "2612.19511",
+     "2612.19624",
+     "2612.19722",
+     "2612.19729",
+     "2612.19869",
+     "2612.19969"
+    ],
+    "count": 10,
+    "trend": {
+     "label": "rising",
+     "n": 10,
+     "of": 372,
+     "per_1k": 26.88,
+     "baseline": {
+      "n": 718,
+      "papers": 47245,
+      "per_1k": 15.2,
+      "weeks": 12
+     },
+     "lift": 1.77,
+     "score": 4.576
+    }
+   },
+   {
+    "name": "MoE serving",
+    "about": "Sparse MoE serving compresses expert scales, prunes experts for speculative decoding, and accelerates vision MoEs.",
+    "terms": [
+     "MoE"
+    ],
+    "paper_ids": [
+     "2612.19178",
+     "2612.19204",
+     "2612.19608",
+     "2612.19180",
+     "2612.19100",
+     "2612.19629",
+     "2612.19754",
+     "2612.19902"
+    ],
+    "count": 8,
+    "trend": {
+     "label": "rising",
+     "n": 8,
+     "of": 372,
+     "per_1k": 21.51,
+     "baseline": {
+      "n": 456,
+      "papers": 47245,
+      "per_1k": 9.65,
+      "weeks": 12
+     },
+     "lift": 2.23,
+     "score": 4.488
+    }
+   },
+   {
+    "name": "KV cache",
+    "about": "KV-cache compression and caption-indexed sparse visual memory support long-context and streaming video inference.",
+    "terms": [
+     "key-value"
+    ],
+    "paper_ids": [
+     "2612.19683",
+     "2612.19178",
+     "2612.19152",
+     "2612.19179",
+     "2612.19717",
+     "2612.19731",
+     "2612.19852"
+    ],
+    "count": 7,
+    "trend": {
+     "label": "rising",
+     "n": 7,
+     "of": 372,
+     "per_1k": 18.82,
+     "baseline": {
+      "n": 387,
+      "papers": 47245,
+      "per_1k": 8.19,
+      "weeks": 12
+     },
+     "lift": 2.29,
+     "score": 4.222
+    }
+   },
+   {
+    "name": "Tool-call security",
+    "about": "Rowhammer attacks hijack agent tool calls while MCP exposes frontend actions as tools.",
+    "terms": [
+     "tool calling"
+    ],
+    "paper_ids": [
+     "2612.19419",
+     "2612.19621",
+     "2612.19310",
+     "2612.19731",
+     "2612.19570",
+     "2612.19785",
+     "2612.19882"
+    ],
+    "count": 7,
+    "trend": {
+     "label": "rising",
+     "n": 7,
+     "of": 372,
+     "per_1k": 18.82,
+     "baseline": {
+      "n": 469,
+      "papers": 47245,
+      "per_1k": 9.93,
+      "weeks": 12
+     },
+     "lift": 1.89,
+     "score": 3.954
+    }
+   },
+   {
+    "name": "Echocardiography",
+    "about": "Echocardiography models assess ventricular function, ejection fraction, and myocardial infarction.",
+    "terms": [
+     "Ventricular"
+    ],
+    "paper_ids": [
+     "2612.19134",
+     "2612.19226",
+     "2612.19293",
+     "2612.19380"
+    ],
+    "count": 4,
+    "trend": {
+     "label": "steady",
+     "n": 4,
+     "of": 372,
+     "per_1k": 10.75,
+     "baseline": {
+      "n": 22,
+      "papers": 47245,
+      "per_1k": 0.47,
+      "weeks": 12
+     },
+     "lift": 22.58,
+     "score": 3.9
+    }
+   },
+   {
+    "name": "Pathology",
+    "about": "Pathology and whole-slide models classify skin lesions and suffer scanner shift.",
+    "terms": [
+     "pathology"
+    ],
+    "paper_ids": [
+     "2612.19220",
+     "2612.19332",
+     "2612.19138",
+     "2612.19135",
+     "2612.19564",
+     "2612.19635"
+    ],
+    "count": 6,
+    "trend": {
+     "label": "rising",
+     "n": 6,
+     "of": 372,
+     "per_1k": 16.13,
+     "baseline": {
+      "n": 343,
+      "papers": 47245,
+      "per_1k": 7.26,
+      "weeks": 12
+     },
+     "lift": 2.22,
+     "score": 3.835
+    }
+   },
+   {
+    "name": "LLM reasoning RL",
+    "about": "Process reward models and adaptive on/off-policy guidance improve LLM reasoning.",
+    "terms": [
+     "LLM reasoning"
+    ],
+    "paper_ids": [
+     "2612.19505",
+     "2612.19853",
+     "2612.19545",
+     "2612.19665",
+     "2612.19943"
+    ],
+    "count": 5,
+    "trend": {
+     "label": "rising",
+     "n": 5,
+     "of": 372,
+     "per_1k": 13.44,
+     "baseline": {
+      "n": 189,
+      "papers": 47245,
+      "per_1k": 4.0,
+      "weeks": 12
+     },
+     "lift": 3.35,
+     "score": 3.814
+    }
+   },
+   {
+    "name": "LLM agents",
+    "about": "LLM agents self-improve, coordinate, audit sandbagging, and drive autonomously.",
+    "terms": [
+     "LLM agents"
+    ],
+    "paper_ids": [
+     "2612.19209",
+     "2612.19277",
+     "2612.19345",
+     "2612.19363",
+     "2612.19233",
+     "2612.19419",
+     "2612.19424",
+     "2612.19499",
+     "2612.19624",
+     "2612.19732",
+     "2612.19882",
+     "2612.19887"
+    ],
+    "count": 12,
+    "trend": {
+     "label": "steady",
+     "n": 12,
+     "of": 372,
+     "per_1k": 32.26,
+     "baseline": {
+      "n": 1449,
+      "papers": 47245,
+      "per_1k": 30.67,
+      "weeks": 12
+     },
+     "lift": 1.05,
+     "score": 3.808
+    }
+   },
+   {
+    "name": "Forward pass",
+    "about": "Diffusion and rectified-flow models edit images, simulate anatomy, and generate images.",
+    "terms": [
+     "forward pass"
+    ],
+    "paper_ids": [
+     "2612.19053",
+     "2612.19206",
+     "2612.19230",
+     "2612.19232",
+     "2612.19421",
+     "2612.19628",
+     "2612.19762",
+     "2612.19886",
+     "2612.19947"
+    ],
+    "count": 9,
+    "trend": {
+     "label": "steady",
+     "n": 9,
+     "of": 372,
+     "per_1k": 24.19,
+     "baseline": {
+      "n": 876,
+      "papers": 47245,
+      "per_1k": 18.54,
+      "weeks": 12
+     },
+     "lift": 1.3,
+     "score": 3.805
+    }
+   }
+  ],
+  "themes": [
+   {
+    "name": "Medical imaging and clinical foundation models",
+    "summary": "Papers develop and audit medical imaging and clinical foundation models across endoscopy, echocardiography, CT, pathology, and microscopy. They address task-specific grading and measurement, multimodal surgical knowledge, scanner robustness, visual-token pruning, and anatomical consistency. Some focus on model pretraining and segmentation, while others evaluate reliability and clinical validity.",
+    "terms": [
+     "Mayo endoscopic severity grading",
+     "Cell Segmentation Foundation Model",
+     "Medical Vision-Language Models"
+    ],
+    "paper_ids": [
+     "2612.19125",
+     "2612.19134",
+     "2612.19135",
+     "2612.19138",
+     "2612.19141",
+     "2612.19146",
+     "2612.19160",
+     "2612.19176",
+     "2612.19181",
+     "2612.19188",
+     "2612.19190",
+     "2612.19192",
+     "2612.19193",
+     "2612.19203",
+     "2612.19220",
+     "2612.19293",
+     "2612.19311",
+     "2612.19332",
+     "2612.19456",
+     "2612.19458",
+     "2612.19482",
+     "2612.19554",
+     "2612.19564",
+     "2612.19635",
+     "2612.19652",
+     "2612.19656",
+     "2612.19794",
+     "2612.19805",
+     "2612.19815",
+     "2612.19845",
+     "2612.19850",
+     "2612.19862",
+     "2612.19954"
+    ],
+    "count": 33,
+    "trend": {
+     "terms": [
+      "Mayo endoscopic severity grading",
+      "Cell Segmentation Foundation Model",
+      "Medical Vision-Language Models"
+     ],
+     "today": {
+      "n": 5,
+      "of": 372
+     },
+     "w1": {
+      "n": 1,
+      "papers": 2497,
+      "per_1k": 0.4
+     },
+     "w4": {
+      "n": 17,
+      "papers": 15242,
+      "per_1k": 1.12
+     },
+     "w12": {
+      "n": 52,
+      "papers": 47245,
+      "per_1k": 1.1
+     },
+     "label": "steady"
+    }
+   },
+   {
+    "name": "Evaluation validity and benchmark auditing",
+    "summary": "These papers examine whether benchmarks and evaluations support valid conclusions, probing benchmark redundancy, cultural confounding, calibration and sorting, dataset leakage, and statistical audit design. They span language-model leaderboards, prediction markets, retrieval-augmented generation, molecular machine learning, speech architectures, and medical foundation models. Several propose audits or benchmarks, while others reveal failure modes in standard evaluation protocols.",
+    "terms": [
+     "benchmark redundancy",
+     "Identity Leakage",
+     "Preregistered Audit",
+     "LLM-as-a-Judge"
+    ],
+    "paper_ids": [
+     "2612.19047",
+     "2612.19048",
+     "2612.19068",
+     "2612.19069",
+     "2612.19174",
+     "2612.19185",
+     "2612.19202",
+     "2612.19212",
+     "2612.19213",
+     "2612.19226",
+     "2612.19275",
+     "2612.19300",
+     "2612.19309",
+     "2612.19345",
+     "2612.19378",
+     "2612.19414",
+     "2612.19481",
+     "2612.19552",
+     "2612.19575",
+     "2612.19590",
+     "2612.19722",
+     "2612.19738",
+     "2612.19752",
+     "2612.19764",
+     "2612.19826",
+     "2612.19860",
+     "2612.19864",
+     "2612.19880",
+     "2612.19959",
+     "2612.19971"
+    ],
+    "count": 30,
+    "trend": {
+     "terms": [
+      "benchmark redundancy",
+      "Identity Leakage",
+      "Preregistered Audit",
+      "LLM-as-a-Judge"
+     ],
+     "today": {
+      "n": 3,
+      "of": 372
+     },
+     "w1": {
+      "n": 2,
+      "papers": 2497,
+      "per_1k": 0.8
+     },
+     "w4": {
+      "n": 37,
+      "papers": 15242,
+      "per_1k": 2.43
+     },
+     "w12": {
+      "n": 131,
+      "papers": 47245,
+      "per_1k": 2.77
+     },
+     "label": "steady"
+    }
+   },
+   {
+    "name": "Robotics and vision-language-action models",
+    "summary": "These papers study robot learning and embodied control, spanning generative visuomotor policies, vision-language-action models, imitation learning diagnostics, humanoid locomotion, and navigation. They address collaboration, online reinforcement learning, reward modeling, spatial supervision, and demonstration collection. Some focus on policy generalization or safety, while others build datasets and systems for humanoids and guide robots.",
+    "terms": [
+     "Vision-Language-Action",
+     "Imitation-Learning Policies",
+     "Humanoid Locomotion",
+     "Visuomotor policies"
+    ],
+    "paper_ids": [
+     "2612.19197",
+     "2612.19296",
+     "2612.19314",
+     "2612.19323",
+     "2612.19325",
+     "2612.19342",
+     "2612.19352",
+     "2612.19403",
+     "2612.19425",
+     "2612.19473",
+     "2612.19520",
+     "2612.19531",
+     "2612.19535",
+     "2612.19550",
+     "2612.19599",
+     "2612.19612",
+     "2612.19615",
+     "2612.19655",
+     "2612.19693",
+     "2612.19742",
+     "2612.19756",
+     "2612.19774",
+     "2612.19790",
+     "2612.19798",
+     "2612.19799",
+     "2612.19868",
+     "2612.19876",
+     "2612.19892",
+     "2612.19947"
+    ],
+    "count": 29,
+    "trend": {
+     "terms": [
+      "Vision-Language-Action",
+      "Imitation-Learning Policies",
+      "Humanoid Locomotion",
+      "Visuomotor policies"
+     ],
+     "today": {
+      "n": 12,
+      "of": 372
+     },
+     "w1": {
+      "n": 81,
+      "papers": 2497,
+      "per_1k": 32.44
+     },
+     "w4": {
+      "n": 510,
+      "papers": 15242,
+      "per_1k": 33.46
+     },
+     "w12": {
+      "n": 1201,
+      "papers": 47245,
+      "per_1k": 25.42
+     },
+     "label": "steady"
+    }
+   },
+   {
+    "name": "Scientific ML and physics-informed modeling",
+    "summary": "Papers apply machine learning to scientific simulation, physical modeling, and domain-specific discovery, including data assimilation, turbulence closure, PDE solving, surrogate modeling, and perturbation prediction. They combine generative, transformer, graph, and physics-guided approaches with scientific constraints. Differences lie in whether they target physics simulation, biological sequence or perturbation data, or observational detection.",
+    "terms": [
+     "Data Assimilation",
+     "Perturbation atlases",
+     "Surrogate Model",
+     "Physics-Informed PDE Solving"
+    ],
+    "paper_ids": [
+     "2612.19106",
+     "2612.19110",
+     "2612.19115",
+     "2612.19127",
+     "2612.19154",
+     "2612.19157",
+     "2612.19165",
+     "2612.19214",
+     "2612.19216",
+     "2612.19223",
+     "2612.19231",
+     "2612.19232",
+     "2612.19276",
+     "2612.19302",
+     "2612.19362",
+     "2612.19370",
+     "2612.19380",
+     "2612.19408",
+     "2612.19415",
+     "2612.19487",
+     "2612.19549",
+     "2612.19569",
+     "2612.19646",
+     "2612.19817",
+     "2612.19870",
+     "2612.19893",
+     "2612.19902",
+     "2612.19937",
+     "2612.19956"
+    ],
+    "count": 29,
+    "trend": {
+     "terms": [
+      "Data Assimilation",
+      "Perturbation atlases",
+      "Surrogate Model",
+      "Physics-Informed PDE Solving"
+     ],
+     "today": {
+      "n": 6,
+      "of": 372
+     },
+     "w1": {
+      "n": 9,
+      "papers": 2497,
+      "per_1k": 3.6
+     },
+     "w4": {
+      "n": 43,
+      "papers": 15242,
+      "per_1k": 2.82
+     },
+     "w12": {
+      "n": 179,
+      "papers": 47245,
+      "per_1k": 3.79
+     },
+     "label": "steady"
+    }
+   },
+   {
+    "name": "LLM agents and tool-use systems",
+    "summary": "Papers build LLM agent systems and tool-use workflows across finance, cloud infrastructure, ocean acoustics, image editing, GUI analysis, medical imaging, Earth mapping, and circuit design. They emphasize orchestration, external tool execution, self-improvement from outcomes or failures, and domain-specific coordination. Some introduce benchmarks or runtimes, while others study tool effectiveness and agent self-evolution.",
+    "terms": [
+     "self-evolving agent",
+     "Multi-Agent Collaboration",
+     "tool calls",
+     "tool dispatch"
+    ],
+    "paper_ids": [
+     "2612.19065",
+     "2612.19067",
+     "2612.19114",
+     "2612.19124",
+     "2612.19140",
+     "2612.19153",
+     "2612.19155",
+     "2612.19200",
+     "2612.19209",
+     "2612.19229",
+     "2612.19233",
+     "2612.19299",
+     "2612.19310",
+     "2612.19363",
+     "2612.19399",
+     "2612.19424",
+     "2612.19445",
+     "2612.19497",
+     "2612.19545",
+     "2612.19555",
+     "2612.19557",
+     "2612.19621",
+     "2612.19718",
+     "2612.19732",
+     "2612.19887",
+     "2612.19943",
+     "2612.19969"
+    ],
+    "count": 27,
+    "trend": {
+     "terms": [
+      "self-evolving agent",
+      "Multi-Agent Collaboration",
+      "tool calls",
+      "tool dispatch"
+     ],
+     "today": {
+      "n": 10,
+      "of": 372
+     },
+     "w1": {
+      "n": 34,
+      "papers": 2497,
+      "per_1k": 13.62
+     },
+     "w4": {
+      "n": 178,
+      "papers": 15242,
+      "per_1k": 11.68
+     },
+     "w12": {
+      "n": 610,
+      "papers": 47245,
+      "per_1k": 12.91
+     },
+     "label": "steady"
+    }
+   },
+   {
+    "name": "Efficient LLM inference and serving",
+    "summary": "Papers optimize LLM inference and serving through speculative decoding, quantization, KV-cache and expert-scale compression, hardware acceleration, and scheduling. They analyze costs and latency, improve draft models and mixture-of-experts serving, and manage edge or multi-turn agent context. Some provide theoretical or economic analyses, while others introduce systems and algorithms.",
+    "terms": [
+     "Speculative Decoding",
+     "KV-Cache",
+     "prefix caching",
+     "weight-only quantization"
+    ],
+    "paper_ids": [
+     "2612.19053",
+     "2612.19087",
+     "2612.19178",
+     "2612.19180",
+     "2612.19204",
+     "2612.19368",
+     "2612.19412",
+     "2612.19421",
+     "2612.19471",
+     "2612.19499",
+     "2612.19570",
+     "2612.19625",
+     "2612.19665",
+     "2612.19674",
+     "2612.19702",
+     "2612.19709",
+     "2612.19715",
+     "2612.19725",
+     "2612.19731",
+     "2612.19754",
+     "2612.19852",
+     "2612.19886",
+     "2612.19903",
+     "2612.19911",
+     "2612.19916",
+     "2612.19950"
+    ],
+    "count": 26,
+    "trend": {
+     "terms": [
+      "Speculative Decoding",
+      "KV-Cache",
+      "prefix caching",
+      "weight-only quantization"
+     ],
+     "today": {
+      "n": 11,
+      "of": 372
+     },
+     "w1": {
+      "n": 48,
+      "papers": 2497,
+      "per_1k": 19.22
+     },
+     "w4": {
+      "n": 283,
+      "papers": 15242,
+      "per_1k": 18.57
+     },
+     "w12": {
+      "n": 811,
+      "papers": 47245,
+      "per_1k": 17.17
+     },
+     "label": "steady"
+    }
+   },
+   {
+    "name": "Multimodal and video understanding",
+    "summary": "Papers advance multimodal and video understanding across OCR, video retrieval, heliophysics, omni-modal reasoning, remote sensing, industrial anomaly detection, and empathetic evaluation. They address visual-token reduction, cross-modal interference, evidence attribution, synthetic physics supervision, and multimodal interaction. Some introduce benchmarks or datasets, while others propose models and compression methods.",
+    "terms": [
+     "Video Event Retrieval",
+     "omni-modal large language models",
+     "visual tokens",
+     "Multimodal Large Language Models"
+    ],
+    "paper_ids": [
+     "2612.19079",
+     "2612.19091",
+     "2612.19105",
+     "2612.19129",
+     "2612.19130",
+     "2612.19142",
+     "2612.19150",
+     "2612.19218",
+     "2612.19234",
+     "2612.19433",
+     "2612.19506",
+     "2612.19513",
+     "2612.19530",
+     "2612.19543",
+     "2612.19560",
+     "2612.19566",
+     "2612.19585",
+     "2612.19628",
+     "2612.19629",
+     "2612.19677",
+     "2612.19683",
+     "2612.19716",
+     "2612.19737",
+     "2612.19776",
+     "2612.19935",
+     "2612.19949"
+    ],
+    "count": 26,
+    "trend": {
+     "terms": [
+      "Video Event Retrieval",
+      "omni-modal large language models",
+      "visual tokens",
+      "Multimodal Large Language Models"
+     ],
+     "today": {
+      "n": 9,
+      "of": 372
+     },
+     "w1": {
+      "n": 70,
+      "papers": 2497,
+      "per_1k": 28.03
+     },
+     "w4": {
+      "n": 428,
+      "papers": 15242,
+      "per_1k": 28.08
+     },
+     "w12": {
+      "n": 1024,
+      "papers": 47245,
+      "per_1k": 21.67
+     },
+     "label": "steady"
+    }
+   },
+   {
+    "name": "Probabilistic inference and optimization theory",
+    "summary": "Papers develop probabilistic inference, statistical estimation, and optimization methods with theoretical guarantees and applied case studies. Topics include high-dimensional covariance estimation, variational training, gradient boosting, game solving, Gaussian-process control, Riemannian and Schrödinger-bridge optimization, and survival meta-learning. They differ in whether they focus on asymptotic theory, algorithm design, or control and planning applications.",
+    "terms": [
+     "variational inference",
+     "Gaussian Processes",
+     "gradient boosting",
+     "covariance matrices"
+    ],
+    "paper_ids": [
+     "2612.19059",
+     "2612.19128",
+     "2612.19235",
+     "2612.19313",
+     "2612.19337",
+     "2612.19355",
+     "2612.19386",
+     "2612.19495",
+     "2612.19524",
+     "2612.19588",
+     "2612.19606",
+     "2612.19627",
+     "2612.19641",
+     "2612.19650",
+     "2612.19659",
+     "2612.19714",
+     "2612.19719",
+     "2612.19814",
+     "2612.19818",
+     "2612.19854",
+     "2612.19910",
+     "2612.19912",
+     "2612.19966",
+     "2612.20031"
+    ],
+    "count": 24,
+    "trend": {
+     "terms": [
+      "variational inference",
+      "Gaussian Processes",
+      "gradient boosting",
+      "covariance matrices"
+     ],
+     "today": {
+      "n": 8,
+      "of": 372
+     },
+     "w1": {
+      "n": 29,
+      "papers": 2497,
+      "per_1k": 11.61
+     },
+     "w4": {
+      "n": 144,
+      "papers": 15242,
+      "per_1k": 9.45
+     },
+     "w12": {
+      "n": 482,
+      "papers": 47245,
+      "per_1k": 10.2
+     },
+     "label": "steady"
+    }
+   },
+   {
+    "name": "Diffusion, flow matching, and world models",
+    "summary": "Papers study generative modeling with diffusion, flow matching, and spiking or latent world models across images, video, portraits, editing, trajectory prediction, and planning. They address real-time generation, background preservation, trajectory control, planning in latent space, and theoretical convergence or sampling guarantees. Some focus on image and video synthesis, while others target world-model planning and action-conditioned prediction.",
+    "terms": [
+     "flow matching",
+     "world models",
+     "rectified flow",
+     "latent world models"
+    ],
+    "paper_ids": [
+     "2612.19132",
+     "2612.19163",
+     "2612.19169",
+     "2612.19171",
+     "2612.19179",
+     "2612.19206",
+     "2612.19224",
+     "2612.19301",
+     "2612.19374",
+     "2612.19422",
+     "2612.19475",
+     "2612.19565",
+     "2612.19636",
+     "2612.19711",
+     "2612.19733",
+     "2612.19747",
+     "2612.19749",
+     "2612.19828",
+     "2612.19919"
+    ],
+    "count": 19,
+    "trend": {
+     "terms": [
+      "flow matching",
+      "world models",
+      "rectified flow",
+      "latent world models"
+     ],
+     "today": {
+      "n": 16,
+      "of": 372
+     },
+     "w1": {
+      "n": 114,
+      "papers": 2497,
+      "per_1k": 45.65
+     },
+     "w4": {
+      "n": 870,
+      "papers": 15242,
+      "per_1k": 57.08
+     },
+     "w12": {
+      "n": 2314,
+      "papers": 47245,
+      "per_1k": 48.98
+     },
+     "label": "steady"
+    }
+   },
+   {
+    "name": "Safety, jailbreaks, and prompt injection",
+    "summary": "Papers examine model safety, adversarial manipulation, jailbreaks, prompt injection, watermarking, and repair of unsafe behaviors. They cover vision-language video attacks, multi-turn red teaming, transferable adversarial attacks, evaluation flaws, compiler optimization, and agent tool-call hijacking. Some propose defenses or repair methods, while others analyze vulnerabilities and evaluation practices.",
+    "terms": [
+     "prompt injection",
+     "jailbreak attacks",
+     "adversarial attacks",
+     "model repair"
+    ],
+    "paper_ids": [
+     "2612.19057",
+     "2612.19098",
+     "2612.19143",
+     "2612.19168",
+     "2612.19199",
+     "2612.19225",
+     "2612.19277",
+     "2612.19281",
+     "2612.19294",
+     "2612.19419",
+     "2612.19448",
+     "2612.19624",
+     "2612.19637",
+     "2612.19734",
+     "2612.19753",
+     "2612.19882"
+    ],
+    "count": 16,
+    "trend": {
+     "terms": [
+      "prompt injection",
+      "jailbreak attacks",
+      "adversarial attacks",
+      "model repair"
+     ],
+     "today": {
+      "n": 8,
+      "of": 372
+     },
+     "w1": {
+      "n": 20,
+      "papers": 2497,
+      "per_1k": 8.01
+     },
+     "w4": {
+      "n": 130,
+      "papers": 15242,
+      "per_1k": 8.53
+     },
+     "w12": {
+      "n": 385,
+      "papers": 47245,
+      "per_1k": 8.15
+     },
+     "label": "steady"
+    }
+   },
+   {
+    "name": "RL post-training and LLM reasoning",
+    "summary": "Papers study reinforcement learning post-training and reasoning, including verifiable-reward RL, process reward models, preference optimization, and recursive or tiny reasoning models. They analyze reward design, entropy collapse, generalization, numerical readouts, and systems cost. Some focus on methods and diagnostics, while others apply preference learning to personalization or cyber threat intelligence.",
+    "terms": [
+     "verifiable rewards",
+     "Process reward models",
+     "Direct Preference Optimization",
+     "reinforcement learning"
+    ],
+    "paper_ids": [
+     "2612.19051",
+     "2612.19131",
+     "2612.19194",
+     "2612.19334",
+     "2612.19335",
+     "2612.19383",
+     "2612.19411",
+     "2612.19439",
+     "2612.19505",
+     "2612.19522",
+     "2612.19654",
+     "2612.19717",
+     "2612.19853"
+    ],
+    "count": 13,
+    "trend": {
+     "terms": [
+      "verifiable rewards",
+      "Process reward models",
+      "Direct Preference Optimization",
+      "reinforcement learning"
+     ],
+     "today": {
+      "n": 27,
+      "of": 372
+     },
+     "w1": {
+      "n": 151,
+      "papers": 2497,
+      "per_1k": 60.47
+     },
+     "w4": {
+      "n": 1014,
+      "papers": 15242,
+      "per_1k": 66.53
+     },
+     "w12": {
+      "n": 3447,
+      "papers": 47245,
+      "per_1k": 72.96
+     },
+     "label": "steady"
+    }
+   },
+   {
+    "name": "Speech, audio, and biosignal modeling",
+    "summary": "Papers model speech, audio, and biosignals for recognition, conversion, detection, and clinical or wearable analysis. They span multilingual ASR, streaming accent conversion, long-context biosignal modeling, EEG decoding and Parkinson's detection, EMG gesture classification, and compact activity recognition. Some build foundation-model or streaming systems, while others focus on signal processing, evaluation, and low-resource deployment.",
+    "terms": [
+     "speech recognition",
+     "biosignal modeling",
+     "AI audio",
+     "Human activity recognition"
+    ],
+    "paper_ids": [
+     "2612.19049",
+     "2612.19050",
+     "2612.19056",
+     "2612.19189",
+     "2612.19230",
+     "2612.19364",
+     "2612.19514",
+     "2612.19523",
+     "2612.19610",
+     "2612.19694",
+     "2612.19896",
+     "2612.20022"
+    ],
+    "count": 12,
+    "trend": {
+     "terms": [
+      "speech recognition",
+      "biosignal modeling",
+      "AI audio",
+      "Human activity recognition"
+     ],
+     "today": {
+      "n": 5,
+      "of": 372
+     },
+     "w1": {
+      "n": 12,
+      "papers": 2497,
+      "per_1k": 4.81
+     },
+     "w4": {
+      "n": 62,
+      "papers": 15242,
+      "per_1k": 4.07
+     },
+     "w12": {
+      "n": 244,
+      "papers": 47245,
+      "per_1k": 5.16
+     },
+     "label": "steady"
+    }
+   }
+  ],
+  "highlights": [
+   {
+    "paper_id": "2612.19433",
+    "title": "OpenOCRv2 Technical Report: Towards the 2.0 Era of Open-Source General OCR Systems",
+    "authors": "Xingsong Ye, Yongkun Du, Yuchen Su et al.",
+    "categories": "cs.CV",
+    "upvotes": 4,
+    "significance": 4,
+    "theme": "Multimodal and video understanding",
+    "why": "OpenOCRv2 combines scalable data engine and efficient models to advance open-source OCR across scenes, documents, and languages, a practical release.",
+    "key_result": "OpenOCRv2 achieves state-of-the-art general OCR performance while maintaining inference speed comparable to leading systems, with fewer than 50M parameters per pipeline. In the dedicated OCR comparison, the AR pipeline ranks among the top three on 29 tasks.",
+    "evidence": [
+     "The AR pipeline ranks among the top three on 29 tasks in the dedicated OCR comparison.",
+     "With fewer than 50M parameters per pipeline, OpenOCRv2 achieves state-of-the-art general OCR performance while maintaining inference speed comparable to leading systems."
+    ],
+    "text_source": "fulltext"
+   },
+   {
+    "paper_id": "2612.19047",
+    "title": "The Correlation Mirage: Benchmark Dependence Collapses for Top-Performing LLMs",
+    "authors": "Raj Firke, Rajeswari Kannan",
+    "categories": "cs.CL cs.AI cs.LG stat.ME",
+    "upvotes": 0,
+    "significance": 4,
+    "theme": "Evaluation validity and benchmark auditing",
+    "why": "Uses copula dependence modeling on 4,497 models to show that standard Spearman-based benchmark redundancy collapses for top LLMs, a cautionary result for leaderboard interpretation.",
+    "key_result": "Using copula-based dependence modeling on 4,497 models (779 deduplicated models; 714 unique base-model families) from the Open LLM Leaderboard v2, the paper shows that benchmark pairs correlating at _S > 0.73 exhibit near-zero or reversed ranking agreement among top-performing models, with conditional Spearman reductions of up to 97%. It also reports that 47% of benchmark pairs follow copula families with zero asymptotic tail dependence despite strong bulk association.",
+    "evidence": [
+     "Using copula-based dependence modeling on 4,497 models (779 deduplicated models; 714 unique base-model families) from the Open LLM Leaderboard v2, we show this assumption fails dramatically: benchmark pairs correlating at _S > 0.73 show near-zero or reversed ranking agreement among top-performing models, with conditional Spearman reductions of up to 97%---findings that hold after cluster-robust inference at the base-model-family level ( 96% bootstrap stability for two of three headline pairs, BIC CIs entirely above zero).",
+     "The mechanism is non-Gaussian dependence structure: 47% of benchmark pairs follow copula families with zero asymptotic tail dependence despite strong bulk association ( BIC up to 585), confirmed by nonparametric validation requiring no parametric assumptions."
+    ],
+    "text_source": "fulltext"
+   },
+   {
+    "paper_id": "2612.19087",
+    "title": "Tokenomics 1: The Arithmetic of Large Language Model Inference -- Roofline Limits, KV-Cache Economics, and What API Prices Reveal about Model Size",
+    "authors": "Rajat Sainju",
+    "categories": "cs.LG cs.DC",
+    "upvotes": 0,
+    "significance": 4,
+    "theme": "Efficient LLM inference and serving",
+    "why": "Derives a first-principles roofline and KV-cache economic framework for LLM serving and inverts API prices to infer closed-model sizes, offering actionable systems insights.",
+    "key_result": "From the roofline the paper derives a ceiling on KV-cache bytes per token---about 3.3 kB at 100 B active parameters and 200 K context---and shows that five released full- or latent-attention models exceed their own ceilings at 128 K context by 24--170 , while a hybrid linear-attention design closes the gap to roughly 5 . Direct inversion of price to parameter count errs by 2.5--12 on models with disclosed specifications; calibration against an open-weight anchor is more robust but remains an order-of-magnitude bracket, and applied to prices current on 11 November 2026 it gives 70 B (Claude Sonnet 5.5, GPT-6.1 Sol) to 350 B (GPT-6 Astra) active parameters.",
+    "evidence": [
+     "From the roofline we derive a ceiling on KV-cache bytes per token, ^ = 2 /(L R)---about 3.3 kB at 100 B active parameters and 200 K context---and show that five released full- or latent-attention models exceed their own ceilings at 128 K context by 24--170 , while a hybrid linear-attention design closes the gap to roughly 5 .",
+     "Direct inversion of price to parameter count errs by 2.5--12 on models with disclosed specifications; calibration against an open-weight anchor is more robust but remains an order-of-magnitude bracket. Applied to prices current on 11 November 2026 it gives 70 B (Claude Sonnet 5.5, GPT-6.1 Sol) to 350 B (GPT-6 Astra) active parameters."
+    ],
+    "text_source": "fulltext"
+   },
+   {
+    "paper_id": "2612.19230",
+    "title": "cohere-transcribe-2.0: Robust speech recognition with timestamps",
+    "authors": "Julian Mack, Ekagra Ranjan, Shaun Cassini et al.",
+    "categories": "cs.LG cs.CL cs.SD",
+    "upvotes": 0,
+    "significance": 4,
+    "theme": "Speech, audio, and biosignal modeling",
+    "why": "Releases cohere-transcribe-2.0 open ASR models with top leaderboard results and efficient timestamping, likely to be widely used.",
+    "key_result": "We introduce cohere-transcribe-2.0, a family of two open automatic speech recognition models with 2B and 0.5B parameters, supporting 14 languages and released under the Apache 2.0 license. The 2B model ranks first among open models (third overall) on the Open ASR Leaderboard and also leads on the Far-field ASR Leaderboard.",
+    "evidence": [
+     "We introduce cohere-transcribe-2.0, a family of two open automatic speech recognition models with 2B and 0.5B parameters, supporting 14 languages and released under the Apache 2.0 license. The 2B model ranks first among open models (third overall) on the Open ASR Leaderboard and also leads on the Far-field ASR Leaderboard."
+    ],
+    "text_source": "fulltext"
+   },
+   {
+    "paper_id": "2612.19281",
+    "title": "SoK: Evaluation of Jailbreak Attacks on LLMs is Flawed (and How to Fix It)",
+    "authors": "Erion Cano, Sarah Abdelwahab Gaballah, Ivan Habernal",
+    "categories": "cs.CL cs.AI cs.CR",
+    "upvotes": 0,
+    "significance": 4,
+    "theme": "Evaluation validity and benchmark auditing",
+    "why": "A systematic analysis showing jailbreak evaluations suffer from dataset and scoring flaws, undermining many published safety claims and offering fixes.",
+    "key_result": "The paper examines the jailbreaking literature and shows that current jailbreak evaluations are flawed: the seven popular datasets used in most studies suffer from serious drawbacks such as poor lexical and stylistic diversity, distorted semantic structure, and inappropriate matching between adversary queries and violation categories, alongside practices such as overlooking the severity diversity of the forbidden queries, not covering languages other than English, and using coarse success schemes. It also identifies methodological drawbacks such as overreliance on simplistic binary schemes and proposes fixes, including a novel evaluation method that incorporates the relative severity weights of the evaluation queries.",
+    "evidence": [
+     "We observe that the popular datasets used in most of the studies suffer from serious limitations such as poor lexical and stylistic diversity, distorted semantic structure of the adversary queries, and non-optimal organization of those queries into violation categories. We also report other flawed practices such as overlooking the severity diversity of the forbidden queries, not covering languages other than English, and using coarse schemes for assessing the success or failure of the attacks. These issues invalidate frequent claims in the studies that their resulting jailbreaking risks are aligned with human perception.",
+     "Most of them utilize one of the seven popular datasets that we examined, which suffer from serious drawbacks such as lack of lexical and stylistic diversity, inappropriate matching between the adversary queries and the respective violation categories, and distorted semantic structure. We also identified methodological drawbacks related to overreliance on simplistic binary schemes for judging the success of the attacks and overlooking the severity differences in the data samples. Regarding the quality of the datasets, we propose a systematic method assisted by a stepwise clustering analysis for better categorization of the queries and a more stable semantic structure of the produced data collections.",
+     "Moreover, we propose a novel evaluation method that incorporates the relative severity weights of the evaluation queries for producing scores that are better aligned with the human perception of crimes and violations."
+    ],
+    "text_source": "fulltext"
+   },
+   {
+    "paper_id": "2612.19439",
+    "title": "One Model, Two Verdicts: When GRPO Sharpens and When It Expands, Measured Against Exact Luck Baselines",
+    "authors": "Zhenhao Zhang, Hancen Fan, Xinyi Yang",
+    "categories": "cs.LG cs.CL",
+    "upvotes": 0,
+    "significance": 4,
+    "theme": "RL post-training and LLM reasoning",
+    "why": "Uses exact luck baselines to show answer-only GRPO sharpens while reasoning GRPO expands pass@k, resolving a disputed RLVR question with careful statistics.",
+    "key_result": "With answer-only outputs, GRPO collapses onto one answer per problem: pass@1 rises from 0.025 to 0.117 and the base is certified ahead from k = 18 on, in every seed and checkpoint. With a reasoning prompt, the same recipe lifts the whole curve (pass@1 from 0.166 to 0.422; pass@1024 from 0.743 to 0.862), certified ahead at every k up to 1024 against the base at either decoding temperature.",
+    "evidence": [
+     "With answer-only outputs, GRPO collapses onto one answer per problem: pass@1 rises from 0.025 to 0.117 and the base is certified ahead from k = 18 on, in every seed and checkpoint. With a reasoning prompt, the same recipe lifts the whole curve (pass@1 from 0.166 to 0.422; pass@1024 from 0.743 to 0.862), certified ahead at every k up to 1024 against the base at either decoding temperature."
+    ],
+    "text_source": "abstract"
+   },
+   {
+    "paper_id": "2612.19531",
+    "title": "Tabletop Benchmarks Hide the Gap: Evaluating Frontier LLMs on Real Humanoids and Dexterous Hands",
+    "authors": "Current Robotics Research Team: Yaxuan Li, Yefei Chen, Zhongyi Zhou et al.",
+    "categories": "cs.RO",
+    "upvotes": 0,
+    "significance": 4,
+    "theme": "Robotics and vision-language-action models",
+    "why": "Introduces CurrentDojo, a real-robot benchmark showing tabletop evaluations hide large gaps on humanoid and dexterous-hand tasks, important for embodied LLM assessment.",
+    "key_result": "CurrentDojo is the first real-robot benchmark to compare frontier LLMs on whole-body humanoid control and high-DoF hand manipulation, comprising 18 tasks across four robot platforms, and model rankings shift across embodiments. Gemini 4 Neon leads on the fixed-base bimanual robot at 64.4% mean progress, while GPT-6.2 Astra scores 87.3 versus Gemini 4 Neon's 36.3 on the humanoid and 78.3 versus 45.0 on the dexterous hands.",
+    "evidence": [
+     "To reveal capability differences that tabletop evaluations may overlook, we introduce CurrentDojo, the first real-robot benchmark to compare frontier LLMs on whole-body humanoid control and high-DoF hand manipulation. CurrentDojo comprises 18 tasks across four robot platforms, spanning six capabilities: instruction following, active perception, loco-manipulation, terrain traversal, dexterous manipulation, and tool use.",
+     "On the fixed-base bimanual robot, scores remain relatively close, with Gemini 4 Neon leading at 64.4% mean progress.",
+     "Gemini 4 Neon leads GPT-6.2 Astra on the tabletop arms, with mean progress of 64.4 versus 56.5. The ranking reverses on the humanoid, where GPT-6.2 Astra scores 87.3 versus Gemini 4 Neon's 36.3, and on the dexterous hands, where GPT-6.2 Astra scores 78.3 versus 45.0."
+    ],
+    "text_source": "fulltext"
+   },
+   {
+    "paper_id": "2612.19656",
+    "title": "Simulating Patient Trajectories at Health-System Scale with a Generative EHR Foundation Model",
+    "authors": "Pawel Renc, Florent Pollet, Matthew McDermott et al.",
+    "categories": "cs.LG cs.AI",
+    "upvotes": 0,
+    "significance": 4,
+    "theme": "Medical imaging and clinical foundation models",
+    "why": "Evaluates a generative EHR foundation model across 43 acute-care tasks on 6M+ patients, matching task-specific models and validating health-system-scale simulation.",
+    "key_result": "Using EHR data from more than 6 million patients at Mass General Brigham, the pretrained generative model ETHOS matched or exceeded discrimination against a benchmark of 43 task-specific models on 40 tasks in returning patients and all 43 in each of the other two cohorts, sustaining 1-year office-visit discrimination as the benchmark declined (AUC 0.786 versus 0.687 for emergency visit or admission).",
+    "evidence": [
+     "Using EHR data from a source population of more than 6 million patients at Mass General Brigham, we pretrained one generative model, ETHOS, on eligible adult records from 2000 through 2024 and evaluated it without task-specific fine-tuning across 43 acute-care tasks spanning outpatient, emergency, inpatient and intensive care.",
+     "Against a benchmark of 43 task-specific models selected with MEDS-TAB AutoML, ETHOS matched or exceeded discrimination on 40 tasks in returning patients and all 43 in each of the other two cohorts, sustaining 1-year office-visit discrimination as the benchmark declined (AUC 0.786 versus 0.687 for emergency visit or admission)."
+    ],
+    "text_source": "abstract"
+   }
+  ],
+  "news": [
+   {
+    "source": "OpenAI",
+    "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+    "url": "https://openai.com/index/norad-tracks-santa-2026",
+    "published": "2026-12-14T20:00:00Z",
+    "fetched": true,
+    "page_status": 200,
+    "page_sha": "89384dc4a07ee3c58630dfd1c4605b5940bec055a2e9ac8a3c4e43aa52ab0a60",
+    "text_from": "page",
+    "text_sha": "bf204bbcd175ccb20024531bef4507ce6e6eebf2e7d9b1167c356f08052d2858",
+    "summary": "OpenAI and NORAD added a new experience in ChatGPT, the NORAD Holiday Workshop, with three activities: Dress Your Elf, Toy Workshop, and Story Creator. It is available among holiday activities on NORADSanta.org and builds on last year's collaboration."
+   },
+   {
+    "source": "OpenAI",
+    "title": "Meet Skydive",
+    "url": "https://openai.com/index/meet-skydive",
+    "published": "2026-12-14T18:00:00Z",
+    "fetched": true,
+    "page_status": 200,
+    "page_sha": "d6b32a3acda0fb7caf6c5e8b03a1ed04dd92018c051883a737d54fdfc16920c8",
+    "text_from": "page",
+    "text_sha": "ce8d8a6f1d2bd253613f6574772d40a353032eb0f19b5e452ab255ca7e7bff8c",
+    "summary": "OpenAI introduced Skydive, a computer-use interface in the ChatGPT desktop app for macOS that turns spoken or typed commands into actions at speeds over 10× faster than existing ChatGPT computer-use capabilities. It is rolling out to all Pro users outside the EEA, UK, and Switzerland, and to Business Premium users globally, using advances from the GPT-6 model family."
+   },
+   {
+    "source": "OpenAI",
+    "title": "Is insurance the answer?",
+    "url": "https://openai.com/index/is-insurance-the-answer",
+    "published": "2026-12-14T18:00:00Z",
+    "fetched": true,
+    "page_status": 200,
+    "page_sha": "9e549cc988425c45bf8afc97bb74de8efa95fc7379561e45aa530d66ab3c72de",
+    "text_from": "page",
+    "text_sha": "a892f3865d4999f16b9f03b38b8cf160585b8add3ed4353786f3ab351d4530c8",
+    "summary": "In an essay, Dean Ball argues that insurance could provide a middle-ground mechanism for independent third-party technical assessment of frontier AI, using price discipline to balance safety and innovation. He contrasts government approval and purely advisory assessment as two extremes."
+   },
+   {
+    "source": "OpenAI",
+    "title": "Preserving human understanding in the age of superintelligence",
+    "url": "https://openai.com/index/preserving-human-understanding",
+    "published": "2026-12-14T12:00:00Z",
+    "fetched": true,
+    "page_status": 200,
+    "page_sha": "81a6cffcf69408ffb468a082f5e3f786d67b15731e91e4c62f74a66e56c91160",
+    "text_from": "page",
+    "text_sha": "5e845dc3cf86781a8c41ba7c3e29f2b8532205724c8e33c4bf756add12921a49",
+    "summary": "Kai Chen and OpenAI argue that preserving human understanding and agency should be an explicit goal in the age of superintelligence, even if that means accepting slower progress with less efficient systems. They say models should explain their outputs and help develop abstractions, with AI research requiring a higher standard of understanding."
+   },
+   {
+    "source": "Microsoft Research",
+    "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+    "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+    "published": "2026-12-14T17:01:03Z",
+    "fetched": true,
+    "page_status": 200,
+    "page_sha": "abc6d06350e7415bc5aec7ab49f46d79af6df50edc6203ff2903dde77a51ab23",
+    "text_from": "page",
+    "text_sha": "c1fad354e0af0b42e054df6214748b9accddd888811927caf5fd1a0809d3519c",
+    "summary": "Microsoft Azure researchers showed that edits to 0.04–0.39% of weights removed refusal behavior from Qwen3-14B and Qwen3.5-27B while largely preserving benchmark performance. With the Fool's Gold defense, 53–96% of useful-looking answers to harmful requests still carried a critical flaw, compared with 0–32% without the defense."
+   },
+   {
+    "source": "NVIDIA",
+    "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+    "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+    "published": "2026-12-14T17:00:57Z",
+    "fetched": true,
+    "page_status": 200,
+    "page_sha": "323e38b9c8f4626558553e068db4b018b193fc9d53ef4426688c9bfe2c2a0ab7",
+    "text_from": "page",
+    "text_sha": "d1179f5700988d95c2ec78c58f447c41a4fbb69d719521c1eb2d29abef3533bf",
+    "summary": "NVIDIA's Nemotron blog argues companies should invest in their own knowledge, evaluations, and workflows for post-training open models as models keep changing. It cites Glean reporting about 50% lower latency and 25% fewer tokens, and Scale AI and Skydance reporting 5x faster responses and about 40x lower inference costs with a post-trained Nemotron model."
+   },
+   {
+    "source": "NVIDIA Developer",
+    "title": "NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin",
+    "url": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/",
+    "published": "2026-12-14T17:00:00Z",
+    "fetched": true,
+    "page_status": 200,
+    "page_sha": "fc007e1620cc56b868617075e871ba276adeefbfa55a3b26b5de19e6e12a84e6",
+    "text_from": "page",
+    "text_sha": "d8cc3f2d6b32adc4a865695b581bd7eb1f112d24227d310167680fa66fa03ae4",
+    "summary": "In MLPerf Training v6.1, TensorRT LLM submissions achieved the fastest times to train on NVIDIA Vera Rubin at 56, 64, and 1,024 GPUs in the Qwen3.5 397B GRPO benchmark. A 56-GPU submission reached 28.47 minutes and a Nebius 64-GPU submission reached 24.82 minutes."
+   },
+   {
+    "source": "NVIDIA Developer",
+    "title": "Discover Reusable MIP Algorithms with Coding Agents and NVIDIA cuOpt",
+    "url": "https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt/",
+    "published": "2026-12-14T17:00:00Z",
+    "fetched": true,
+    "page_status": 200,
+    "page_sha": "c2b1def88c3262c8b73d076c7bf0fb60ef329c7225141392cb96f5c9c4281c08",
+    "text_from": "page",
+    "text_sha": "7bb9c8f48e8ee7543ddf735a88880276c1dac8a6a01d1fb70c468935634a969b",
+    "summary": "NVIDIA introduced the cuopt-mip-algorithm-discovery skill, which guides coding agents through autonomous experiments to develop reusable mixed-integer programming algorithms with cuOpt. With a three-hour research budget, the agent reduced the average optimality gap more than 100-fold to 0.67% on four held-out instances versus default cuOpt settings under a 10-minute solve-time limit."
+   },
+   {
+    "source": "Hugging Face",
+    "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+    "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+    "published": "2026-12-14T21:49:44Z",
+    "fetched": true,
+    "page_status": 200,
+    "page_sha": "74393bef333dd4f6e971026434a54fb679066fc34c74384a00d0196364eabfc7",
+    "text_from": "page",
+    "text_sha": "9ed8e81f42548b78ca3d02a71bc87d7846d1479a65c4f507b4cf9569d8af3157",
+    "summary": "IBM Research's Programmatic Inference compiles requests into Python programs with model calls, checks, and repair using Mellea, with a LoRA-trained Program Generator and a Granite base-model Executor. Across seven instruction-following benchmarks, it raised average scores by 4.7 points at 3B and 5.3 points at 8B, with 3B ProgInf reaching direct 8B performance (42.1 vs. 41.0)."
+   },
+   {
+    "source": "AWS Machine Learning",
+    "title": "From pilot to production: What it takes to deploy AWS Quick at enterprise scale",
+    "url": "https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale/",
+    "published": "2026-12-14T20:02:11Z",
+    "fetched": true,
+    "page_status": 200,
+    "page_sha": "4c50b9be75446341c997bf4998a46b2a5a934baf968c1b12bb5fda2fbfb6fc86",
+    "text_from": "page",
+    "text_sha": "cad5346d832045b9dac7b23a0936dde7386eef8feb62db199b56170b9252ea54",
+    "summary": "AWS outlines guidance from production deployments of AWS Quick around four dimensions: Govern, Integrate, Enable, and Measure. It cites DXC Technology scaling Quick to 115,000 employees in 70 countries and a survey in which 63% of 544 enterprises rated security a very significant challenge to scaling their AI stack."
+   },
+   {
+    "source": "AWS Machine Learning",
+    "title": "re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands",
+    "url": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/",
+    "published": "2026-12-14T18:44:07Z",
+    "fetched": true,
+    "page_status": 200,
+    "page_sha": "8bbe93437b0233eb99a336ab3e98fb8f0127f3fc6a8da42965dafebea026f351",
+    "text_from": "page",
+    "text_sha": "361d52b38ab1b33d5ef9854d158882cd55983b44d61ed3f00f716291ba2da975",
+    "summary": "AWS recap of re:Invent 2026 covers Amazon Bedrock Gateway in gated preview for per-request governance and dollar budgets, and smart routing in gated preview, which early results show at comparable quality with 40–50% lower inference cost. It also cites Monday.com matching its most capable models at an average of 57% lower cost."
+   },
+   {
+    "source": "BAIR",
+    "title": "BAIR at CDC 2026",
+    "url": "https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/",
+    "published": "2026-12-14T09:00:00Z",
+    "fetched": true,
+    "page_status": 200,
+    "page_sha": "f79b3ba62ce8dde2adbf6aadc7063c65062b3e98423b460a0b7a38ba4473177f",
+    "text_from": "page",
+    "text_sha": "60c55769a0995060157bea4de291013a82d2a15d97f2bef169d2a2ce28a3a432",
+    "summary": "BAIR lists Berkeley-affiliated participation at the 65th IEEE Conference on Decision and Control, held December 15–18, 2026, in Honolulu, with workshops on December 14. Berkeley researchers are presenting 30 papers on topics including safe learning, predictive control, robotics, and multi-agent systems."
+   },
+   {
+    "source": "BAIR",
+    "title": "Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization",
+    "url": "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/",
+    "published": "2026-12-14T08:00:00Z",
+    "fetched": true,
+    "page_status": 200,
+    "page_sha": "ed7048fc5758ea5b9e2436c97d9a58ea29db32f1d322edf2fde8516d6bc847ea",
+    "text_from": "page",
+    "text_sha": "67dbe1c032ef661fea8c2399086a615f75dce3a3530832e9a38f34c39dfa4b66",
+    "summary": "A NeurIPS 2026 paper on Rosetta Neurons reports that the population of universal MLP neurons follows a sublinear power law in model size and becomes more selective with scale, described as a Neuron Polarization Effect. The authors develop an analytical model linking these trends to superposition."
+   }
+  ]
+ },
+ "zh": {
+  "stats": {
+   "total": 372,
+   "per_category": [
+    {
+     "category": "cs.AI",
+     "n": 135,
+     "primary": 55
+    },
+    {
+     "category": "cs.LG",
+     "n": 134,
+     "primary": 70
+    },
+    {
+     "category": "cs.CV",
+     "n": 121,
+     "primary": 105
+    },
+    {
+     "category": "cs.CL",
+     "n": 54,
+     "primary": 31
+    },
+    {
+     "category": "cs.RO",
+     "n": 39,
+     "primary": 33
+    },
+    {
+     "category": "stat.ML",
+     "n": 18,
+     "primary": 10
+    },
+    {
+     "category": "cs.IR",
+     "n": 10,
+     "primary": 7
+    },
+    {
+     "category": "cs.MA",
+     "n": 7,
+     "primary": 1
+    },
+    {
+     "category": "cs.NE",
+     "n": 5,
+     "primary": 0
+    }
+   ],
+   "avg_4w": 864.8,
+   "days_4w": 20,
+   "vs_avg": 0.43
+  },
+  "keywords": [
+   {
+    "name": "医学图像分割",
+    "about": "分割模型在医学影像模态中勾勒肿瘤、病变、细胞和解剖结构。",
+    "terms": [
+     "Dice",
+     "imaging modalities",
+     "lesion",
+     "medical image"
+    ],
+    "paper_ids": [
+     "2612.19188",
+     "2612.19203",
+     "2612.19190",
+     "2612.19181",
+     "2612.19456",
+     "2612.19125",
+     "2612.19153",
+     "2612.19176",
+     "2612.19192",
+     "2612.19193",
+     "2612.19220",
+     "2612.19311",
+     "2612.19398",
+     "2612.19482",
+     "2612.19564",
+     "2612.19652",
+     "2612.19794",
+     "2612.19805",
+     "2612.19815",
+     "2612.19845",
+     "2612.19850",
+     "2612.19954",
+     "2612.20031"
+    ],
+    "count": 23,
+    "trend": {
+     "label": "rising",
+     "n": 23,
+     "of": 372,
+     "per_1k": 61.83,
+     "baseline": {
+      "n": 799,
+      "papers": 47245,
+      "per_1k": 16.91,
+      "weeks": 12
+     },
+     "lift": 3.65,
+     "score": 8.826
+    }
+   },
+   {
+    "name": "语音与生物信号建模",
+    "about": "流式生物信号模型和鲁棒语音识别处理生理信号和带时间戳的转录。",
+    "terms": [
+     "foundation model",
+     "feature extraction"
+    ],
+    "paper_ids": [
+     "2612.19056",
+     "2612.19049",
+     "2612.19057",
+     "2612.19091",
+     "2612.19138",
+     "2612.19142",
+     "2612.19160",
+     "2612.19165",
+     "2612.19181",
+     "2612.19192",
+     "2612.19220",
+     "2612.19226",
+     "2612.19233",
+     "2612.19332",
+     "2612.19364",
+     "2612.19434",
+     "2612.19473",
+     "2612.19520",
+     "2612.19523",
+     "2612.19553",
+     "2612.19573",
+     "2612.19585",
+     "2612.19635",
+     "2612.19656",
+     "2612.19690",
+     "2612.19727",
+     "2612.19752",
+     "2612.19876",
+     "2612.19921",
+     "2612.19954"
+    ],
+    "count": 30,
+    "trend": {
+     "label": "rising",
+     "n": 30,
+     "of": 372,
+     "per_1k": 80.65,
+     "baseline": {
+      "n": 2178,
+      "papers": 47245,
+      "per_1k": 46.1,
+      "weeks": 12
+     },
+     "lift": 1.75,
+     "score": 6.932
+    }
+   },
+   {
+    "name": "解剖建模与模拟",
+    "about": "解剖先验、数字孪生和模拟患者支持医学影像和手术。",
+    "terms": [
+     "anatomical",
+     "anatomy"
+    ],
+    "paper_ids": [
+     "2612.19554",
+     "2612.19636",
+     "2612.19380",
+     "2612.19482",
+     "2612.19135",
+     "2612.19188",
+     "2612.19311",
+     "2612.19445",
+     "2612.19652",
+     "2612.19794",
+     "2612.19815",
+     "2612.19850",
+     "2612.19862",
+     "2612.19954"
+    ],
+    "count": 14,
+    "trend": {
+     "label": "rising",
+     "n": 14,
+     "of": 372,
+     "per_1k": 37.63,
+     "baseline": {
+      "n": 577,
+      "papers": 47245,
+      "per_1k": 12.21,
+      "weeks": 12
+     },
+     "lift": 3.08,
+     "score": 6.648
+    }
+   },
+   {
+    "name": "VLA 操作",
+    "about": "视觉-语言-动作策略通过空间监督、量化和演示演化改进操作。",
+    "terms": [
+     "visual observations",
+     "real-robot"
+    ],
+    "paper_ids": [
+     "2612.19612",
+     "2612.19323",
+     "2612.19715",
+     "2612.19550",
+     "2612.19717",
+     "2612.19352",
+     "2612.19531",
+     "2612.19636",
+     "2612.19738",
+     "2612.19756",
+     "2612.19785",
+     "2612.19892",
+     "2612.19910"
+    ],
+    "count": 13,
+    "trend": {
+     "label": "rising",
+     "n": 13,
+     "of": 372,
+     "per_1k": 34.95,
+     "baseline": {
+      "n": 946,
+      "papers": 47245,
+      "per_1k": 20.02,
+      "weeks": 12
+     },
+     "lift": 1.74,
+     "score": 5.1
+    }
+   },
+   {
+    "name": "人形全身控制",
+    "about": "人形和四足控制器从演示和 RL 中学习运动与技能。",
+    "terms": [
+     "whole-body"
+    ],
+    "paper_ids": [
+     "2612.19342",
+     "2612.19352",
+     "2612.19425",
+     "2612.19473",
+     "2612.19531",
+     "2612.19554",
+     "2612.19794",
+     "2612.19799"
+    ],
+    "count": 8,
+    "trend": {
+     "label": "rising",
+     "n": 8,
+     "of": 372,
+     "per_1k": 21.51,
+     "baseline": {
+      "n": 374,
+      "papers": 47245,
+      "per_1k": 7.92,
+      "weeks": 12
+     },
+     "lift": 2.71,
+     "score": 4.788
+    }
+   },
+   {
+    "name": "视觉-语言模型",
+    "about": "视觉-语言模型处理 OCR、GUI 动作解释、表格读取和医学分割。",
+    "terms": [
+     "vision-language models"
+    ],
+    "paper_ids": [
+     "2612.19433",
+     "2612.19129",
+     "2612.19140",
+     "2612.19141",
+     "2612.19135",
+     "2612.19143",
+     "2612.19153",
+     "2612.19155",
+     "2612.19168",
+     "2612.19176",
+     "2612.19192",
+     "2612.19218",
+     "2612.19314",
+     "2612.19511",
+     "2612.19513",
+     "2612.19677",
+     "2612.19683",
+     "2612.19830",
+     "2612.19862"
+    ],
+    "count": 19,
+    "trend": {
+     "label": "hot",
+     "n": 19,
+     "of": 372,
+     "per_1k": 51.08,
+     "baseline": {
+      "n": 2137,
+      "papers": 47245,
+      "per_1k": 45.23,
+      "weeks": 12
+     },
+     "lift": 1.13,
+     "score": 4.654
+    }
+   },
+   {
+    "name": "基准审计",
+    "about": "审计揭示 LLM 评估中的 sandbagging、批次漂移和不一致冗余诊断。",
+    "terms": [
+     "failure modes"
+    ],
+    "paper_ids": [
+     "2612.19213",
+     "2612.19345",
+     "2612.19407",
+     "2612.19108",
+     "2612.19511",
+     "2612.19624",
+     "2612.19722",
+     "2612.19729",
+     "2612.19869",
+     "2612.19969"
+    ],
+    "count": 10,
+    "trend": {
+     "label": "rising",
+     "n": 10,
+     "of": 372,
+     "per_1k": 26.88,
+     "baseline": {
+      "n": 718,
+      "papers": 47245,
+      "per_1k": 15.2,
+      "weeks": 12
+     },
+     "lift": 1.77,
+     "score": 4.576
+    }
+   },
+   {
+    "name": "MoE 服务",
+    "about": "稀疏 MoE 服务压缩专家规模、为投机解码剪枝专家，并加速视觉 MoE。",
+    "terms": [
+     "MoE"
+    ],
+    "paper_ids": [
+     "2612.19178",
+     "2612.19204",
+     "2612.19608",
+     "2612.19180",
+     "2612.19100",
+     "2612.19629",
+     "2612.19754",
+     "2612.19902"
+    ],
+    "count": 8,
+    "trend": {
+     "label": "rising",
+     "n": 8,
+     "of": 372,
+     "per_1k": 21.51,
+     "baseline": {
+      "n": 456,
+      "papers": 47245,
+      "per_1k": 9.65,
+      "weeks": 12
+     },
+     "lift": 2.23,
+     "score": 4.488
+    }
+   },
+   {
+    "name": "KV cache",
+    "about": "KV-cache 压缩和字幕索引的稀疏视觉记忆支持长上下文和流式视频推理。",
+    "terms": [
+     "key-value"
+    ],
+    "paper_ids": [
+     "2612.19683",
+     "2612.19178",
+     "2612.19152",
+     "2612.19179",
+     "2612.19717",
+     "2612.19731",
+     "2612.19852"
+    ],
+    "count": 7,
+    "trend": {
+     "label": "rising",
+     "n": 7,
+     "of": 372,
+     "per_1k": 18.82,
+     "baseline": {
+      "n": 387,
+      "papers": 47245,
+      "per_1k": 8.19,
+      "weeks": 12
+     },
+     "lift": 2.29,
+     "score": 4.222
+    }
+   },
+   {
+    "name": "工具调用安全",
+    "about": "Rowhammer 攻击劫持智能体工具调用，而 MCP 将前端动作暴露为工具。",
+    "terms": [
+     "tool calling"
+    ],
+    "paper_ids": [
+     "2612.19419",
+     "2612.19621",
+     "2612.19310",
+     "2612.19731",
+     "2612.19570",
+     "2612.19785",
+     "2612.19882"
+    ],
+    "count": 7,
+    "trend": {
+     "label": "rising",
+     "n": 7,
+     "of": 372,
+     "per_1k": 18.82,
+     "baseline": {
+      "n": 469,
+      "papers": 47245,
+      "per_1k": 9.93,
+      "weeks": 12
+     },
+     "lift": 1.89,
+     "score": 3.954
+    }
+   },
+   {
+    "name": "超声心动图",
+    "about": "超声心动图模型评估心室功能、射血分数和心肌梗死。",
+    "terms": [
+     "Ventricular"
+    ],
+    "paper_ids": [
+     "2612.19134",
+     "2612.19226",
+     "2612.19293",
+     "2612.19380"
+    ],
+    "count": 4,
+    "trend": {
+     "label": "steady",
+     "n": 4,
+     "of": 372,
+     "per_1k": 10.75,
+     "baseline": {
+      "n": 22,
+      "papers": 47245,
+      "per_1k": 0.47,
+      "weeks": 12
+     },
+     "lift": 22.58,
+     "score": 3.9
+    }
+   },
+   {
+    "name": "病理学",
+    "about": "病理学和全切片模型对皮肤病变进行分类，并遭受扫描仪偏移影响。",
+    "terms": [
+     "pathology"
+    ],
+    "paper_ids": [
+     "2612.19220",
+     "2612.19332",
+     "2612.19138",
+     "2612.19135",
+     "2612.19564",
+     "2612.19635"
+    ],
+    "count": 6,
+    "trend": {
+     "label": "rising",
+     "n": 6,
+     "of": 372,
+     "per_1k": 16.13,
+     "baseline": {
+      "n": 343,
+      "papers": 47245,
+      "per_1k": 7.26,
+      "weeks": 12
+     },
+     "lift": 2.22,
+     "score": 3.835
+    }
+   },
+   {
+    "name": "LLM 推理 RL",
+    "about": "过程奖励模型和自适应 on/off-policy 引导改进 LLM 推理。",
+    "terms": [
+     "LLM reasoning"
+    ],
+    "paper_ids": [
+     "2612.19505",
+     "2612.19853",
+     "2612.19545",
+     "2612.19665",
+     "2612.19943"
+    ],
+    "count": 5,
+    "trend": {
+     "label": "rising",
+     "n": 5,
+     "of": 372,
+     "per_1k": 13.44,
+     "baseline": {
+      "n": 189,
+      "papers": 47245,
+      "per_1k": 4.0,
+      "weeks": 12
+     },
+     "lift": 3.35,
+     "score": 3.814
+    }
+   },
+   {
+    "name": "LLM 智能体",
+    "about": "LLM 智能体自我改进、协调、审计 sandbagging 并自主驾驶。",
+    "terms": [
+     "LLM agents"
+    ],
+    "paper_ids": [
+     "2612.19209",
+     "2612.19277",
+     "2612.19345",
+     "2612.19363",
+     "2612.19233",
+     "2612.19419",
+     "2612.19424",
+     "2612.19499",
+     "2612.19624",
+     "2612.19732",
+     "2612.19882",
+     "2612.19887"
+    ],
+    "count": 12,
+    "trend": {
+     "label": "steady",
+     "n": 12,
+     "of": 372,
+     "per_1k": 32.26,
+     "baseline": {
+      "n": 1449,
+      "papers": 47245,
+      "per_1k": 30.67,
+      "weeks": 12
+     },
+     "lift": 1.05,
+     "score": 3.808
+    }
+   },
+   {
+    "name": "前向传播",
+    "about": "扩散和 rectified-flow 模型编辑图像、模拟解剖结构并生成图像。",
+    "terms": [
+     "forward pass"
+    ],
+    "paper_ids": [
+     "2612.19053",
+     "2612.19206",
+     "2612.19230",
+     "2612.19232",
+     "2612.19421",
+     "2612.19628",
+     "2612.19762",
+     "2612.19886",
+     "2612.19947"
+    ],
+    "count": 9,
+    "trend": {
+     "label": "steady",
+     "n": 9,
+     "of": 372,
+     "per_1k": 24.19,
+     "baseline": {
+      "n": 876,
+      "papers": 47245,
+      "per_1k": 18.54,
+      "weeks": 12
+     },
+     "lift": 1.3,
+     "score": 3.805
+    }
+   }
+  ],
+  "themes": [
+   {
+    "name": "医学影像与临床基础模型",
+    "summary": "论文开发并审计内窥镜、超声心动图、CT、病理学和显微镜领域的医学影像与临床基础模型。它们涉及任务特定的分级和测量、多模态手术知识、扫描仪鲁棒性、视觉 token 剪枝和解剖一致性。有些侧重于模型预训练和分割，而另一些则评估可靠性和临床有效性。",
+    "terms": [
+     "Mayo endoscopic severity grading",
+     "Cell Segmentation Foundation Model",
+     "Medical Vision-Language Models"
+    ],
+    "paper_ids": [
+     "2612.19125",
+     "2612.19134",
+     "2612.19135",
+     "2612.19138",
+     "2612.19141",
+     "2612.19146",
+     "2612.19160",
+     "2612.19176",
+     "2612.19181",
+     "2612.19188",
+     "2612.19190",
+     "2612.19192",
+     "2612.19193",
+     "2612.19203",
+     "2612.19220",
+     "2612.19293",
+     "2612.19311",
+     "2612.19332",
+     "2612.19456",
+     "2612.19458",
+     "2612.19482",
+     "2612.19554",
+     "2612.19564",
+     "2612.19635",
+     "2612.19652",
+     "2612.19656",
+     "2612.19794",
+     "2612.19805",
+     "2612.19815",
+     "2612.19845",
+     "2612.19850",
+     "2612.19862",
+     "2612.19954"
+    ],
+    "count": 33,
+    "trend": {
+     "terms": [
+      "Mayo endoscopic severity grading",
+      "Cell Segmentation Foundation Model",
+      "Medical Vision-Language Models"
+     ],
+     "today": {
+      "n": 5,
+      "of": 372
+     },
+     "w1": {
+      "n": 1,
+      "papers": 2497,
+      "per_1k": 0.4
+     },
+     "w4": {
+      "n": 17,
+      "papers": 15242,
+      "per_1k": 1.12
+     },
+     "w12": {
+      "n": 52,
+      "papers": 47245,
+      "per_1k": 1.1
+     },
+     "label": "steady"
+    }
+   },
+   {
+    "name": "评估有效性与基准审计",
+    "summary": "这些论文考察基准和评估是否支持有效结论，探究基准冗余、文化混杂、校准与排序、数据集泄漏以及统计审计设计。它们涵盖语言模型排行榜、预测市场、检索增强生成、分子机器学习、语音架构和医学基础模型。一些论文提出审计或基准，而另一些则揭示标准评估协议中的失效模式。",
+    "terms": [
+     "benchmark redundancy",
+     "Identity Leakage",
+     "Preregistered Audit",
+     "LLM-as-a-Judge"
+    ],
+    "paper_ids": [
+     "2612.19047",
+     "2612.19048",
+     "2612.19068",
+     "2612.19069",
+     "2612.19174",
+     "2612.19185",
+     "2612.19202",
+     "2612.19212",
+     "2612.19213",
+     "2612.19226",
+     "2612.19275",
+     "2612.19300",
+     "2612.19309",
+     "2612.19345",
+     "2612.19378",
+     "2612.19414",
+     "2612.19481",
+     "2612.19552",
+     "2612.19575",
+     "2612.19590",
+     "2612.19722",
+     "2612.19738",
+     "2612.19752",
+     "2612.19764",
+     "2612.19826",
+     "2612.19860",
+     "2612.19864",
+     "2612.19880",
+     "2612.19959",
+     "2612.19971"
+    ],
+    "count": 30,
+    "trend": {
+     "terms": [
+      "benchmark redundancy",
+      "Identity Leakage",
+      "Preregistered Audit",
+      "LLM-as-a-Judge"
+     ],
+     "today": {
+      "n": 3,
+      "of": 372
+     },
+     "w1": {
+      "n": 2,
+      "papers": 2497,
+      "per_1k": 0.8
+     },
+     "w4": {
+      "n": 37,
+      "papers": 15242,
+      "per_1k": 2.43
+     },
+     "w12": {
+      "n": 131,
+      "papers": 47245,
+      "per_1k": 2.77
+     },
+     "label": "steady"
+    }
+   },
+   {
+    "name": "机器人与视觉-语言-动作模型",
+    "summary": "这些论文研究机器人学习和具身控制，涵盖生成式视觉运动策略、视觉-语言-动作模型、模仿学习诊断、人形运动控制和导航。它们涉及协作、在线强化学习、奖励建模、空间监督和演示收集。有些侧重策略泛化或安全性，而另一些则为人形机器人和导览机器人构建数据集和系统。",
+    "terms": [
+     "Vision-Language-Action",
+     "Imitation-Learning Policies",
+     "Humanoid Locomotion",
+     "Visuomotor policies"
+    ],
+    "paper_ids": [
+     "2612.19197",
+     "2612.19296",
+     "2612.19314",
+     "2612.19323",
+     "2612.19325",
+     "2612.19342",
+     "2612.19352",
+     "2612.19403",
+     "2612.19425",
+     "2612.19473",
+     "2612.19520",
+     "2612.19531",
+     "2612.19535",
+     "2612.19550",
+     "2612.19599",
+     "2612.19612",
+     "2612.19615",
+     "2612.19655",
+     "2612.19693",
+     "2612.19742",
+     "2612.19756",
+     "2612.19774",
+     "2612.19790",
+     "2612.19798",
+     "2612.19799",
+     "2612.19868",
+     "2612.19876",
+     "2612.19892",
+     "2612.19947"
+    ],
+    "count": 29,
+    "trend": {
+     "terms": [
+      "Vision-Language-Action",
+      "Imitation-Learning Policies",
+      "Humanoid Locomotion",
+      "Visuomotor policies"
+     ],
+     "today": {
+      "n": 12,
+      "of": 372
+     },
+     "w1": {
+      "n": 81,
+      "papers": 2497,
+      "per_1k": 32.44
+     },
+     "w4": {
+      "n": 510,
+      "papers": 15242,
+      "per_1k": 33.46
+     },
+     "w12": {
+      "n": 1201,
+      "papers": 47245,
+      "per_1k": 25.42
+     },
+     "label": "steady"
+    }
+   },
+   {
+    "name": "科学机器学习与物理信息建模",
+    "summary": "论文将机器学习应用于科学模拟、物理建模和领域特定发现，包括数据同化、湍流闭合、PDE 求解、代理建模和扰动预测。它们将生成式、transformer、图和物理引导方法与科学约束相结合。差异在于它们针对的是物理模拟、生物序列或扰动数据，还是观测检测。",
+    "terms": [
+     "Data Assimilation",
+     "Perturbation atlases",
+     "Surrogate Model",
+     "Physics-Informed PDE Solving"
+    ],
+    "paper_ids": [
+     "2612.19106",
+     "2612.19110",
+     "2612.19115",
+     "2612.19127",
+     "2612.19154",
+     "2612.19157",
+     "2612.19165",
+     "2612.19214",
+     "2612.19216",
+     "2612.19223",
+     "2612.19231",
+     "2612.19232",
+     "2612.19276",
+     "2612.19302",
+     "2612.19362",
+     "2612.19370",
+     "2612.19380",
+     "2612.19408",
+     "2612.19415",
+     "2612.19487",
+     "2612.19549",
+     "2612.19569",
+     "2612.19646",
+     "2612.19817",
+     "2612.19870",
+     "2612.19893",
+     "2612.19902",
+     "2612.19937",
+     "2612.19956"
+    ],
+    "count": 29,
+    "trend": {
+     "terms": [
+      "Data Assimilation",
+      "Perturbation atlases",
+      "Surrogate Model",
+      "Physics-Informed PDE Solving"
+     ],
+     "today": {
+      "n": 6,
+      "of": 372
+     },
+     "w1": {
+      "n": 9,
+      "papers": 2497,
+      "per_1k": 3.6
+     },
+     "w4": {
+      "n": 43,
+      "papers": 15242,
+      "per_1k": 2.82
+     },
+     "w12": {
+      "n": 179,
+      "papers": 47245,
+      "per_1k": 3.79
+     },
+     "label": "steady"
+    }
+   },
+   {
+    "name": "LLM 智能体与工具使用系统",
+    "summary": "论文构建了跨金融、云基础设施、海洋声学、图像编辑、GUI 分析、医学影像、地球测绘和电路设计的 LLM 智能体系统和工具使用工作流。它们强调编排、外部工具执行、从结果或失败中自我改进以及领域特定协调。有些引入基准或运行时，而另一些则研究工具有效性和智能体自我进化。",
+    "terms": [
+     "self-evolving agent",
+     "Multi-Agent Collaboration",
+     "tool calls",
+     "tool dispatch"
+    ],
+    "paper_ids": [
+     "2612.19065",
+     "2612.19067",
+     "2612.19114",
+     "2612.19124",
+     "2612.19140",
+     "2612.19153",
+     "2612.19155",
+     "2612.19200",
+     "2612.19209",
+     "2612.19229",
+     "2612.19233",
+     "2612.19299",
+     "2612.19310",
+     "2612.19363",
+     "2612.19399",
+     "2612.19424",
+     "2612.19445",
+     "2612.19497",
+     "2612.19545",
+     "2612.19555",
+     "2612.19557",
+     "2612.19621",
+     "2612.19718",
+     "2612.19732",
+     "2612.19887",
+     "2612.19943",
+     "2612.19969"
+    ],
+    "count": 27,
+    "trend": {
+     "terms": [
+      "self-evolving agent",
+      "Multi-Agent Collaboration",
+      "tool calls",
+      "tool dispatch"
+     ],
+     "today": {
+      "n": 10,
+      "of": 372
+     },
+     "w1": {
+      "n": 34,
+      "papers": 2497,
+      "per_1k": 13.62
+     },
+     "w4": {
+      "n": 178,
+      "papers": 15242,
+      "per_1k": 11.68
+     },
+     "w12": {
+      "n": 610,
+      "papers": 47245,
+      "per_1k": 12.91
+     },
+     "label": "steady"
+    }
+   },
+   {
+    "name": "高效 LLM 推理与服务",
+    "summary": "论文通过投机解码、量化、KV-cache 和专家规模压缩、硬件加速以及调度来优化 LLM 推理和服务。它们分析成本和延迟，改进草稿模型和混合专家服务，并管理边缘或多轮智能体上下文。有些提供理论或经济分析，而另一些则引入系统和算法。",
+    "terms": [
+     "Speculative Decoding",
+     "KV-Cache",
+     "prefix caching",
+     "weight-only quantization"
+    ],
+    "paper_ids": [
+     "2612.19053",
+     "2612.19087",
+     "2612.19178",
+     "2612.19180",
+     "2612.19204",
+     "2612.19368",
+     "2612.19412",
+     "2612.19421",
+     "2612.19471",
+     "2612.19499",
+     "2612.19570",
+     "2612.19625",
+     "2612.19665",
+     "2612.19674",
+     "2612.19702",
+     "2612.19709",
+     "2612.19715",
+     "2612.19725",
+     "2612.19731",
+     "2612.19754",
+     "2612.19852",
+     "2612.19886",
+     "2612.19903",
+     "2612.19911",
+     "2612.19916",
+     "2612.19950"
+    ],
+    "count": 26,
+    "trend": {
+     "terms": [
+      "Speculative Decoding",
+      "KV-Cache",
+      "prefix caching",
+      "weight-only quantization"
+     ],
+     "today": {
+      "n": 11,
+      "of": 372
+     },
+     "w1": {
+      "n": 48,
+      "papers": 2497,
+      "per_1k": 19.22
+     },
+     "w4": {
+      "n": 283,
+      "papers": 15242,
+      "per_1k": 18.57
+     },
+     "w12": {
+      "n": 811,
+      "papers": 47245,
+      "per_1k": 17.17
+     },
+     "label": "steady"
+    }
+   },
+   {
+    "name": "多模态与视频理解",
+    "summary": "论文推进了跨 OCR、视频检索、日球物理学、全模态推理、遥感、工业异常检测和共情评估的多模态与视频理解。它们涉及视觉 token 减少、跨模态干扰、证据归因、合成物理监督和多模态交互。有些引入基准或数据集，而另一些则提出模型和压缩方法。",
+    "terms": [
+     "Video Event Retrieval",
+     "omni-modal large language models",
+     "visual tokens",
+     "Multimodal Large Language Models"
+    ],
+    "paper_ids": [
+     "2612.19079",
+     "2612.19091",
+     "2612.19105",
+     "2612.19129",
+     "2612.19130",
+     "2612.19142",
+     "2612.19150",
+     "2612.19218",
+     "2612.19234",
+     "2612.19433",
+     "2612.19506",
+     "2612.19513",
+     "2612.19530",
+     "2612.19543",
+     "2612.19560",
+     "2612.19566",
+     "2612.19585",
+     "2612.19628",
+     "2612.19629",
+     "2612.19677",
+     "2612.19683",
+     "2612.19716",
+     "2612.19737",
+     "2612.19776",
+     "2612.19935",
+     "2612.19949"
+    ],
+    "count": 26,
+    "trend": {
+     "terms": [
+      "Video Event Retrieval",
+      "omni-modal large language models",
+      "visual tokens",
+      "Multimodal Large Language Models"
+     ],
+     "today": {
+      "n": 9,
+      "of": 372
+     },
+     "w1": {
+      "n": 70,
+      "papers": 2497,
+      "per_1k": 28.03
+     },
+     "w4": {
+      "n": 428,
+      "papers": 15242,
+      "per_1k": 28.08
+     },
+     "w12": {
+      "n": 1024,
+      "papers": 47245,
+      "per_1k": 21.67
+     },
+     "label": "steady"
+    }
+   },
+   {
+    "name": "概率推断与优化理论",
+    "summary": "论文开发具有理论保证和应用案例研究的概率推断、统计估计和优化方法。主题包括高维协方差估计、变分训练、梯度提升、博弈求解、高斯过程控制、黎曼和薛定谔桥优化以及生存元学习。它们的不同之处在于侧重渐近理论、算法设计还是控制与规划应用。",
+    "terms": [
+     "variational inference",
+     "Gaussian Processes",
+     "gradient boosting",
+     "covariance matrices"
+    ],
+    "paper_ids": [
+     "2612.19059",
+     "2612.19128",
+     "2612.19235",
+     "2612.19313",
+     "2612.19337",
+     "2612.19355",
+     "2612.19386",
+     "2612.19495",
+     "2612.19524",
+     "2612.19588",
+     "2612.19606",
+     "2612.19627",
+     "2612.19641",
+     "2612.19650",
+     "2612.19659",
+     "2612.19714",
+     "2612.19719",
+     "2612.19814",
+     "2612.19818",
+     "2612.19854",
+     "2612.19910",
+     "2612.19912",
+     "2612.19966",
+     "2612.20031"
+    ],
+    "count": 24,
+    "trend": {
+     "terms": [
+      "variational inference",
+      "Gaussian Processes",
+      "gradient boosting",
+      "covariance matrices"
+     ],
+     "today": {
+      "n": 8,
+      "of": 372
+     },
+     "w1": {
+      "n": 29,
+      "papers": 2497,
+      "per_1k": 11.61
+     },
+     "w4": {
+      "n": 144,
+      "papers": 15242,
+      "per_1k": 9.45
+     },
+     "w12": {
+      "n": 482,
+      "papers": 47245,
+      "per_1k": 10.2
+     },
+     "label": "steady"
+    }
+   },
+   {
+    "name": "扩散、流匹配与世界模型",
+    "summary": "论文研究使用扩散、流匹配以及脉冲或潜在世界模型的生成建模，涵盖图像、视频、肖像、编辑、轨迹预测和规划。它们涉及实时生成、背景保持、轨迹控制、潜在空间中的规划以及理论收敛或采样保证。有些侧重图像和视频合成，而另一些则针对世界模型规划和动作条件预测。",
+    "terms": [
+     "flow matching",
+     "world models",
+     "rectified flow",
+     "latent world models"
+    ],
+    "paper_ids": [
+     "2612.19132",
+     "2612.19163",
+     "2612.19169",
+     "2612.19171",
+     "2612.19179",
+     "2612.19206",
+     "2612.19224",
+     "2612.19301",
+     "2612.19374",
+     "2612.19422",
+     "2612.19475",
+     "2612.19565",
+     "2612.19636",
+     "2612.19711",
+     "2612.19733",
+     "2612.19747",
+     "2612.19749",
+     "2612.19828",
+     "2612.19919"
+    ],
+    "count": 19,
+    "trend": {
+     "terms": [
+      "flow matching",
+      "world models",
+      "rectified flow",
+      "latent world models"
+     ],
+     "today": {
+      "n": 16,
+      "of": 372
+     },
+     "w1": {
+      "n": 114,
+      "papers": 2497,
+      "per_1k": 45.65
+     },
+     "w4": {
+      "n": 870,
+      "papers": 15242,
+      "per_1k": 57.08
+     },
+     "w12": {
+      "n": 2314,
+      "papers": 47245,
+      "per_1k": 48.98
+     },
+     "label": "steady"
+    }
+   },
+   {
+    "name": "安全性、越狱与提示注入",
+    "summary": "论文研究模型安全性、对抗操纵、越狱、提示注入、水印以及不安全行为的修复。它们涵盖视觉-语言视频攻击、多轮红队测试、可迁移对抗攻击、评估缺陷、编译器优化和智能体工具调用劫持。有些提出防御或修复方法，而另一些则分析漏洞和评估实践。",
+    "terms": [
+     "prompt injection",
+     "jailbreak attacks",
+     "adversarial attacks",
+     "model repair"
+    ],
+    "paper_ids": [
+     "2612.19057",
+     "2612.19098",
+     "2612.19143",
+     "2612.19168",
+     "2612.19199",
+     "2612.19225",
+     "2612.19277",
+     "2612.19281",
+     "2612.19294",
+     "2612.19419",
+     "2612.19448",
+     "2612.19624",
+     "2612.19637",
+     "2612.19734",
+     "2612.19753",
+     "2612.19882"
+    ],
+    "count": 16,
+    "trend": {
+     "terms": [
+      "prompt injection",
+      "jailbreak attacks",
+      "adversarial attacks",
+      "model repair"
+     ],
+     "today": {
+      "n": 8,
+      "of": 372
+     },
+     "w1": {
+      "n": 20,
+      "papers": 2497,
+      "per_1k": 8.01
+     },
+     "w4": {
+      "n": 130,
+      "papers": 15242,
+      "per_1k": 8.53
+     },
+     "w12": {
+      "n": 385,
+      "papers": 47245,
+      "per_1k": 8.15
+     },
+     "label": "steady"
+    }
+   },
+   {
+    "name": "RL 后训练与 LLM 推理",
+    "summary": "论文研究强化学习后训练和推理，包括可验证奖励 RL、过程奖励模型、偏好优化，以及递归或微型推理模型。它们分析奖励设计、熵坍缩、泛化、数值读出和系统成本。有些侧重方法和诊断，而另一些则将偏好学习应用于个性化或网络威胁情报。",
+    "terms": [
+     "verifiable rewards",
+     "Process reward models",
+     "Direct Preference Optimization",
+     "reinforcement learning"
+    ],
+    "paper_ids": [
+     "2612.19051",
+     "2612.19131",
+     "2612.19194",
+     "2612.19334",
+     "2612.19335",
+     "2612.19383",
+     "2612.19411",
+     "2612.19439",
+     "2612.19505",
+     "2612.19522",
+     "2612.19654",
+     "2612.19717",
+     "2612.19853"
+    ],
+    "count": 13,
+    "trend": {
+     "terms": [
+      "verifiable rewards",
+      "Process reward models",
+      "Direct Preference Optimization",
+      "reinforcement learning"
+     ],
+     "today": {
+      "n": 27,
+      "of": 372
+     },
+     "w1": {
+      "n": 151,
+      "papers": 2497,
+      "per_1k": 60.47
+     },
+     "w4": {
+      "n": 1014,
+      "papers": 15242,
+      "per_1k": 66.53
+     },
+     "w12": {
+      "n": 3447,
+      "papers": 47245,
+      "per_1k": 72.96
+     },
+     "label": "steady"
+    }
+   },
+   {
+    "name": "语音、音频与生物信号建模",
+    "summary": "论文对语音、音频和生物信号进行建模，用于识别、转换、检测以及临床或可穿戴分析。它们涵盖多语言 ASR、流式口音转换、长上下文生物信号建模、EEG 解码和帕金森病检测、EMG 手势分类以及紧凑活动识别。有些构建基础模型或流式系统，而另一些则侧重信号处理、评估和低资源部署。",
+    "terms": [
+     "speech recognition",
+     "biosignal modeling",
+     "AI audio",
+     "Human activity recognition"
+    ],
+    "paper_ids": [
+     "2612.19049",
+     "2612.19050",
+     "2612.19056",
+     "2612.19189",
+     "2612.19230",
+     "2612.19364",
+     "2612.19514",
+     "2612.19523",
+     "2612.19610",
+     "2612.19694",
+     "2612.19896",
+     "2612.20022"
+    ],
+    "count": 12,
+    "trend": {
+     "terms": [
+      "speech recognition",
+      "biosignal modeling",
+      "AI audio",
+      "Human activity recognition"
+     ],
+     "today": {
+      "n": 5,
+      "of": 372
+     },
+     "w1": {
+      "n": 12,
+      "papers": 2497,
+      "per_1k": 4.81
+     },
+     "w4": {
+      "n": 62,
+      "papers": 15242,
+      "per_1k": 4.07
+     },
+     "w12": {
+      "n": 244,
+      "papers": 47245,
+      "per_1k": 5.16
+     },
+     "label": "steady"
+    }
+   }
+  ],
+  "highlights": [
+   {
+    "paper_id": "2612.19433",
+    "title": "OpenOCRv2 Technical Report: Towards the 2.0 Era of Open-Source General OCR Systems",
+    "authors": "Xingsong Ye, Yongkun Du, Yuchen Su et al.",
+    "categories": "cs.CV",
+    "upvotes": 4,
+    "significance": 4,
+    "theme": "Multimodal and video understanding",
+    "why": "OpenOCRv2 结合可扩展的数据引擎和高效模型，推进跨场景、文档和语言的开源 OCR，是一个实用的发布。",
+    "key_result": "OpenOCRv2 实现了最先进的通用 OCR 性能，同时保持与领先系统相当的推理速度，每条流水线参数少于 50M。在专门的 OCR 对比中，AR 流水线在 29 项任务上位列前三。",
+    "evidence": [
+     "The AR pipeline ranks among the top three on 29 tasks in the dedicated OCR comparison.",
+     "With fewer than 50M parameters per pipeline, OpenOCRv2 achieves state-of-the-art general OCR performance while maintaining inference speed comparable to leading systems."
+    ],
+    "text_source": "fulltext"
+   },
+   {
+    "paper_id": "2612.19047",
+    "title": "The Correlation Mirage: Benchmark Dependence Collapses for Top-Performing LLMs",
+    "authors": "Raj Firke, Rajeswari Kannan",
+    "categories": "cs.CL cs.AI cs.LG stat.ME",
+    "upvotes": 0,
+    "significance": 4,
+    "theme": "Evaluation validity and benchmark auditing",
+    "why": "使用对 4,497 个模型的 copula 依赖性建模，表明标准的基于 Spearman 的基准冗余在顶级 LLM 上失效，这对排行榜解读是一个警示性结果。",
+    "key_result": "该论文对来自 Open LLM Leaderboard v2 的 4,497 个模型（779 个去重模型；714 个独特基础模型家族）使用基于 copula 的依赖性建模，表明在 _S > 0.73 处相关的基准对在顶级模型之间表现出接近零或反转的排名一致性，条件 Spearman 降低高达 97%。论文还报告，47% 的基准对遵循具有零渐近尾部依赖的 copula 家族，尽管存在很强的整体关联。",
+    "evidence": [
+     "Using copula-based dependence modeling on 4,497 models (779 deduplicated models; 714 unique base-model families) from the Open LLM Leaderboard v2, we show this assumption fails dramatically: benchmark pairs correlating at _S > 0.73 show near-zero or reversed ranking agreement among top-performing models, with conditional Spearman reductions of up to 97%---findings that hold after cluster-robust inference at the base-model-family level ( 96% bootstrap stability for two of three headline pairs, BIC CIs entirely above zero).",
+     "The mechanism is non-Gaussian dependence structure: 47% of benchmark pairs follow copula families with zero asymptotic tail dependence despite strong bulk association ( BIC up to 585), confirmed by nonparametric validation requiring no parametric assumptions."
+    ],
+    "text_source": "fulltext"
+   },
+   {
+    "paper_id": "2612.19087",
+    "title": "Tokenomics 1: The Arithmetic of Large Language Model Inference -- Roofline Limits, KV-Cache Economics, and What API Prices Reveal about Model Size",
+    "authors": "Rajat Sainju",
+    "categories": "cs.LG cs.DC",
+    "upvotes": 0,
+    "significance": 4,
+    "theme": "Efficient LLM inference and serving",
+    "why": "推导出用于 LLM 服务的第一性原理 roofline 和 KV-cache 经济框架，并反推 API 价格以推断闭源模型规模，提供可操作的系统见解。",
+    "key_result": "从 roofline 模型出发，论文推导出每 token 的 KV-cache 字节数上限——在 100 B 活跃参数和 200 K 上下文下约为 3.3 kB——并表明五个已发布的 full- 或 latent-attention 模型在 128 K 上下文时超出其自身上限 24--170，而混合 linear-attention 设计将差距缩小到约 5。对价格到参数量的直接反推在披露规格的模型上误差为 2.5--12 倍；针对开放权重锚点的校准更稳健，但仍是一个数量级的范围，并且应用于 2026 年 11 月 11 日的价格时，它给出 70 B（Claude Sonnet 5.5、GPT-6.1 Sol）到 350 B（GPT-6 Astra）的活跃参数。",
+    "evidence": [
+     "From the roofline we derive a ceiling on KV-cache bytes per token, ^ = 2 /(L R)---about 3.3 kB at 100 B active parameters and 200 K context---and show that five released full- or latent-attention models exceed their own ceilings at 128 K context by 24--170 , while a hybrid linear-attention design closes the gap to roughly 5 .",
+     "Direct inversion of price to parameter count errs by 2.5--12 on models with disclosed specifications; calibration against an open-weight anchor is more robust but remains an order-of-magnitude bracket. Applied to prices current on 11 November 2026 it gives 70 B (Claude Sonnet 5.5, GPT-6.1 Sol) to 350 B (GPT-6 Astra) active parameters."
+    ],
+    "text_source": "fulltext"
+   },
+   {
+    "paper_id": "2612.19230",
+    "title": "cohere-transcribe-2.0: Robust speech recognition with timestamps",
+    "authors": "Julian Mack, Ekagra Ranjan, Shaun Cassini et al.",
+    "categories": "cs.LG cs.CL cs.SD",
+    "upvotes": 0,
+    "significance": 4,
+    "theme": "Speech, audio, and biosignal modeling",
+    "why": "发布 cohere-transcribe-2.0 开放 ASR 模型，具有领先的排行榜结果和高效的时间戳功能，可能被广泛使用。",
+    "key_result": "我们推出 cohere-transcribe-2.0，这是一个包含两个开放自动语音识别模型的系列，参数分别为 2B 和 0.5B，支持 14 种语言，并以 Apache 2.0 许可证发布。2B 模型在 Open ASR Leaderboard 的开放模型中排名第一（总体第三），并在 Far-field ASR Leaderboard 上也处于领先地位。",
+    "evidence": [
+     "We introduce cohere-transcribe-2.0, a family of two open automatic speech recognition models with 2B and 0.5B parameters, supporting 14 languages and released under the Apache 2.0 license. The 2B model ranks first among open models (third overall) on the Open ASR Leaderboard and also leads on the Far-field ASR Leaderboard."
+    ],
+    "text_source": "fulltext"
+   },
+   {
+    "paper_id": "2612.19281",
+    "title": "SoK: Evaluation of Jailbreak Attacks on LLMs is Flawed (and How to Fix It)",
+    "authors": "Erion Cano, Sarah Abdelwahab Gaballah, Ivan Habernal",
+    "categories": "cs.CL cs.AI cs.CR",
+    "upvotes": 0,
+    "significance": 4,
+    "theme": "Evaluation validity and benchmark auditing",
+    "why": "一项系统性分析表明，越狱评估存在数据集和评分缺陷，削弱了许多已发表的安全声明，并提供了修复方案。",
+    "key_result": "该论文审视了越狱文献，并表明当前的越狱评估存在缺陷：大多数研究中使用的七个流行数据集存在严重不足，例如词汇和风格多样性差、语义结构扭曲，以及对抗性查询与违规类别之间的匹配不当，同时还存在忽视被禁止查询的严重性多样性、未涵盖英语以外的语言，以及使用粗糙的成功判定方案等做法。论文还指出了方法论上的缺陷，例如过度依赖简单的二元方案，并提出了改进措施，包括一种纳入评估查询相对严重性权重的新颖评估方法。",
+    "evidence": [
+     "We observe that the popular datasets used in most of the studies suffer from serious limitations such as poor lexical and stylistic diversity, distorted semantic structure of the adversary queries, and non-optimal organization of those queries into violation categories. We also report other flawed practices such as overlooking the severity diversity of the forbidden queries, not covering languages other than English, and using coarse schemes for assessing the success or failure of the attacks. These issues invalidate frequent claims in the studies that their resulting jailbreaking risks are aligned with human perception.",
+     "Most of them utilize one of the seven popular datasets that we examined, which suffer from serious drawbacks such as lack of lexical and stylistic diversity, inappropriate matching between the adversary queries and the respective violation categories, and distorted semantic structure. We also identified methodological drawbacks related to overreliance on simplistic binary schemes for judging the success of the attacks and overlooking the severity differences in the data samples. Regarding the quality of the datasets, we propose a systematic method assisted by a stepwise clustering analysis for better categorization of the queries and a more stable semantic structure of the produced data collections.",
+     "Moreover, we propose a novel evaluation method that incorporates the relative severity weights of the evaluation queries for producing scores that are better aligned with the human perception of crimes and violations."
+    ],
+    "text_source": "fulltext"
+   },
+   {
+    "paper_id": "2612.19439",
+    "title": "One Model, Two Verdicts: When GRPO Sharpens and When It Expands, Measured Against Exact Luck Baselines",
+    "authors": "Zhenhao Zhang, Hancen Fan, Xinyi Yang",
+    "categories": "cs.LG cs.CL",
+    "upvotes": 0,
+    "significance": 4,
+    "theme": "RL post-training and LLM reasoning",
+    "why": "使用精确的运气基线表明，仅输出答案的 GRPO 会锐化（集中）而带推理的 GRPO 会扩展 pass@k，从而用严谨的统计解决了有争议的 RLVR 问题。",
+    "key_result": "在仅输出答案的情况下，GRPO 在每个问题上坍缩到一个答案：pass@1 从 0.025 提高到 0.117，并且从 k = 18 起，基座在每个种子和检查点上都被认证为领先。在使用推理提示时，同样的方法提升了整条曲线（pass@1 从 0.166 到 0.422；pass@1024 从 0.743 到 0.862），在解码温度任意取值下，对基座在直到 1024 的每个 k 上都被认证为领先。",
+    "evidence": [
+     "With answer-only outputs, GRPO collapses onto one answer per problem: pass@1 rises from 0.025 to 0.117 and the base is certified ahead from k = 18 on, in every seed and checkpoint. With a reasoning prompt, the same recipe lifts the whole curve (pass@1 from 0.166 to 0.422; pass@1024 from 0.743 to 0.862), certified ahead at every k up to 1024 against the base at either decoding temperature."
+    ],
+    "text_source": "abstract"
+   },
+   {
+    "paper_id": "2612.19531",
+    "title": "Tabletop Benchmarks Hide the Gap: Evaluating Frontier LLMs on Real Humanoids and Dexterous Hands",
+    "authors": "Current Robotics Research Team: Yaxuan Li, Yefei Chen, Zhongyi Zhou et al.",
+    "categories": "cs.RO",
+    "upvotes": 0,
+    "significance": 4,
+    "theme": "Robotics and vision-language-action models",
+    "why": "引入了 CurrentDojo，一个真实机器人基准，表明桌面评估掩盖了人形机器人和灵巧手任务上的巨大差距，这对具身 LLM 评估很重要。",
+    "key_result": "CurrentDojo 是第一个在全身人形控制和高度自由度手部操作上比较前沿 LLM 的真实机器人基准，包含四个机器人平台上的 18 项任务，并且模型排名会因具身形态而变化。Gemini 4 Neon 在固定基座双臂机器人上以 64.4% 的平均进度领先，而 GPT-6.2 Astra 在人形机器人上得分为 87.3，对比 Gemini 4 Neon 的 36.3；在灵巧手上得分为 78.3，对比 45.0。",
+    "evidence": [
+     "To reveal capability differences that tabletop evaluations may overlook, we introduce CurrentDojo, the first real-robot benchmark to compare frontier LLMs on whole-body humanoid control and high-DoF hand manipulation. CurrentDojo comprises 18 tasks across four robot platforms, spanning six capabilities: instruction following, active perception, loco-manipulation, terrain traversal, dexterous manipulation, and tool use.",
+     "On the fixed-base bimanual robot, scores remain relatively close, with Gemini 4 Neon leading at 64.4% mean progress.",
+     "Gemini 4 Neon leads GPT-6.2 Astra on the tabletop arms, with mean progress of 64.4 versus 56.5. The ranking reverses on the humanoid, where GPT-6.2 Astra scores 87.3 versus Gemini 4 Neon's 36.3, and on the dexterous hands, where GPT-6.2 Astra scores 78.3 versus 45.0."
+    ],
+    "text_source": "fulltext"
+   },
+   {
+    "paper_id": "2612.19656",
+    "title": "Simulating Patient Trajectories at Health-System Scale with a Generative EHR Foundation Model",
+    "authors": "Pawel Renc, Florent Pollet, Matthew McDermott et al.",
+    "categories": "cs.LG cs.AI",
+    "upvotes": 0,
+    "significance": 4,
+    "theme": "Medical imaging and clinical foundation models",
+    "why": "评估了一个生成式 EHR 基础模型在 6M+ 患者上的 43 项急症护理任务，与任务特定模型相当，并验证了卫生系统规模的模拟。",
+    "key_result": "使用来自 Mass General Brigham 超过 6 million 名患者的 EHR 数据，预训练生成模型 ETHOS 在返回患者的 40 项任务上匹配或超过了 43 个任务特定模型的判别能力，并在另外两个队列的全部 43 项任务上也是如此，在基准下降时仍保持 1 年门诊就诊判别能力（AUC 0.786，对比急诊就诊或住院的 0.687）。",
+    "evidence": [
+     "Using EHR data from a source population of more than 6 million patients at Mass General Brigham, we pretrained one generative model, ETHOS, on eligible adult records from 2000 through 2024 and evaluated it without task-specific fine-tuning across 43 acute-care tasks spanning outpatient, emergency, inpatient and intensive care.",
+     "Against a benchmark of 43 task-specific models selected with MEDS-TAB AutoML, ETHOS matched or exceeded discrimination on 40 tasks in returning patients and all 43 in each of the other two cohorts, sustaining 1-year office-visit discrimination as the benchmark declined (AUC 0.786 versus 0.687 for emergency visit or admission)."
+    ],
+    "text_source": "abstract"
+   }
+  ],
+  "news": [
+   {
+    "source": "OpenAI",
+    "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+    "url": "https://openai.com/index/norad-tracks-santa-2026",
+    "published": "2026-12-14T20:00:00Z",
+    "fetched": true,
+    "page_status": 200,
+    "page_sha": "89384dc4a07ee3c58630dfd1c4605b5940bec055a2e9ac8a3c4e43aa52ab0a60",
+    "text_from": "page",
+    "text_sha": "bf204bbcd175ccb20024531bef4507ce6e6eebf2e7d9b1167c356f08052d2858",
+    "summary": "OpenAI 和 NORAD 在 ChatGPT 中添加了新体验——NORAD Holiday Workshop，包含三个活动：Dress Your Elf、Toy Workshop 和 Story Creator。它可在 NORADSanta.org 的假日活动中使用，并建立在去年的合作基础上。"
+   },
+   {
+    "source": "OpenAI",
+    "title": "Meet Skydive",
+    "url": "https://openai.com/index/meet-skydive",
+    "published": "2026-12-14T18:00:00Z",
+    "fetched": true,
+    "page_status": 200,
+    "page_sha": "d6b32a3acda0fb7caf6c5e8b03a1ed04dd92018c051883a737d54fdfc16920c8",
+    "text_from": "page",
+    "text_sha": "ce8d8a6f1d2bd253613f6574772d40a353032eb0f19b5e452ab255ca7e7bff8c",
+    "summary": "OpenAI 推出了 Skydive，这是 macOS 版 ChatGPT 桌面应用中的一个计算机使用界面，可将语音或输入命令转化为操作，速度比现有 ChatGPT 计算机使用能力快 10× 以上。它正在向 EEA、英国和瑞士以外的所有 Pro 用户以及全球 Business Premium 用户推出，利用了 GPT-6 模型家族的进展。"
+   },
+   {
+    "source": "OpenAI",
+    "title": "Is insurance the answer?",
+    "url": "https://openai.com/index/is-insurance-the-answer",
+    "published": "2026-12-14T18:00:00Z",
+    "fetched": true,
+    "page_status": 200,
+    "page_sha": "9e549cc988425c45bf8afc97bb74de8efa95fc7379561e45aa530d66ab3c72de",
+    "text_from": "page",
+    "text_sha": "a892f3865d4999f16b9f03b38b8cf160585b8add3ed4353786f3ab351d4530c8",
+    "summary": "在一篇文章中，Dean Ball 认为保险可以为前沿 AI 的独立第三方技术评估提供一种中间机制，利用价格纪律来平衡安全与创新。他将政府批准和纯咨询性评估作为两个极端进行对比。"
+   },
+   {
+    "source": "OpenAI",
+    "title": "Preserving human understanding in the age of superintelligence",
+    "url": "https://openai.com/index/preserving-human-understanding",
+    "published": "2026-12-14T12:00:00Z",
+    "fetched": true,
+    "page_status": 200,
+    "page_sha": "81a6cffcf69408ffb468a082f5e3f786d67b15731e91e4c62f74a66e56c91160",
+    "text_from": "page",
+    "text_sha": "5e845dc3cf86781a8c41ba7c3e29f2b8532205724c8e33c4bf756add12921a49",
+    "summary": "Kai Chen 和 OpenAI 认为，在超级智能时代，保持人类理解和能动性应该是一个明确目标，即使这意味着接受较慢的进展和效率较低的系统。他们表示，模型应该解释其输出并帮助发展抽象概念，AI 研究需要更高的理解标准。"
+   },
+   {
+    "source": "Microsoft Research",
+    "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+    "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+    "published": "2026-12-14T17:01:03Z",
+    "fetched": true,
+    "page_status": 200,
+    "page_sha": "abc6d06350e7415bc5aec7ab49f46d79af6df50edc6203ff2903dde77a51ab23",
+    "text_from": "page",
+    "text_sha": "c1fad354e0af0b42e054df6214748b9accddd888811927caf5fd1a0809d3519c",
+    "summary": "微软 Azure 研究人员表明，对 Qwen3-14B 和 Qwen3.5-27B 的 0.04–0.39% 权重进行编辑可消除拒绝行为，同时基本保持基准性能。在使用 Fool's Gold 防御时，对有害请求看起来有用的回答中仍有 53–96% 带有严重缺陷，而未使用防御时为 0–32%。"
+   },
+   {
+    "source": "NVIDIA",
+    "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+    "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+    "published": "2026-12-14T17:00:57Z",
+    "fetched": true,
+    "page_status": 200,
+    "page_sha": "323e38b9c8f4626558553e068db4b018b193fc9d53ef4426688c9bfe2c2a0ab7",
+    "text_from": "page",
+    "text_sha": "d1179f5700988d95c2ec78c58f447c41a4fbb69d719521c1eb2d29abef3533bf",
+    "summary": "NVIDIA 的 Nemotron 博客认为，随着模型不断变化，公司应该为开放模型的后训练投资自己的知识、评估和工作流程。文中引用 Glean 报告延迟降低约 50% 且 token 减少 25%，以及 Scale AI 和 Skydance 报告使用后训练 Nemotron 模型后响应速度提高 5x、推理成本降低约 40x。"
+   },
+   {
+    "source": "NVIDIA Developer",
+    "title": "NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin",
+    "url": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/",
+    "published": "2026-12-14T17:00:00Z",
+    "fetched": true,
+    "page_status": 200,
+    "page_sha": "fc007e1620cc56b868617075e871ba276adeefbfa55a3b26b5de19e6e12a84e6",
+    "text_from": "page",
+    "text_sha": "d8cc3f2d6b32adc4a865695b581bd7eb1f112d24227d310167680fa66fa03ae4",
+    "summary": "在 MLPerf Training v6.1 中，TensorRT LLM 提交在 NVIDIA Vera Rubin 的 56、64 和 1,024 个 GPU 上实现了 Qwen3.5 397B GRPO 基准的最快训练时间。一个 56-GPU 提交达到 28.47 分钟，一个 Nebius 64-GPU 提交达到 24.82 分钟。"
+   },
+   {
+    "source": "NVIDIA Developer",
+    "title": "Discover Reusable MIP Algorithms with Coding Agents and NVIDIA cuOpt",
+    "url": "https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt/",
+    "published": "2026-12-14T17:00:00Z",
+    "fetched": true,
+    "page_status": 200,
+    "page_sha": "c2b1def88c3262c8b73d076c7bf0fb60ef329c7225141392cb96f5c9c4281c08",
+    "text_from": "page",
+    "text_sha": "7bb9c8f48e8ee7543ddf735a88880276c1dac8a6a01d1fb70c468935634a969b",
+    "summary": "NVIDIA 推出了 cuopt-mip-algorithm-discovery 技能，该技能引导编码智能体通过自主实验开发可复用的混合整数规划算法（使用 cuOpt）。在三小时研究预算内，该智能体在四个留出实例上将平均最优性差距缩小了 100 倍以上，达到 0.67%，相比默认 cuOpt 设置在 10 分钟求解时间限制下的表现。"
+   },
+   {
+    "source": "Hugging Face",
+    "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+    "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+    "published": "2026-12-14T21:49:44Z",
+    "fetched": true,
+    "page_status": 200,
+    "page_sha": "74393bef333dd4f6e971026434a54fb679066fc34c74384a00d0196364eabfc7",
+    "text_from": "page",
+    "text_sha": "9ed8e81f42548b78ca3d02a71bc87d7846d1479a65c4f507b4cf9569d8af3157",
+    "summary": "IBM Research 的 Programmatic Inference 使用 Mellea 将请求编译为包含模型调用、检查和修复的 Python 程序，并采用 LoRA 训练的 Program Generator 和 Granite 基座模型 Executor。在七个指令遵循基准上，它在 3B 时平均分数提高 4.7 分，在 8B 时提高 5.3 分，3B ProgInf 达到了直接 8B 的性能（42.1 对比 41.0）。"
+   },
+   {
+    "source": "AWS Machine Learning",
+    "title": "From pilot to production: What it takes to deploy AWS Quick at enterprise scale",
+    "url": "https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale/",
+    "published": "2026-12-14T20:02:11Z",
+    "fetched": true,
+    "page_status": 200,
+    "page_sha": "4c50b9be75446341c997bf4998a46b2a5a934baf968c1b12bb5fda2fbfb6fc86",
+    "text_from": "page",
+    "text_sha": "cad5346d832045b9dac7b23a0936dde7386eef8feb62db199b56170b9252ea54",
+    "summary": "AWS 围绕四个维度概述了 AWS Quick 生产部署的指导：治理、集成、赋能和衡量。文中提到 DXC Technology 将 Quick 扩展到 70 个国家的 115,000 名员工，以及一项调查中 544 家企业中有 63% 将安全视为扩展其 AI 技术栈的非常重大挑战。"
+   },
+   {
+    "source": "AWS Machine Learning",
+    "title": "re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands",
+    "url": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/",
+    "published": "2026-12-14T18:44:07Z",
+    "fetched": true,
+    "page_status": 200,
+    "page_sha": "8bbe93437b0233eb99a336ab3e98fb8f0127f3fc6a8da42965dafebea026f351",
+    "text_from": "page",
+    "text_sha": "361d52b38ab1b33d5ef9854d158882cd55983b44d61ed3f00f716291ba2da975",
+    "summary": "AWS 对 re:Invent 2026 的回顾涵盖了处于 gated preview 阶段的 Amazon Bedrock Gateway，用于按请求治理和美元预算，以及处于 gated preview 的智能路由，早期结果显示在质量相当的情况下推理成本降低 40–50%。还提到 Monday.com 以平均降低 57% 的成本匹配其最强模型。"
+   },
+   {
+    "source": "BAIR",
+    "title": "BAIR at CDC 2026",
+    "url": "https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/",
+    "published": "2026-12-14T09:00:00Z",
+    "fetched": true,
+    "page_status": 200,
+    "page_sha": "f79b3ba62ce8dde2adbf6aadc7063c65062b3e98423b460a0b7a38ba4473177f",
+    "text_from": "page",
+    "text_sha": "60c55769a0995060157bea4de291013a82d2a15d97f2bef169d2a2ce28a3a432",
+    "summary": "BAIR lists Berkeley-affiliated participation at the 65th IEEE Conference on Decision and Control, held December 15–18, 2026, in Honolulu, with workshops on December 14. Berkeley researchers are presenting 30 papers on topics including safe learning, predictive control, robotics, and multi-agent systems."
+   },
+   {
+    "source": "BAIR",
+    "title": "Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization",
+    "url": "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/",
+    "published": "2026-12-14T08:00:00Z",
+    "fetched": true,
+    "page_status": 200,
+    "page_sha": "ed7048fc5758ea5b9e2436c97d9a58ea29db32f1d322edf2fde8516d6bc847ea",
+    "text_from": "page",
+    "text_sha": "67dbe1c032ef661fea8c2399086a615f75dce3a3530832e9a38f34c39dfa4b66",
+    "summary": "一篇 NeurIPS 2026 关于 Rosetta Neurons 的论文报告称，通用 MLP 神经元数量随模型规模呈次线性幂律增长，并随着规模增大变得更加选择性，这被称为神经元极化效应。作者开发了一个分析模型，将这些趋势与叠加联系起来。"
+   }
+  ]
+ },
+ "translation": {
+  "fallback": [
+   {
+    "field": "news.11.summary",
+    "reason": "numbers ['14', '15', '18', '2026', '30', '65'] became ['12', '14', '15', '18', '2026', '30', '65']"
+   }
+  ]
+ },
+ "dropped": [
+  {
+   "where": "theme Medical imaging and clinical foundation models",
+   "term": "Echocardiography Foundation Models",
+   "reason": "matches none of its papers"
+  },
+  {
+   "where": "keyword Diffusion and flow matching",
+   "member": 5,
+   "reason": "already in an earlier keyword"
+  },
+  {
+   "where": "keyword Diffusion and flow matching",
+   "member": 20,
+   "reason": "already in an earlier keyword"
+  },
+  {
+   "where": "keyword Diffusion and flow matching",
+   "paper_id": "2612.19179",
+   "reason": "not an issue paper containing its phrases"
+  },
+  {
+   "where": "keyword Diffusion and flow matching",
+   "paper_id": "2612.19554",
+   "reason": "not an issue paper containing its phrases"
+  },
+  {
+   "where": "keyword Diffusion and flow matching",
+   "paper_id": "2612.19636",
+   "reason": "not an issue paper containing its phrases"
+  },
+  {
+   "where": "keyword Diffusion and flow matching",
+   "label": "Diffusion and flow matching",
+   "reason": "label not of its phrases or papers; first phrase used"
+  },
+  {
+   "where": "keyword Speech and biosignal modeling",
+   "member": 39,
+   "reason": "already in an earlier keyword"
+  },
+  {
+   "where": "keyword Speech and biosignal modeling",
+   "paper_id": "2612.19230",
+   "reason": "not an issue paper containing its phrases"
+  }
+ ],
+ "disclosure": {
+  "en": "Generated by OPAL agents from arXiv and the listed sources. Paper ids, titles and quoted passages are checked by program against the library and the fetched pages; summaries are machine-written.",
+  "zh": "由 OPAL 的 agent 根据 arXiv 与所列来源自动生成。论文编号、标题与引文已由程序对照本地文献库和抓取的网页核对；摘要与综述由机器撰写。"
+ },
+ "usage": {
+  "calls": 27,
+  "tokens": 347882,
+  "by_model": {
+   "deepseek-v4-pro": {
+    "input": 23923,
+    "cache_hit": 12672,
+    "output": 33681
+   },
+   "deepseek-flash": {
+    "input": 177133,
+    "cache_hit": 384,
+    "output": 100089
+   }
+  },
+  "cost_usd": 0.1694,
+  "wall_s": 1365.4
+ }
+}
