@@ -245,8 +245,23 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
   .bar .wrap{gap:12px}
   .brand span{display:none}
 }
+.nav a,.toggle{white-space:nowrap}
+@media (max-width:420px){
+  .bar .wrap{gap:8px}
+  .nav{gap:10px;font-size:13px}
+  .tools{gap:4px}
+  .toggle{padding:0 7px}
+}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{.bar,.filters,.tools{display:none}}
+
+/* running text with headings, tables and lists (aera.html) */
+.prose h2{font-size:27px;margin:0 0 20px}
+.prose h3{font-size:18px;margin:34px 0 10px}
+.prose .tablewrap{margin:18px 0}
+.prose ol{margin:0;padding-left:1.5em}
+.prose li{margin:0 0 .6em}
+.prose>:last-child{margin-bottom:0}
 
 /* a whole card as a link */
 a.link-card{display:block;text-decoration:none;color:inherit;transition:border-color .15s,background .15s}

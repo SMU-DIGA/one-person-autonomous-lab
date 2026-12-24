@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AERA — Auto Empirical Research Agent</title>
+<meta name="description" content="The manifesto of AERA, the agent in OPAL that does empirical research: every result it delivers can be verified independently.">
+<link rel="icon" href="assets/mark.svg?v=20c9521a93" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css?v=20c9521a93">
+<script src="assets/prefs.js?v=20c9521a93"></script>
+</head>
+<body>
+
+<nav class="bar" aria-label="Site">
+  <div class="wrap">
+    <a class="brand" href="./?v=20c9521a93"><svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><path class="facet" d="M32 3 L61 32 L32 61 L3 32 Z"/><g class="fan"><path d="M32 26 L8 36"/><path d="M32 26 L18 46"/><path d="M32 26 L32 57"/><path d="M32 26 L46 46"/><path d="M32 26 L56 36"/></g><path class="stem" d="M32 26 L32 8"/><circle class="node" cx="32" cy="26" r="5.5"/></svg><span>OPAL</span></a>
+    <div class="nav">
+      <a href="./?v=20c9521a93" class="zh" data-set-lang="zh">纲领</a><a href="en.html?v=20c9521a93" class="en" data-set-lang="en">Manifesto</a>
+      <a class="hide-sm" href="lab.html?v=20c9521a93"><span class="zh">实验室</span><span class="en">The Lab</span></a>
+      <a href="aera.html?v=20c9521a93" aria-current="page">AERA</a>
+      <a href="funding.html?v=20c9521a93"><span class="zh">资助机会</span><span class="en">Funding</span></a>
+      <a href="digest.html?v=20c9521a93"><span class="zh">研究动态</span><span class="en">Digest</span></a>
+    </div>
+    <div class="tools">
+      <button class="toggle" type="button" data-toggle-lang aria-label="Switch language / 切换语言"><span class="zh">EN</span><span class="en">中文</span></button>
+      <button class="toggle theme" type="button" data-toggle-theme aria-label="Toggle light / dark"><svg class="moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg><svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" style="padding:56px 0 44px">
+  <div class="wrap">
+    <span class="eyebrow"><span class="zh">OPAL · 实证研究</span><span class="en">OPAL · Empirical Research</span></span>
+    <div class="zh"><h1 style="font-size:clamp(30px,4vw,40px)">AERA 纲领</h1>
+<p class="lede" style="margin-top:14px">Auto Empirical Research Agent：自动化实证研究的结果，凭什么可以相信</p></div>
+    <div class="en"><h1 style="font-size:clamp(30px,4vw,40px)">The AERA Manifesto</h1>
+<p class="lede" style="margin-top:14px">Auto Empirical Research Agent: why the results of autonomous empirical research can be trusted</p></div>
+  </div>
+</header>
+
+<main>
+<div class="zh">
+<section>
+<div class="wrap prose">
+<p><strong>AERA 是 OPAL 中负责实证研究的 Agent。</strong> OPAL 覆盖一个实验室的完整工作，包括寻找资助、撰写 proposal、分配预算和签署结论。AERA 只负责其中一段：从一个已经立项的想法出发，写出代码、完成实验、交出论文。本纲领只约束这一段。</p>
+<p>AERA 可以在一夜之间完成这些工作。人没有时间逐行检查，也不应该只凭论文里的数字就相信它。<strong>所以，AERA 交出的每个实证结果，都必须能被独立验证。</strong></p>
+<p>核心只有一句话：<strong>AERA 交代码和环境，OPAL 在容器里自己运行，只认自己跑出来的结果。</strong></p>
+<p>这里描述的是我们要达到的样子：对 AERA 的要求，以及 OPAL 在认证它时对自己的要求。</p>
+</div>
+</section>
+<section id="zh-1">
+<div class="wrap prose">
+<h2>三方分工</h2>
+<p>研究、认证和判断由三方分别负责，谁也不能代替谁。</p>
+<div class="tablewrap"><table>
+<thead><tr><th>角色</th><th>负责什么</th><th>不能做什么</th></tr></thead>
+<tbody>
+<tr><td>AERA</td><td>提出方法、完成实验，交付可以重新运行的研究</td><td>给自己打分，或修改评测标准</td></tr>
+<tr><td>OPAL</td><td>发布评测标准，独立运行、计分并出具认证记录</td><td>替作者补全研究，或判断研究是否重要</td></tr>
+<tr><td>人</td><td>判断方法是否合理、结论是否重要，并为它签署</td><td>把责任交给 AERA 或 OPAL</td></tr>
+</tbody></table></div>
+</div>
+</section>
+<section id="zh-2">
+<div class="wrap prose">
+<h2>七条原则</h2>
+<h3>1. 所有实验都在容器中运行</h3>
+<p>AERA 必须把运行环境和代码一起交付，依赖和版本都固定下来。训练、推理、评分和模拟环境都在容器中进行。</p>
+<p>环境说不清楚，结果就无法重现。容器让任何人在任何时候都能从同一个起点开始，也让研究代码与评测彼此隔开。</p>
+<h3>2. 论文中的每个实验都能一键运行</h3>
+<p>论文里的实验名、说明文档中的实验设置和可以执行的命令必须一一对应，包括基线和消融实验。运行时不需要手动修改代码或配置。</p>
+<p>读者看到表格中的任何一个数字，都应当能找到产生它的那条命令。</p>
+<h3>3. 只有 OPAL 自己的运行才算证据</h3>
+<p>论文、文档、注释和 AERA 提交的日志都是声明，不是证据。语言模型读代码得出的判断只是线索，也不作为认证条件。</p>
+<p><strong>防止作弊靠隔离，不靠事后检查。</strong> 研究代码运行时，容器里没有评测答案，不联网，也没有事先准备好的结果。看不到的东西，就无从利用。</p>
+<p>论文声称的每项贡献，还必须落在具体的代码上。OPAL 分别运行方法和基线，比较两者实际执行的代码。如果没有差异，这项贡献就不能得到认证。</p>
+<h3>4. 模型必须能追溯到产生它的代码</h3>
+<p>只交一个得分很高的模型是不够的，还要能说明它确实由所提交的代码训练得到。</p>
+<p>训练可能很昂贵，所以 <strong>OPAL 不要求全部重新训练，而是随机抽查其中一段</strong>。AERA 提交训练过程中的检查点，OPAL 从其中一个继续训练到下一个，再与提交的模型比较。抽查哪一段，AERA 事先不知道。训练开销很小时，可以完整重跑。</p>
+<h3>5. 所有研究使用同一套评测标准</h3>
+<p>每项任务的数据、划分、评测代码和评测环境，都由 OPAL 统一发布并固定版本。任何影响得分的改动都是一个新版本。</p>
+<p>AERA 不能修改、替换或绕过评测。只有使用同一把尺子，不同研究的结果才能比较。</p>
+<h3>6. 计分由 OPAL 独立、自动完成</h3>
+<p>AERA 只交出预测、模型或动作，得分由 OPAL 在研究代码接触不到的地方计算。整个过程不需要人工审核。</p>
+<p>认证不通过时，OPAL 必须给出具体原因，让 AERA 可以修正后重新提交。</p>
+<h3>7. 说清楚证明了什么，没有证明什么</h3>
+<p>禁止用测试数据违规训练、利用泄漏的答案、硬编码输出、伪造结果或隐瞒应当报告的结果。</p>
+<p>认证同样要诚实。每份认证记录都必须写明检查了哪些部分、抽查了多少，以及哪些内容没有核实。<strong>没有验证过的，就写「未核实」。</strong></p>
+</div>
+</section>
+<section id="zh-3">
+<div class="wrap prose">
+<h2>一次认证如何进行</h2>
+<ol>
+<li><strong>交付。</strong> AERA 提交论文、代码、环境、实验清单，以及模型和训练检查点。</li>
+<li><strong>重建。</strong> OPAL 构建环境，确认使用的是官方评测标准。</li>
+<li><strong>运行。</strong> OPAL 在隔离的容器中运行实验。短的完整运行，长的运行开头并抽查一段。</li>
+<li><strong>定位。</strong> 比较方法与基线实际执行的代码，找到每项贡献所在的位置。</li>
+<li><strong>计分。</strong> OPAL 用官方评测标准重新计算得分，与论文中的数字核对。</li>
+<li><strong>记录。</strong> 出具认证记录，写明通过、不通过或未核实，并附上原因。</li>
+<li><strong>签署。</strong> 人根据认证记录判断结论是否成立、是否重要，并决定是否签署。</li>
+</ol>
+</div>
+</section>
+<section id="zh-4">
+<div class="wrap prose">
+<h2>认证的边界</h2>
+<div class="tablewrap"><table>
+<thead><tr><th>认证可以说明</th><th>认证不能说明</th></tr></thead>
+<tbody>
+<tr><td>提交的代码能在提交的环境中运行</td><td>实验设计是否合理</td></tr>
+<tr><td>得分由 OPAL 按统一标准测得，并与论文相符</td><td>这个得分在其他任务上是否成立</td></tr>
+<tr><td>被抽查的那段训练确实由提交的代码完成</td><td>没有抽查到的训练过程</td></tr>
+<tr><td>OPAL 运行的部分没有直接读取评测答案</td><td>AERA 自己训练时是否见过答案，预训练权重中是否已含有评测样本</td></tr>
+<tr><td>方法与基线执行的代码确有不同，以及不同在哪里</td><td>这项贡献是否新颖、是否重要</td></tr>
+</tbody></table></div>
+<p>右边这一列，正是需要人来判断和负责的地方。认证不是用来取代人的，而是让人把注意力留给真正需要判断的问题。</p>
+</div>
+</section>
+</div>
+<div class="en">
+<section>
+<div class="wrap prose">
+<p><strong>AERA is the agent in OPAL that does empirical research.</strong> OPAL covers the whole work of a lab, which includes finding funding, writing proposals, allocating budgets and signing conclusions. AERA is responsible for one part of it: starting from an approved idea, it writes the code, does the experiments and delivers the paper. This manifesto governs that part only.</p>
+<p>AERA can do this work overnight. Nobody has the time to check it line by line, and nobody should believe it on the strength of the numbers it reports. <strong>So every empirical result that AERA delivers must be open to independent verification.</strong></p>
+<p>The core fits in one sentence: <strong>AERA hands over code and an environment; OPAL runs them itself, in containers, and trusts only what its own runs produce.</strong></p>
+<p>What follows describes what we are working towards: what is asked of AERA, and what OPAL asks of itself when it certifies AERA's work.</p>
+</div>
+</section>
+<section id="en-1">
+<div class="wrap prose">
+<h2>Three Roles</h2>
+<p>Research, certification and judgment belong to three different parties, and none can stand in for another.</p>
+<div class="tablewrap"><table>
+<thead><tr><th>Role</th><th>Responsible for</th><th>Must not</th></tr></thead>
+<tbody>
+<tr><td>AERA</td><td>Proposing methods, doing the experiments, and delivering research that can be run again</td><td>Score itself or change the evaluation standard</td></tr>
+<tr><td>OPAL</td><td>Publishing the evaluation standards, running and scoring independently, and issuing the certificate</td><td>Complete the research for its authors, or judge whether it matters</td></tr>
+<tr><td>Human</td><td>Judging whether the method is sound and the conclusion matters, and signing for it</td><td>Hand that responsibility to AERA or to OPAL</td></tr>
+</tbody></table></div>
+</div>
+</section>
+<section id="en-2">
+<div class="wrap prose">
+<h2>Seven Principles</h2>
+<h3>1. Every experiment runs in a container</h3>
+<p>AERA must deliver the environment together with the code, with every dependency and version fixed. Training, inference, scoring and simulated environments all run in containers.</p>
+<p>A result cannot be reproduced if its environment is unclear. Containers let anyone start from the same point at any time, and keep the research code apart from the evaluation.</p>
+<h3>2. Every experiment in the paper runs with one command</h3>
+<p>Experiment names in the paper, settings in the documentation and commands that can be executed must correspond one to one, baselines and ablations included. Running them requires no manual change to code or configuration.</p>
+<p>For any number in a table, a reader should be able to find the command that produced it.</p>
+<h3>3. Only OPAL's own runs are evidence</h3>
+<p>The paper, the documentation, the comments and the logs that AERA submits are claims, not evidence. A language model's reading of the code is only a lead, and is not a condition of certification either.</p>
+<p><strong>Cheating is prevented by isolation, not by inspection afterwards.</strong> While research code runs, its container holds no evaluation answers, no network and no results prepared in advance. Code cannot exploit what it cannot see.</p>
+<p>Every contribution a paper claims must also have a place in the code. OPAL runs the method and its baseline, and compares the code that each actually executed. If there is no difference, the contribution cannot be certified.</p>
+<h3>4. A model must be traceable to the code that produced it</h3>
+<p>A model with a high score is not enough. It must also be shown that the submitted code trained it.</p>
+<p>Training can be expensive, so <strong>OPAL does not require all of it to be repeated; it checks a stretch chosen at random</strong>. AERA submits checkpoints from the training. OPAL continues from one of them to the next, and compares the result with what was submitted. AERA does not know in advance which stretch will be checked. Training that costs little can be repeated in full.</p>
+<h3>5. All research is measured by the same standard</h3>
+<p>For each task, OPAL publishes the data, the splits, the evaluation code and the evaluation environment, each at a fixed version. Any change that affects a score is a new version.</p>
+<p>AERA may not modify, replace or bypass the evaluation. Results can be compared only when they are measured with the same ruler.</p>
+<h3>6. OPAL scores independently and automatically</h3>
+<p>AERA hands over only predictions, models or actions. OPAL computes the score where the research code cannot reach it, and the whole process needs no human review.</p>
+<p>When certification fails, OPAL must give the specific reason, so that AERA can correct the work and submit it again.</p>
+<h3>7. State what was proved, and what was not</h3>
+<p>It is forbidden to train on test data against the rules, exploit leaked answers, hard-code outputs, fabricate results or conceal results that should be reported.</p>
+<p>Certification must be just as honest. Every certificate must state which parts were checked, how much was spot-checked, and what was not verified. <strong>Whatever has not been verified is marked "not verified".</strong></p>
+</div>
+</section>
+<section id="en-3">
+<div class="wrap prose">
+<h2>How a Certification Proceeds</h2>
+<ol>
+<li><strong>Deliver.</strong> AERA submits the paper, the code, the environment, a list of experiments, and the models with their training checkpoints.</li>
+<li><strong>Rebuild.</strong> OPAL builds the environment and confirms that the official evaluation standard is used.</li>
+<li><strong>Run.</strong> OPAL runs the experiments in isolated containers: short ones in full, long ones from the start for a while, plus a stretch checked at random.</li>
+<li><strong>Locate.</strong> OPAL compares the code that the method and the baseline actually executed, and finds where each contribution lies.</li>
+<li><strong>Score.</strong> OPAL computes the scores again under the official standard and checks them against the paper.</li>
+<li><strong>Record.</strong> OPAL issues a certificate that says certified, not certified or not verified, with reasons.</li>
+<li><strong>Sign.</strong> A human uses the certificate to judge whether the conclusion holds and whether it matters, and decides whether to sign.</li>
+</ol>
+</div>
+</section>
+<section id="en-4">
+<div class="wrap prose">
+<h2>The Limits of Certification</h2>
+<div class="tablewrap"><table>
+<thead><tr><th>Certification can show</th><th>Certification cannot show</th></tr></thead>
+<tbody>
+<tr><td>The submitted code runs in the submitted environment</td><td>Whether the experiments are well designed</td></tr>
+<tr><td>OPAL measured the score under the common standard, and it agrees with the paper</td><td>Whether the score would hold on other tasks</td></tr>
+<tr><td>The stretch of training that was checked was done by the submitted code</td><td>Anything about the training that was not checked</td></tr>
+<tr><td>The parts OPAL ran did not read the evaluation answers directly</td><td>Whether AERA's own training saw the answers, or pretrained weights already contain evaluation samples</td></tr>
+<tr><td>The method and the baseline execute different code, and where they differ</td><td>Whether the contribution is new or important</td></tr>
+</tbody></table></div>
+<p>The right-hand column is where a human must judge and take responsibility. Certification does not replace people. It leaves their attention for the questions that need judgment.</p>
+</div>
+</section>
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>OPAL · One-Person Autonomous Lab · SMU-DIGA, Singapore Management University</span>
+    <span><a href="./?v=20c9521a93">中文纲领</a> · <a href="en.html?v=20c9521a93">English Manifesto</a></span>
+  </div>
+</footer>
+</body>
+</html>
