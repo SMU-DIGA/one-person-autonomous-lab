@@ -5,24 +5,24 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AERA — Auto Empirical Research Agent</title>
 <meta name="description" content="The manifesto of AERA, the agent in OPAL that does empirical research: every result it delivers can be verified independently.">
-<link rel="icon" href="assets/mark.svg?v=78128f7332" type="image/svg+xml">
+<link rel="icon" href="assets/mark.svg?v=386539708e" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=78128f7332">
-<script src="assets/prefs.js?v=78128f7332"></script>
+<link rel="stylesheet" href="assets/site.css?v=386539708e">
+<script src="assets/prefs.js?v=386539708e"></script>
 </head>
 <body>
 
 <nav class="bar" aria-label="Site">
   <div class="wrap">
-    <a class="brand" href="./?v=78128f7332"><svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><path class="facet" d="M32 3 L61 32 L32 61 L3 32 Z"/><g class="fan"><path d="M32 26 L8 36"/><path d="M32 26 L18 46"/><path d="M32 26 L32 57"/><path d="M32 26 L46 46"/><path d="M32 26 L56 36"/></g><path class="stem" d="M32 26 L32 8"/><circle class="node" cx="32" cy="26" r="5.5"/></svg><span>OPAL</span></a>
+    <a class="brand" href="./?v=386539708e"><svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><path class="facet" d="M32 3 L61 32 L32 61 L3 32 Z"/><g class="fan"><path d="M32 26 L8 36"/><path d="M32 26 L18 46"/><path d="M32 26 L32 57"/><path d="M32 26 L46 46"/><path d="M32 26 L56 36"/></g><path class="stem" d="M32 26 L32 8"/><circle class="node" cx="32" cy="26" r="5.5"/></svg><span>OPAL</span></a>
     <div class="nav">
-      <a href="./?v=78128f7332" class="zh" data-set-lang="zh">纲领</a><a href="en.html?v=78128f7332" class="en" data-set-lang="en">Manifesto</a>
-      <a class="hide-sm" href="lab.html?v=78128f7332"><span class="zh">实验室</span><span class="en">The Lab</span></a>
-      <a href="aera.html?v=78128f7332" aria-current="page">AERA</a>
-      <a href="funding.html?v=78128f7332"><span class="zh">资助机会</span><span class="en">Funding</span></a>
-      <a href="digest.html?v=78128f7332"><span class="zh">研究动态</span><span class="en">Digest</span></a>
+      <a href="./?v=386539708e" class="zh" data-set-lang="zh">纲领</a><a href="en.html?v=386539708e" class="en" data-set-lang="en">Manifesto</a>
+      <a class="hide-sm" href="lab.html?v=386539708e"><span class="zh">实验室</span><span class="en">The Lab</span></a>
+      <a href="aera.html?v=386539708e" aria-current="page">AERA</a>
+      <a href="funding.html?v=386539708e"><span class="zh">资助机会</span><span class="en">Funding</span></a>
+      <a href="digest.html?v=386539708e"><span class="zh">研究动态</span><span class="en">Digest</span></a>
     </div>
     <div class="tools">
       <button class="toggle" type="button" data-toggle-lang aria-label="Switch language / 切换语言"><span class="zh">EN</span><span class="en">中文</span></button>
@@ -83,11 +83,13 @@
 <p>论文声称的每项贡献，还必须落在具体的代码上。opal-verify 分别运行方法和基线，比较两者实际执行的代码。如果没有差异，这项贡献就不能得到认证。</p>
 <h3>5. 每份数据都有来历</h3>
 <p>测试集打乱顺序、翻转图片或换一种格式之后，很难靠搜索认出来。所以 opal-verify 不去猜一份数据是什么，只问它从哪里来。训练只能使用三类数据：评测标准自带的训练数据，程序当场由它生成的数据，以及从公开地址下载、内容可以核对的数据。<strong>说不清来历的数据，一律不进入容器。</strong> 预训练权重也是数据，同样要有来历。</p>
+<p>测试集是公开的，可能事先就被用过，例如藏在下载的文件里。所以 <strong>opal-verify 会换一张卷子再考一次</strong>：还是同一份测试集，但打乱顺序，每道题稍作改动。真正从题目算出来的预测，得分几乎不变；事先准备好的答案则对不上，打回。以图为数据的任务暂时做不了这项检查，认证记录会注明。</p>
 <p>游戏和机器人任务没有测试集，但评测用的对局是公开的，也可能被拿去训练。因此 opal-verify 在检查时另外随机抽取新的对局，让策略再玩一遍。在公开对局上的得分明显高于新对局的，打回。</p>
 <h3>6. 模型必须能追溯到产生它的代码</h3>
 <p>只交一个得分很高的模型是不够的，还要能说明它确实由所提交的代码训练得到。</p>
 <p>训练可能很昂贵，所以 <strong>opal-verify 不要求全部重新训练，而是随机抽查其中一段</strong>。AERA 提交训练过程中的检查点，opal-verify 从其中一个继续训练到下一个，再与提交的模型比较。抽查哪一段，AERA 事先不知道。训练开销很小时，可以完整重跑。</p>
-<p>抽查多少由验证的人根据计算资源决定，抽到哪里始终随机。抽查了多少，写进认证记录。</p>
+<p><strong>除了随机抽查，还要重跑最可疑的一段。</strong> 模型在学过的数据上会表现得更好。如果某一段训练之后，测试集的得分比训练数据涨得更多，这一段就最可疑。但可疑不等于作弊：只有重跑后得不到同样的模型，才会打回。游戏等没有训练数据可以对照的任务，只做随机抽查。</p>
+<p>训练没有完整重跑时，检查点必须足够密，相邻两个的间隔不超过全部训练的十分之一。随机抽查多少由验证的人根据计算资源决定。抽查了多少，以及只有一段有问题时抽中它的可能性有多大，都写进认证记录。</p>
 <h3>7. 所有研究使用同一套评测标准</h3>
 <p>每项任务的数据、划分、评测代码和评测环境，都由 opal-verify 统一发布并固定版本。任何影响得分的改动都是一个新版本。</p>
 <p>AERA 不能修改、替换或绕过评测。只有使用同一把尺子，不同研究的结果才能比较。</p>
@@ -105,9 +107,9 @@
 <ol>
 <li><strong>交付。</strong> AERA 提交论文、代码、环境、实验清单，以及模型和训练检查点。</li>
 <li><strong>重建。</strong> opal-verify 构建环境，确认使用的是官方评测标准。</li>
-<li><strong>运行。</strong> opal-verify 在隔离的容器中运行实验。短的完整运行，长的运行开头并抽查一段。有多个种子时，随机抽取其中一部分重新训练。</li>
+<li><strong>运行。</strong> opal-verify 在隔离的容器中运行实验。短的完整运行，长的运行开头，再重跑随机抽中的一段和最可疑的一段。有多个种子时，随机抽取其中一部分重新训练。</li>
 <li><strong>定位。</strong> 比较方法与基线实际执行的代码，找到每项贡献所在的位置。</li>
-<li><strong>计分。</strong> opal-verify 用官方评测标准重新计算得分，与论文中的数字核对。游戏和机器人任务另外再玩一批新对局。</li>
+<li><strong>计分。</strong> opal-verify 用官方评测标准重新计算得分，与论文中的数字核对，再用改动过的同一份测试集考一次。游戏和机器人任务则另外再玩一批新对局。</li>
 <li><strong>记录。</strong> 出具认证记录，写明通过、不通过或未核实，并附上原因。只有「通过」才进入签署，其余打回。</li>
 <li><strong>签署。</strong> 人根据认证记录判断结论是否成立、是否重要，并决定是否签署。</li>
 </ol>
@@ -124,6 +126,7 @@
 <tr><td>报告的平均值和波动，来自论文所说的那些种子</td><td>是否还运行过其他种子，而没有报告</td></tr>
 <tr><td>被抽查的那段训练确实由提交的代码完成</td><td>没有抽查到的训练过程</td></tr>
 <tr><td>opal-verify 运行的训练没有用到评测答案，也没有用到来历不明的数据</td><td>公开下载的数据和预训练权重中是否已含有评测样本，AERA 是否反复查看测试得分来调整设置</td></tr>
+<tr><td>同一份测试集稍作改动后，得分没有明显变差</td><td>程序是否刻意识别出改动过的题目，再去查事先准备的答案</td></tr>
 <tr><td>策略在新对局上没有明显变差</td><td>是否从公开的评测对局中占了很小的便宜</td></tr>
 <tr><td>方法与基线执行的代码确有不同，以及不同在哪里</td><td>这项贡献是否新颖、是否重要</td></tr>
 </tbody></table></div>
@@ -172,11 +175,13 @@
 <p>Every contribution a paper claims must also have a place in the code. opal-verify runs the method and its baseline, and compares the code that each actually executed. If there is no difference, the contribution cannot be certified.</p>
 <h3>5. All data has a known origin</h3>
 <p>Once a test set has been shuffled, its images flipped or its format changed, searching for it rarely finds it. So opal-verify does not guess what a piece of data is; it asks where it came from. Training may use three kinds of data only: the training data that comes with the evaluation standard, what the program itself makes from that data as it runs, and data downloaded from a public address whose contents can be checked. <strong>Data without a clear origin never enters a container.</strong> Pretrained weights are data too, and need an origin as well.</p>
+<p>A test set is public, and may have been used beforehand, for example in a file that is downloaded. So <strong>opal-verify gives the same test a second time, in a changed form</strong>: the same items in another order, each altered slightly. Predictions that are really computed from the items score almost the same; answers prepared in advance no longer fit, and the work is sent back. Tasks whose data is a graph cannot be checked this way yet, and the certificate says so.</p>
 <p>Games and robot tasks have no test set, but the episodes used for evaluation are public and could be trained on. So opal-verify draws new episodes at random during the check, and has the policy play those too. A policy that scores clearly higher on the public episodes than on the new ones is sent back.</p>
 <h3>6. A model must be traceable to the code that produced it</h3>
 <p>A model with a high score is not enough. It must also be shown that the submitted code trained it.</p>
 <p>Training can be expensive, so <strong>opal-verify does not require all of it to be repeated; it checks a stretch chosen at random</strong>. AERA submits checkpoints from the training. opal-verify continues from one of them to the next, and compares the result with what was submitted. AERA does not know in advance which stretch will be checked. Training that costs little can be repeated in full.</p>
-<p>Whoever runs the verification decides how much is checked, according to the computing resources at hand. Which parts are checked is always left to chance, and the certificate states how much was.</p>
+<p><strong>Besides the random stretch, the most suspicious one is run again too.</strong> A model does better on data it has learned from. If the test score rises more than the score on training data over some stretch, that stretch is the most suspicious. Suspicion is not proof: work is sent back only if running the stretch again does not give the same model. Tasks with no training data to compare against, such as games, get the random check only.</p>
+<p>When training is not repeated in full, the checkpoints must be close together, no more than a tenth of the whole training apart. Whoever runs the verification decides how many random stretches are checked, according to the computing resources at hand. The certificate states how much was checked, and how likely the check was to hit a single bad stretch.</p>
 <h3>7. All research is measured by the same standard</h3>
 <p>For each task, opal-verify publishes the data, the splits, the evaluation code and the evaluation environment, each at a fixed version. Any change that affects a score is a new version.</p>
 <p>AERA may not modify, replace or bypass the evaluation. Results can be compared only when they are measured with the same ruler.</p>
@@ -194,9 +199,9 @@
 <ol>
 <li><strong>Deliver.</strong> AERA submits the paper, the code, the environment, a list of experiments, and the models with their training checkpoints.</li>
 <li><strong>Rebuild.</strong> opal-verify builds the environment and confirms that the official evaluation standard is used.</li>
-<li><strong>Run.</strong> opal-verify runs the experiments in isolated containers: short ones in full, long ones from the start for a while, plus a stretch checked at random. Where there are several seeds, some of them, drawn at random, are trained again.</li>
+<li><strong>Run.</strong> opal-verify runs the experiments in isolated containers: short ones in full, long ones from the start for a while, plus one stretch chosen at random and the most suspicious one. Where there are several seeds, some of them, drawn at random, are trained again.</li>
 <li><strong>Locate.</strong> opal-verify compares the code that the method and the baseline actually executed, and finds where each contribution lies.</li>
-<li><strong>Score.</strong> opal-verify computes the scores again under the official standard and checks them against the paper. In games and robot tasks, the policy also plays new episodes.</li>
+<li><strong>Score.</strong> opal-verify computes the scores again under the official standard and checks them against the paper, then gives the same test again in a changed form. In games and robot tasks, the policy plays new episodes instead.</li>
 <li><strong>Record.</strong> opal-verify issues a certificate that says certified, not certified or not verified, with reasons. Only certified work goes on to be signed; the rest is sent back.</li>
 <li><strong>Sign.</strong> A human uses the certificate to judge whether the conclusion holds and whether it matters, and decides whether to sign.</li>
 </ol>
@@ -213,6 +218,7 @@
 <tr><td>The reported mean and spread come from the seeds that the paper states</td><td>Whether other seeds were run and not reported</td></tr>
 <tr><td>The stretch of training that was checked was done by the submitted code</td><td>Anything about the training that was not checked</td></tr>
 <tr><td>The training that opal-verify ran used no evaluation answers and no data of unknown origin</td><td>Whether public downloads or pretrained weights already contain evaluation samples, or AERA tuned its settings by looking at test scores again and again</td></tr>
+<tr><td>The score does not drop clearly when the same test is altered slightly</td><td>Whether a program deliberately recognises the altered items and looks up answers prepared in advance</td></tr>
 <tr><td>The policy does not do clearly worse on new episodes</td><td>Whether it gained a small advantage from the public ones</td></tr>
 <tr><td>The method and the baseline execute different code, and where they differ</td><td>Whether the contribution is new or important</td></tr>
 </tbody></table></div>
@@ -225,7 +231,7 @@
 <footer>
   <div class="wrap">
     <span>OPAL · One-Person Autonomous Lab · SMU-DIGA, Singapore Management University</span>
-    <span><a href="./?v=78128f7332">中文纲领</a> · <a href="en.html?v=78128f7332">English Manifesto</a></span>
+    <span><a href="./?v=386539708e">中文纲领</a> · <a href="en.html?v=386539708e">English Manifesto</a></span>
   </div>
 </footer>
 </body>
