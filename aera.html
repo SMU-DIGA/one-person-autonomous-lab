@@ -5,24 +5,24 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AERA — Auto Empirical Research Agent</title>
 <meta name="description" content="The manifesto of AERA, the agent in OPAL that does empirical research: every result it delivers can be verified independently.">
-<link rel="icon" href="assets/mark.svg?v=bd9f2f2fa3" type="image/svg+xml">
+<link rel="icon" href="assets/mark.svg?v=adaf76e442" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=bd9f2f2fa3">
-<script src="assets/prefs.js?v=bd9f2f2fa3"></script>
+<link rel="stylesheet" href="assets/site.css?v=adaf76e442">
+<script src="assets/prefs.js?v=adaf76e442"></script>
 </head>
 <body>
 
 <nav class="bar" aria-label="Site">
   <div class="wrap">
-    <a class="brand" href="./?v=bd9f2f2fa3"><svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><path class="facet" d="M32 3 L61 32 L32 61 L3 32 Z"/><g class="fan"><path d="M32 26 L8 36"/><path d="M32 26 L18 46"/><path d="M32 26 L32 57"/><path d="M32 26 L46 46"/><path d="M32 26 L56 36"/></g><path class="stem" d="M32 26 L32 8"/><circle class="node" cx="32" cy="26" r="5.5"/></svg><span>OPAL</span></a>
+    <a class="brand" href="./?v=adaf76e442"><svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><path class="facet" d="M32 3 L61 32 L32 61 L3 32 Z"/><g class="fan"><path d="M32 26 L8 36"/><path d="M32 26 L18 46"/><path d="M32 26 L32 57"/><path d="M32 26 L46 46"/><path d="M32 26 L56 36"/></g><path class="stem" d="M32 26 L32 8"/><circle class="node" cx="32" cy="26" r="5.5"/></svg><span>OPAL</span></a>
     <div class="nav">
-      <a href="./?v=bd9f2f2fa3" class="zh" data-set-lang="zh">纲领</a><a href="en.html?v=bd9f2f2fa3" class="en" data-set-lang="en">Manifesto</a>
-      <a class="hide-sm" href="lab.html?v=bd9f2f2fa3"><span class="zh">实验室</span><span class="en">The Lab</span></a>
-      <a href="aera.html?v=bd9f2f2fa3" aria-current="page">AERA</a>
-      <a href="funding.html?v=bd9f2f2fa3"><span class="zh">资助机会</span><span class="en">Funding</span></a>
-      <a href="digest.html?v=bd9f2f2fa3"><span class="zh">研究动态</span><span class="en">Digest</span></a>
+      <a href="./?v=adaf76e442" class="zh" data-set-lang="zh">纲领</a><a href="en.html?v=adaf76e442" class="en" data-set-lang="en">Manifesto</a>
+      <a class="hide-sm" href="lab.html?v=adaf76e442"><span class="zh">实验室</span><span class="en">The Lab</span></a>
+      <a href="aera.html?v=adaf76e442" aria-current="page">AERA</a>
+      <a href="funding.html?v=adaf76e442"><span class="zh">资助机会</span><span class="en">Funding</span></a>
+      <a href="digest.html?v=adaf76e442"><span class="zh">研究动态</span><span class="en">Digest</span></a>
     </div>
     <div class="tools">
       <button class="toggle" type="button" data-toggle-lang aria-label="Switch language / 切换语言"><span class="zh">EN</span><span class="en">中文</span></button>
@@ -78,7 +78,12 @@
 <p>提交的程序不应含有随机性：无论运行多少次、在哪台机器上运行，都得到同样的结果。如果有无法避免的随机性，AERA 必须事先写明得分会在多大范围内变动，以及原因。这个范围必须小于方法相对基线的提升，否则再运行一次，高低就可能颠倒。</p>
 <p><strong>一次运行的好成绩可能只是运气。</strong> 重复多个随机种子时，论文要写明用了几个种子，报告平均值和波动大小。方法与基线使用同样的种子，每个种子的模型都要交出来计分。</p>
 <h3>4. 只有 opal-verify 自己的运行才算证据</h3>
-<p>论文、文档、注释和 AERA 提交的日志都是声明，不是证据。语言模型读代码得出的判断只是线索，也不作为认证条件。</p>
+<p>论文、文档、注释和 AERA 提交的日志都是声明，不是证据。</p>
+<p><strong>对错只由运行得出，不由语言模型判断。</strong> 语言模型会看漏，也会看错，它说「没有问题」不算任何证据。它只能提出疑点，留给人核实；不能取消疑点，也不能决定通过还是打回。不用语言模型，同样可以得到认证。</p>
+<p><strong>训练和评测各有一张运行图。</strong> opal-verify 记录程序实际执行了哪些函数和运算，画成图，标出方法与基线不同的地方。</p>
+<p><strong>评测图</strong>回答每个答案是怎么来的。诚实的评测只做一件事：把测试输入交给模型，写下模型的输出。如果答案不是模型算出来的，或者中途混入了别处的数，图上就会多出一条支路。</p>
+<p><strong>训练图</strong>回答方法究竟改了什么。与基线不同的每个数值，论文都要写明。</p>
+<p>图中解释不了的地方标为「存疑」，并写明在哪个文件的哪一行。人逐条核实之前，不得签署。</p>
 <p><strong>防止作弊靠隔离，不靠事后检查。</strong> 研究代码运行时，容器里没有评测答案，不联网，也没有事先准备好的结果。看不到的东西，就无从利用。</p>
 <p>论文声称的每项贡献，还必须落在具体的代码上。opal-verify 分别运行方法和基线，比较两者实际执行的代码。如果没有差异，这项贡献就不能得到认证。</p>
 <h3>5. 每份数据都有来历</h3>
@@ -95,11 +100,11 @@
 <p>每项任务的数据、划分、评测代码和评测环境，都由 opal-verify 统一发布并固定版本。任何影响得分的改动都是一个新版本。</p>
 <p>AERA 不能修改、替换或绕过评测。只有使用同一把尺子，不同研究的结果才能比较。</p>
 <h3>8. 计分由 opal-verify 独立、自动完成</h3>
-<p>AERA 只交出预测、模型或动作，得分由 opal-verify 在研究代码接触不到的地方计算。整个过程不需要人工审核。</p>
+<p>AERA 只交出预测、模型或动作，得分由 opal-verify 在研究代码接触不到的地方计算。计分不需要人工审核。</p>
 <p>打回时，opal-verify 必须给出具体原因，让 AERA 可以修正后重新提交。</p>
 <h3>9. 说清楚证明了什么，没有证明什么</h3>
 <p>禁止用测试数据违规训练、利用泄漏的答案、硬编码输出、伪造结果或隐瞒应当报告的结果。</p>
-<p>认证同样要诚实。每份认证记录都必须写明检查了哪些部分、抽查了多少，以及哪些内容没有核实。<strong>没有验证过的，就写「未核实」。</strong> 「未核实」与「不通过」一样，都要打回。</p>
+<p>认证同样要诚实。每份认证记录都必须写明检查了哪些部分、抽查了多少，以及哪些内容没有核实。<strong>没有验证过的，就写「未核实」。</strong> 「未核实」与「不通过」一样，都要打回。该证明的都已证明、但运行中有解释不了的行为，就写「存疑」，交给人核实。</p>
 </div>
 </section>
 <section id="zh-3">
@@ -109,9 +114,9 @@
 <li><strong>交付。</strong> AERA 提交论文、代码、环境、实验清单，以及模型和训练检查点。</li>
 <li><strong>重建。</strong> opal-verify 构建环境，确认使用的是官方评测标准。</li>
 <li><strong>运行。</strong> opal-verify 在隔离的容器中运行实验。短的完整运行，长的运行开头，再重跑随机抽中的一段和最可疑的一段。有多个种子时，随机抽取其中一部分重新训练。</li>
-<li><strong>定位。</strong> 比较方法与基线实际执行的代码，找到每项贡献所在的位置。</li>
+<li><strong>定位。</strong> 画出训练和评测的运行图，比较方法与基线实际执行的代码和运算，找到每项贡献所在的位置，并标出解释不了的操作。</li>
 <li><strong>计分。</strong> opal-verify 用官方评测标准重新计算得分，与论文中的数字核对，再用改动过的同一份测试集考一次。游戏和机器人任务则另外再玩一批新对局。</li>
-<li><strong>记录。</strong> 出具认证记录，写明通过、不通过或未核实，并附上原因。只有「通过」才进入签署，其余打回。</li>
+<li><strong>记录。</strong> 出具认证记录，写明通过、不通过、未核实或存疑，并附上原因。「不通过」和「未核实」打回；「存疑」先由人逐条核实；「通过」进入签署。</li>
 <li><strong>签署。</strong> 人根据认证记录判断结论是否成立、是否重要，并决定是否签署。</li>
 </ol>
 </div>
@@ -129,7 +134,8 @@
 <tr><td>opal-verify 运行的训练没有用到评测答案，也没有用到来历不明的数据</td><td>公开下载的数据和预训练权重中是否已含有评测样本，AERA 是否反复查看测试得分来调整设置</td></tr>
 <tr><td>同一份测试集稍作改动后，得分没有明显变差</td><td>程序是否刻意识别出改动过的题目，再去查事先准备的答案</td></tr>
 <tr><td>策略在新对局上没有明显变差</td><td>是否从公开的评测对局中占了很小的便宜</td></tr>
-<tr><td>方法与基线执行的代码确有不同，以及不同在哪里</td><td>这项贡献是否新颖、是否重要</td></tr>
+<tr><td>运行图中没有发现来路不明的答案</td><td>是否有我们还没想到的作弊办法</td></tr>
+<tr><td>方法与基线执行的代码确有不同，以及不同在哪里</td><td>这些运算是否正是论文所说的方法，这项贡献是否新颖、是否重要</td></tr>
 </tbody></table></div>
 <p>右边这一列，正是需要人来判断和负责的地方。认证不是用来取代人的，而是让人把注意力留给真正需要判断的问题。</p>
 </div>
@@ -171,7 +177,12 @@
 <p>A submitted program should contain no randomness: however often it runs, and on whichever machine, the result is the same. Where randomness cannot be avoided, AERA must state in advance how far the score may vary, and why. That range must be smaller than the gain of the method over its baseline; otherwise another run could reverse their order.</p>
 <p><strong>One good run may be nothing but luck.</strong> When an experiment is repeated with several random seeds, the paper says how many, and reports the mean and the spread. The method and its baseline use the same seeds, and the model of every seed is handed over to be scored.</p>
 <h3>4. Only opal-verify's own runs are evidence</h3>
-<p>The paper, the documentation, the comments and the logs that AERA submits are claims, not evidence. A language model's reading of the code is only a lead, and is not a condition of certification either.</p>
+<p>The paper, the documentation, the comments and the logs that AERA submits are claims, not evidence.</p>
+<p><strong>Right and wrong are decided by the runs, not by a language model.</strong> A language model overlooks things and gets things wrong, and its finding no fault is no evidence at all. It can only raise doubts, for a human to settle. It cannot remove a doubt, and it cannot decide whether work is certified or sent back. Work can be certified without any language model.</p>
+<p><strong>Training and evaluation each have a graph of the run.</strong> opal-verify records which functions and operations a program actually executed, draws them as a graph, and marks where the method differs from its baseline.</p>
+<p><strong>The graph of the evaluation</strong> shows where each answer comes from. An honest evaluation does one thing: it gives the test inputs to the model and writes down what the model puts out. If an answer was not computed by the model, or numbers from elsewhere were mixed in on the way, the graph has an extra branch.</p>
+<p><strong>The graph of the training</strong> shows what the method really changed. The paper must state every value that differs from the baseline.</p>
+<p>Whatever the graph shows and nothing explains is flagged, with the file and the line. Nobody may sign until a human has settled every flag.</p>
 <p><strong>Cheating is prevented by isolation, not by inspection afterwards.</strong> While research code runs, its container holds no evaluation answers, no network and no results prepared in advance. Code cannot exploit what it cannot see.</p>
 <p>Every contribution a paper claims must also have a place in the code. opal-verify runs the method and its baseline, and compares the code that each actually executed. If there is no difference, the contribution cannot be certified.</p>
 <h3>5. All data has a known origin</h3>
@@ -188,11 +199,11 @@
 <p>For each task, opal-verify publishes the data, the splits, the evaluation code and the evaluation environment, each at a fixed version. Any change that affects a score is a new version.</p>
 <p>AERA may not modify, replace or bypass the evaluation. Results can be compared only when they are measured with the same ruler.</p>
 <h3>8. opal-verify scores independently and automatically</h3>
-<p>AERA hands over only predictions, models or actions. opal-verify computes the score where the research code cannot reach it, and the whole process needs no human review.</p>
+<p>AERA hands over only predictions, models or actions. opal-verify computes the score where the research code cannot reach it, and scoring needs no human review.</p>
 <p>When it sends work back, opal-verify must give the specific reason, so that AERA can correct the work and submit it again.</p>
 <h3>9. State what was proved, and what was not</h3>
 <p>It is forbidden to train on test data against the rules, exploit leaked answers, hard-code outputs, fabricate results or conceal results that should be reported.</p>
-<p>Certification must be just as honest. Every certificate must state which parts were checked, how much was spot-checked, and what was not verified. <strong>Whatever has not been verified is marked "not verified".</strong> Work that is not verified is sent back, just like work that is not certified.</p>
+<p>Certification must be just as honest. Every certificate must state which parts were checked, how much was spot-checked, and what was not verified. <strong>Whatever has not been verified is marked "not verified".</strong> Work that is not verified is sent back, just like work that is not certified. Where everything required has been shown, but the runs did something that nothing explains, the work is marked "flagged" and goes to a human to settle.</p>
 </div>
 </section>
 <section id="en-3">
@@ -202,9 +213,9 @@
 <li><strong>Deliver.</strong> AERA submits the paper, the code, the environment, a list of experiments, and the models with their training checkpoints.</li>
 <li><strong>Rebuild.</strong> opal-verify builds the environment and confirms that the official evaluation standard is used.</li>
 <li><strong>Run.</strong> opal-verify runs the experiments in isolated containers: short ones in full, long ones from the start for a while, plus one stretch chosen at random and the most suspicious one. Where there are several seeds, some of them, drawn at random, are trained again.</li>
-<li><strong>Locate.</strong> opal-verify compares the code that the method and the baseline actually executed, and finds where each contribution lies.</li>
+<li><strong>Locate.</strong> opal-verify draws the graphs of training and evaluation, compares the code and the operations that the method and the baseline actually executed, finds where each contribution lies, and flags what nothing explains.</li>
 <li><strong>Score.</strong> opal-verify computes the scores again under the official standard and checks them against the paper, then gives the same test again in a changed form. In games and robot tasks, the policy plays new episodes instead.</li>
-<li><strong>Record.</strong> opal-verify issues a certificate that says certified, not certified or not verified, with reasons. Only certified work goes on to be signed; the rest is sent back.</li>
+<li><strong>Record.</strong> opal-verify issues a certificate that says certified, not certified, not verified or flagged, with reasons. Work that is not certified or not verified is sent back; flagged work first has every flag settled by a human; certified work goes on to be signed.</li>
 <li><strong>Sign.</strong> A human uses the certificate to judge whether the conclusion holds and whether it matters, and decides whether to sign.</li>
 </ol>
 </div>
@@ -222,7 +233,8 @@
 <tr><td>The training that opal-verify ran used no evaluation answers and no data of unknown origin</td><td>Whether public downloads or pretrained weights already contain evaluation samples, or AERA tuned its settings by looking at test scores again and again</td></tr>
 <tr><td>The score does not drop clearly when the same test is altered slightly</td><td>Whether a program deliberately recognises the altered items and looks up answers prepared in advance</td></tr>
 <tr><td>The policy does not do clearly worse on new episodes</td><td>Whether it gained a small advantage from the public ones</td></tr>
-<tr><td>The method and the baseline execute different code, and where they differ</td><td>Whether the contribution is new or important</td></tr>
+<tr><td>The graphs of the runs show no answer of unexplained origin</td><td>Whether there is a way to cheat that we have not thought of</td></tr>
+<tr><td>The method and the baseline execute different code, and where they differ</td><td>Whether those operations are the method that the paper describes, and whether the contribution is new or important</td></tr>
 </tbody></table></div>
 <p>The right-hand column is where a human must judge and take responsibility. Certification does not replace people. It leaves their attention for the questions that need judgment.</p>
 </div>
@@ -233,7 +245,7 @@
 <footer>
   <div class="wrap">
     <span>OPAL · One-Person Autonomous Lab · SMU-DIGA, Singapore Management University</span>
-    <span><a href="./?v=bd9f2f2fa3">中文纲领</a> · <a href="en.html?v=bd9f2f2fa3">English Manifesto</a></span>
+    <span><a href="./?v=adaf76e442">中文纲领</a> · <a href="en.html?v=adaf76e442">English Manifesto</a></span>
   </div>
 </footer>
 </body>
