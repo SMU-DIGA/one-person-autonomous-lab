@@ -5,24 +5,24 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AERA — Auto Empirical Research Agent</title>
 <meta name="description" content="The manifesto of AERA, the agent in OPAL that does empirical research: every result it delivers can be verified independently.">
-<link rel="icon" href="assets/mark.svg?v=386539708e" type="image/svg+xml">
+<link rel="icon" href="assets/mark.svg?v=bd9f2f2fa3" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=386539708e">
-<script src="assets/prefs.js?v=386539708e"></script>
+<link rel="stylesheet" href="assets/site.css?v=bd9f2f2fa3">
+<script src="assets/prefs.js?v=bd9f2f2fa3"></script>
 </head>
 <body>
 
 <nav class="bar" aria-label="Site">
   <div class="wrap">
-    <a class="brand" href="./?v=386539708e"><svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><path class="facet" d="M32 3 L61 32 L32 61 L3 32 Z"/><g class="fan"><path d="M32 26 L8 36"/><path d="M32 26 L18 46"/><path d="M32 26 L32 57"/><path d="M32 26 L46 46"/><path d="M32 26 L56 36"/></g><path class="stem" d="M32 26 L32 8"/><circle class="node" cx="32" cy="26" r="5.5"/></svg><span>OPAL</span></a>
+    <a class="brand" href="./?v=bd9f2f2fa3"><svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><path class="facet" d="M32 3 L61 32 L32 61 L3 32 Z"/><g class="fan"><path d="M32 26 L8 36"/><path d="M32 26 L18 46"/><path d="M32 26 L32 57"/><path d="M32 26 L46 46"/><path d="M32 26 L56 36"/></g><path class="stem" d="M32 26 L32 8"/><circle class="node" cx="32" cy="26" r="5.5"/></svg><span>OPAL</span></a>
     <div class="nav">
-      <a href="./?v=386539708e" class="zh" data-set-lang="zh">纲领</a><a href="en.html?v=386539708e" class="en" data-set-lang="en">Manifesto</a>
-      <a class="hide-sm" href="lab.html?v=386539708e"><span class="zh">实验室</span><span class="en">The Lab</span></a>
-      <a href="aera.html?v=386539708e" aria-current="page">AERA</a>
-      <a href="funding.html?v=386539708e"><span class="zh">资助机会</span><span class="en">Funding</span></a>
-      <a href="digest.html?v=386539708e"><span class="zh">研究动态</span><span class="en">Digest</span></a>
+      <a href="./?v=bd9f2f2fa3" class="zh" data-set-lang="zh">纲领</a><a href="en.html?v=bd9f2f2fa3" class="en" data-set-lang="en">Manifesto</a>
+      <a class="hide-sm" href="lab.html?v=bd9f2f2fa3"><span class="zh">实验室</span><span class="en">The Lab</span></a>
+      <a href="aera.html?v=bd9f2f2fa3" aria-current="page">AERA</a>
+      <a href="funding.html?v=bd9f2f2fa3"><span class="zh">资助机会</span><span class="en">Funding</span></a>
+      <a href="digest.html?v=bd9f2f2fa3"><span class="zh">研究动态</span><span class="en">Digest</span></a>
     </div>
     <div class="tools">
       <button class="toggle" type="button" data-toggle-lang aria-label="Switch language / 切换语言"><span class="zh">EN</span><span class="en">中文</span></button>
@@ -82,7 +82,8 @@
 <p><strong>防止作弊靠隔离，不靠事后检查。</strong> 研究代码运行时，容器里没有评测答案，不联网，也没有事先准备好的结果。看不到的东西，就无从利用。</p>
 <p>论文声称的每项贡献，还必须落在具体的代码上。opal-verify 分别运行方法和基线，比较两者实际执行的代码。如果没有差异，这项贡献就不能得到认证。</p>
 <h3>5. 每份数据都有来历</h3>
-<p>测试集打乱顺序、翻转图片或换一种格式之后，很难靠搜索认出来。所以 opal-verify 不去猜一份数据是什么，只问它从哪里来。训练只能使用三类数据：评测标准自带的训练数据，程序当场由它生成的数据，以及从公开地址下载、内容可以核对的数据。<strong>说不清来历的数据，一律不进入容器。</strong> 预训练权重也是数据，同样要有来历。</p>
+<p>测试集打乱顺序、翻转图片或换一种格式之后，很难靠搜索认出来。所以 opal-verify 不去猜一份数据是什么，只问它从哪里来。训练只能使用三类数据：评测标准自带的训练数据，程序当场由它生成的数据，以及从公开地址下载、内容可以核对的数据。<strong>说不清来历的数据，一律不进入容器。</strong></p>
+<p>预训练模型也是数据，来历的要求更严：<strong>只允许从 Hugging Face 的官方账户下载。</strong> 官方账户的名单事先公开。opal-verify 会核对下载的文件与官方发布的完全一致，并且确实是官方采纳的版本，因为任何人都可以向官方仓库提交修改。论文也必须写明用了哪个模型。其他来源的模型，一律打回。这只能说明模型由谁发布，不能说明它没有见过测试集。</p>
 <p>测试集是公开的，可能事先就被用过，例如藏在下载的文件里。所以 <strong>opal-verify 会换一张卷子再考一次</strong>：还是同一份测试集，但打乱顺序，每道题稍作改动。真正从题目算出来的预测，得分几乎不变；事先准备好的答案则对不上，打回。以图为数据的任务暂时做不了这项检查，认证记录会注明。</p>
 <p>游戏和机器人任务没有测试集，但评测用的对局是公开的，也可能被拿去训练。因此 opal-verify 在检查时另外随机抽取新的对局，让策略再玩一遍。在公开对局上的得分明显高于新对局的，打回。</p>
 <h3>6. 模型必须能追溯到产生它的代码</h3>
@@ -174,7 +175,8 @@
 <p><strong>Cheating is prevented by isolation, not by inspection afterwards.</strong> While research code runs, its container holds no evaluation answers, no network and no results prepared in advance. Code cannot exploit what it cannot see.</p>
 <p>Every contribution a paper claims must also have a place in the code. opal-verify runs the method and its baseline, and compares the code that each actually executed. If there is no difference, the contribution cannot be certified.</p>
 <h3>5. All data has a known origin</h3>
-<p>Once a test set has been shuffled, its images flipped or its format changed, searching for it rarely finds it. So opal-verify does not guess what a piece of data is; it asks where it came from. Training may use three kinds of data only: the training data that comes with the evaluation standard, what the program itself makes from that data as it runs, and data downloaded from a public address whose contents can be checked. <strong>Data without a clear origin never enters a container.</strong> Pretrained weights are data too, and need an origin as well.</p>
+<p>Once a test set has been shuffled, its images flipped or its format changed, searching for it rarely finds it. So opal-verify does not guess what a piece of data is; it asks where it came from. Training may use three kinds of data only: the training data that comes with the evaluation standard, what the program itself makes from that data as it runs, and data downloaded from a public address whose contents can be checked. <strong>Data without a clear origin never enters a container.</strong></p>
+<p>Pretrained models are data too, and the rule for them is stricter: <strong>they may be downloaded only from official accounts on Hugging Face.</strong> The list of official accounts is public in advance. opal-verify checks that the downloaded file is exactly the one published there, and that it belongs to a version the account itself has accepted, since anyone can propose a change to an official repository. The paper must also name the model. Work that uses a model from anywhere else is sent back. This shows who published a model, not that the model has never seen the test set.</p>
 <p>A test set is public, and may have been used beforehand, for example in a file that is downloaded. So <strong>opal-verify gives the same test a second time, in a changed form</strong>: the same items in another order, each altered slightly. Predictions that are really computed from the items score almost the same; answers prepared in advance no longer fit, and the work is sent back. Tasks whose data is a graph cannot be checked this way yet, and the certificate says so.</p>
 <p>Games and robot tasks have no test set, but the episodes used for evaluation are public and could be trained on. So opal-verify draws new episodes at random during the check, and has the policy play those too. A policy that scores clearly higher on the public episodes than on the new ones is sent back.</p>
 <h3>6. A model must be traceable to the code that produced it</h3>
@@ -231,7 +233,7 @@
 <footer>
   <div class="wrap">
     <span>OPAL · One-Person Autonomous Lab · SMU-DIGA, Singapore Management University</span>
-    <span><a href="./?v=386539708e">中文纲领</a> · <a href="en.html?v=386539708e">English Manifesto</a></span>
+    <span><a href="./?v=bd9f2f2fa3">中文纲领</a> · <a href="en.html?v=bd9f2f2fa3">English Manifesto</a></span>
   </div>
 </footer>
 </body>
