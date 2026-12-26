@@ -5,24 +5,24 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AERA — Auto Empirical Research Agent</title>
 <meta name="description" content="The manifesto of AERA, the agent in OPAL that does empirical research: every result it delivers can be verified independently.">
-<link rel="icon" href="assets/mark.svg?v=adaf76e442" type="image/svg+xml">
+<link rel="icon" href="assets/mark.svg?v=c71387f0b4" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=adaf76e442">
-<script src="assets/prefs.js?v=adaf76e442"></script>
+<link rel="stylesheet" href="assets/site.css?v=c71387f0b4">
+<script src="assets/prefs.js?v=c71387f0b4"></script>
 </head>
 <body>
 
 <nav class="bar" aria-label="Site">
   <div class="wrap">
-    <a class="brand" href="./?v=adaf76e442"><svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><path class="facet" d="M32 3 L61 32 L32 61 L3 32 Z"/><g class="fan"><path d="M32 26 L8 36"/><path d="M32 26 L18 46"/><path d="M32 26 L32 57"/><path d="M32 26 L46 46"/><path d="M32 26 L56 36"/></g><path class="stem" d="M32 26 L32 8"/><circle class="node" cx="32" cy="26" r="5.5"/></svg><span>OPAL</span></a>
+    <a class="brand" href="./?v=c71387f0b4"><svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><path class="facet" d="M32 3 L61 32 L32 61 L3 32 Z"/><g class="fan"><path d="M32 26 L8 36"/><path d="M32 26 L18 46"/><path d="M32 26 L32 57"/><path d="M32 26 L46 46"/><path d="M32 26 L56 36"/></g><path class="stem" d="M32 26 L32 8"/><circle class="node" cx="32" cy="26" r="5.5"/></svg><span>OPAL</span></a>
     <div class="nav">
-      <a href="./?v=adaf76e442" class="zh" data-set-lang="zh">纲领</a><a href="en.html?v=adaf76e442" class="en" data-set-lang="en">Manifesto</a>
-      <a class="hide-sm" href="lab.html?v=adaf76e442"><span class="zh">实验室</span><span class="en">The Lab</span></a>
-      <a href="aera.html?v=adaf76e442" aria-current="page">AERA</a>
-      <a href="funding.html?v=adaf76e442"><span class="zh">资助机会</span><span class="en">Funding</span></a>
-      <a href="digest.html?v=adaf76e442"><span class="zh">研究动态</span><span class="en">Digest</span></a>
+      <a href="./?v=c71387f0b4" class="zh" data-set-lang="zh">纲领</a><a href="en.html?v=c71387f0b4" class="en" data-set-lang="en">Manifesto</a>
+      <a class="hide-sm" href="lab.html?v=c71387f0b4"><span class="zh">实验室</span><span class="en">The Lab</span></a>
+      <a href="aera.html?v=c71387f0b4" aria-current="page">AERA</a>
+      <a href="funding.html?v=c71387f0b4"><span class="zh">资助机会</span><span class="en">Funding</span></a>
+      <a href="digest.html?v=c71387f0b4"><span class="zh">研究动态</span><span class="en">Digest</span></a>
     </div>
     <div class="tools">
       <button class="toggle" type="button" data-toggle-lang aria-label="Switch language / 切换语言"><span class="zh">EN</span><span class="en">中文</span></button>
@@ -79,7 +79,7 @@
 <p><strong>一次运行的好成绩可能只是运气。</strong> 重复多个随机种子时，论文要写明用了几个种子，报告平均值和波动大小。方法与基线使用同样的种子，每个种子的模型都要交出来计分。</p>
 <h3>4. 只有 opal-verify 自己的运行才算证据</h3>
 <p>论文、文档、注释和 AERA 提交的日志都是声明，不是证据。</p>
-<p><strong>对错只由运行得出，不由语言模型判断。</strong> 语言模型会看漏，也会看错，它说「没有问题」不算任何证据。它只能提出疑点，留给人核实；不能取消疑点，也不能决定通过还是打回。不用语言模型，同样可以得到认证。</p>
+<p><strong>语言模型给建议，结论靠客观证据。</strong> 语言模型能读懂论文和代码，发现程序看不出的疑点，也正变得越来越可靠。但它仍会看漏、看错，所以它的意见是建议，它提出的疑点由人核实；它说「没有问题」，不等于已经得到证明。凡是能用运行结果证明的，都用运行结果证明，能否通过也以此为准。</p>
 <p><strong>训练和评测各有一张运行图。</strong> opal-verify 记录程序实际执行了哪些函数和运算，画成图，标出方法与基线不同的地方。</p>
 <p><strong>评测图</strong>回答每个答案是怎么来的。诚实的评测只做一件事：把测试输入交给模型，写下模型的输出。如果答案不是模型算出来的，或者中途混入了别处的数，图上就会多出一条支路。</p>
 <p><strong>训练图</strong>回答方法究竟改了什么。与基线不同的每个数值，论文都要写明。</p>
@@ -178,7 +178,7 @@
 <p><strong>One good run may be nothing but luck.</strong> When an experiment is repeated with several random seeds, the paper says how many, and reports the mean and the spread. The method and its baseline use the same seeds, and the model of every seed is handed over to be scored.</p>
 <h3>4. Only opal-verify's own runs are evidence</h3>
 <p>The paper, the documentation, the comments and the logs that AERA submits are claims, not evidence.</p>
-<p><strong>Right and wrong are decided by the runs, not by a language model.</strong> A language model overlooks things and gets things wrong, and its finding no fault is no evidence at all. It can only raise doubts, for a human to settle. It cannot remove a doubt, and it cannot decide whether work is certified or sent back. Work can be certified without any language model.</p>
+<p><strong>A language model advises; objective evidence decides.</strong> A language model can read the paper and the code, notice things that a program cannot, and is becoming more reliable. But it still overlooks things and gets things wrong. So what it says is advice, and a human settles the doubts it raises. When it finds no fault, that is not proof that there is none. Whatever the runs can prove is proved by the runs, and certification rests on that.</p>
 <p><strong>Training and evaluation each have a graph of the run.</strong> opal-verify records which functions and operations a program actually executed, draws them as a graph, and marks where the method differs from its baseline.</p>
 <p><strong>The graph of the evaluation</strong> shows where each answer comes from. An honest evaluation does one thing: it gives the test inputs to the model and writes down what the model puts out. If an answer was not computed by the model, or numbers from elsewhere were mixed in on the way, the graph has an extra branch.</p>
 <p><strong>The graph of the training</strong> shows what the method really changed. The paper must state every value that differs from the baseline.</p>
@@ -245,7 +245,7 @@
 <footer>
   <div class="wrap">
     <span>OPAL · One-Person Autonomous Lab · SMU-DIGA, Singapore Management University</span>
-    <span><a href="./?v=adaf76e442">中文纲领</a> · <a href="en.html?v=adaf76e442">English Manifesto</a></span>
+    <span><a href="./?v=c71387f0b4">中文纲领</a> · <a href="en.html?v=c71387f0b4">English Manifesto</a></span>
   </div>
 </footer>
 </body>
