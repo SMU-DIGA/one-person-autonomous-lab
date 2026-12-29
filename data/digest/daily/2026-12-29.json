@@ -1,0 +1,4306 @@
+{
+ "kind": "daily",
+ "id": "2026-12-29",
+ "date": "2026-12-29",
+ "generated_at": "2026-12-29T05:27:09Z",
+ "scope": [
+  "cs.LG",
+  "cs.AI",
+  "cs.CL",
+  "cs.CV",
+  "stat.ML",
+  "cs.RO",
+  "cs.IR",
+  "cs.NE",
+  "cs.MA"
+ ],
+ "models": {
+  "root": "deepseek-v4-pro",
+  "sub": "deepseek-flash"
+ },
+ "announcement": {
+  "datestamp": "2026-12-29",
+  "papers": 328
+ },
+ "paper_ids": [
+  "2612.41458",
+  "2612.41462",
+  "2612.41474",
+  "2612.41475",
+  "2612.41478",
+  "2612.41482",
+  "2612.41484",
+  "2612.41491",
+  "2612.41493",
+  "2612.41495",
+  "2612.41504",
+  "2612.41507",
+  "2612.41513",
+  "2612.41516",
+  "2612.41517",
+  "2612.41519",
+  "2612.41522",
+  "2612.41523",
+  "2612.41525",
+  "2612.41526",
+  "2612.41528",
+  "2612.41529",
+  "2612.41533",
+  "2612.41536",
+  "2612.41538",
+  "2612.41540",
+  "2612.41541",
+  "2612.41543",
+  "2612.41547",
+  "2612.41550",
+  "2612.41557",
+  "2612.41559",
+  "2612.41561",
+  "2612.41563",
+  "2612.41565",
+  "2612.41567",
+  "2612.41569",
+  "2612.41578",
+  "2612.41579",
+  "2612.41583",
+  "2612.41584",
+  "2612.41589",
+  "2612.41594",
+  "2612.41595",
+  "2612.41598",
+  "2612.41599",
+  "2612.41600",
+  "2612.41602",
+  "2612.41603",
+  "2612.41608",
+  "2612.41612",
+  "2612.41613",
+  "2612.41614",
+  "2612.41615",
+  "2612.41617",
+  "2612.41620",
+  "2612.41621",
+  "2612.41622",
+  "2612.41623",
+  "2612.41626",
+  "2612.41627",
+  "2612.41628",
+  "2612.41630",
+  "2612.41639",
+  "2612.41642",
+  "2612.41645",
+  "2612.41648",
+  "2612.41651",
+  "2612.41652",
+  "2612.41656",
+  "2612.41662",
+  "2612.41663",
+  "2612.41667",
+  "2612.41668",
+  "2612.41670",
+  "2612.41673",
+  "2612.41675",
+  "2612.41677",
+  "2612.41679",
+  "2612.41682",
+  "2612.41683",
+  "2612.41685",
+  "2612.41686",
+  "2612.41688",
+  "2612.41689",
+  "2612.41691",
+  "2612.41698",
+  "2612.41704",
+  "2612.41705",
+  "2612.41707",
+  "2612.41708",
+  "2612.41711",
+  "2612.41712",
+  "2612.41716",
+  "2612.41717",
+  "2612.41719",
+  "2612.41720",
+  "2612.41722",
+  "2612.41723",
+  "2612.41725",
+  "2612.41726",
+  "2612.41729",
+  "2612.41732",
+  "2612.41733",
+  "2612.41735",
+  "2612.41736",
+  "2612.41737",
+  "2612.41739",
+  "2612.41741",
+  "2612.41743",
+  "2612.41747",
+  "2612.41752",
+  "2612.41753",
+  "2612.41754",
+  "2612.41755",
+  "2612.41763",
+  "2612.41765",
+  "2612.41767",
+  "2612.41771",
+  "2612.41772",
+  "2612.41775",
+  "2612.41778",
+  "2612.41779",
+  "2612.41789",
+  "2612.41791",
+  "2612.41793",
+  "2612.41794",
+  "2612.41797",
+  "2612.41799",
+  "2612.41802",
+  "2612.41807",
+  "2612.41815",
+  "2612.41820",
+  "2612.41821",
+  "2612.41822",
+  "2612.41823",
+  "2612.41824",
+  "2612.41826",
+  "2612.41829",
+  "2612.41830",
+  "2612.41831",
+  "2612.41834",
+  "2612.41839",
+  "2612.41841",
+  "2612.41843",
+  "2612.41846",
+  "2612.41847",
+  "2612.41849",
+  "2612.41851",
+  "2612.41852",
+  "2612.41858",
+  "2612.41860",
+  "2612.41863",
+  "2612.41867",
+  "2612.41870",
+  "2612.41872",
+  "2612.41873",
+  "2612.41874",
+  "2612.41875",
+  "2612.41877",
+  "2612.41879",
+  "2612.41881",
+  "2612.41884",
+  "2612.41886",
+  "2612.41888",
+  "2612.41889",
+  "2612.41890",
+  "2612.41895",
+  "2612.41896",
+  "2612.41898",
+  "2612.41899",
+  "2612.41901",
+  "2612.41902",
+  "2612.41909",
+  "2612.41913",
+  "2612.41914",
+  "2612.41916",
+  "2612.41919",
+  "2612.41920",
+  "2612.41921",
+  "2612.41922",
+  "2612.41923",
+  "2612.41927",
+  "2612.41928",
+  "2612.41929",
+  "2612.41930",
+  "2612.41933",
+  "2612.41934",
+  "2612.41935",
+  "2612.41937",
+  "2612.41938",
+  "2612.41940",
+  "2612.41943",
+  "2612.41945",
+  "2612.41949",
+  "2612.41951",
+  "2612.41954",
+  "2612.41959",
+  "2612.41960",
+  "2612.41961",
+  "2612.41967",
+  "2612.41969",
+  "2612.41970",
+  "2612.41976",
+  "2612.41978",
+  "2612.41986",
+  "2612.41987",
+  "2612.41988",
+  "2612.41990",
+  "2612.41992",
+  "2612.41993",
+  "2612.41996",
+  "2612.41997",
+  "2612.41998",
+  "2612.41999",
+  "2612.42000",
+  "2612.42001",
+  "2612.42002",
+  "2612.42006",
+  "2612.42007",
+  "2612.42008",
+  "2612.42011",
+  "2612.42013",
+  "2612.42015",
+  "2612.42018",
+  "2612.42019",
+  "2612.42022",
+  "2612.42023",
+  "2612.42024",
+  "2612.42025",
+  "2612.42031",
+  "2612.42033",
+  "2612.42034",
+  "2612.42035",
+  "2612.42036",
+  "2612.42037",
+  "2612.42039",
+  "2612.42043",
+  "2612.42044",
+  "2612.42047",
+  "2612.42050",
+  "2612.42058",
+  "2612.42059",
+  "2612.42063",
+  "2612.42070",
+  "2612.42073",
+  "2612.42075",
+  "2612.42077",
+  "2612.42078",
+  "2612.42086",
+  "2612.42089",
+  "2612.42095",
+  "2612.42096",
+  "2612.42098",
+  "2612.42100",
+  "2612.42101",
+  "2612.42104",
+  "2612.42114",
+  "2612.42115",
+  "2612.42119",
+  "2612.42120",
+  "2612.42122",
+  "2612.42124",
+  "2612.42126",
+  "2612.42127",
+  "2612.42133",
+  "2612.42141",
+  "2612.42142",
+  "2612.42149",
+  "2612.42150",
+  "2612.42152",
+  "2612.42157",
+  "2612.42162",
+  "2612.42163",
+  "2612.42165",
+  "2612.42174",
+  "2612.42191",
+  "2612.42192",
+  "2612.42193",
+  "2612.42199",
+  "2612.42200",
+  "2612.42204",
+  "2612.42206",
+  "2612.42210",
+  "2612.42213",
+  "2612.42216",
+  "2612.42222",
+  "2612.42224",
+  "2612.42233",
+  "2612.42238",
+  "2612.42242",
+  "2612.42244",
+  "2612.42257",
+  "2612.42296",
+  "2612.42298",
+  "2612.42313",
+  "2612.42318",
+  "2612.42330",
+  "2612.42353",
+  "2612.42361",
+  "2612.42367",
+  "2612.42377",
+  "2612.42420",
+  "2612.42447",
+  "2612.42479",
+  "2612.42503",
+  "2612.42538",
+  "2612.42547",
+  "2612.42594",
+  "2612.42632",
+  "2612.42739",
+  "2612.42752",
+  "2612.42779",
+  "2612.42824",
+  "2612.42829",
+  "2612.42840",
+  "2612.42841",
+  "2612.42867",
+  "2612.42895",
+  "2612.42899",
+  "2612.42909",
+  "2612.42910",
+  "2612.42929",
+  "2612.42949",
+  "2612.42959",
+  "2612.42991",
+  "2612.42993",
+  "2612.43002"
+ ],
+ "sources": {
+  "hf": [
+   {
+    "date": "2026-12-28",
+    "status": 200,
+    "sha": "06793025b33fef842f0432b5c15c0786c4fc3aee86483c63dfed74ed31fb87c6",
+    "n": 21
+   },
+   {
+    "date": "2026-12-29",
+    "status": 200,
+    "sha": "70f099cd0e88bc080e29124f3824a331430fa1629a36d936dfa0e051e79440e0",
+    "n": 5
+   }
+  ],
+  "news": [
+   {
+    "name": "OpenAI",
+    "url": "https://openai.com/news/rss.xml",
+    "kind": "feed",
+    "status": 200,
+    "error": "",
+    "sha": "f3d91389ebb96be2c2a7b7d912bcc13d12decd3f351505c2ab6c4806b1295396",
+    "items": 1492,
+    "in_window": 0
+   },
+   {
+    "name": "Google DeepMind",
+    "url": "https://deepmind.google/blog/rss.xml",
+    "kind": "feed",
+    "status": 200,
+    "error": "",
+    "sha": "f66b2890b0b554a9b99d8e1d563b2b5fe202f35bca0ad3473bca81b73e7794bd",
+    "items": 100,
+    "in_window": 0
+   },
+   {
+    "name": "Google Research",
+    "url": "https://research.google/blog/rss/",
+    "kind": "feed",
+    "status": 200,
+    "error": "",
+    "sha": "1c3f9330812ceb3cb8c4df502653c625b3ae45186f0074c2675eba9aa1c6ffb7",
+    "items": 100,
+    "in_window": 0
+   },
+   {
+    "name": "Google AI",
+    "url": "https://blog.google/technology/ai/rss/",
+    "kind": "feed",
+    "status": 200,
+    "error": "",
+    "sha": "43fc251c15de886c1995bbb92bae910a9bfdea4520d30c30116d2811835a017e",
+    "items": 20,
+    "in_window": 1
+   },
+   {
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com/news",
+    "kind": "page",
+    "status": 200,
+    "error": "",
+    "sha": "af15d9b08440dc7048953fe811962310173e0907068da4172cb632ed1eebab11",
+    "items": 20,
+    "in_window": 0
+   },
+   {
+    "name": "Meta AI",
+    "url": "https://ai.meta.com/blog/",
+    "kind": "page",
+    "status": 200,
+    "error": "",
+    "sha": "2c525e20ffbf42a0cd71e2fbd8c26ce869b4ae1aa9dbf7e5915a9aba99295f4f",
+    "items": 10,
+    "in_window": 0
+   },
+   {
+    "name": "Microsoft Research",
+    "url": "https://www.microsoft.com/en-us/research/feed/",
+    "kind": "feed",
+    "status": 200,
+    "error": "",
+    "sha": "b33276f121037fc86658a80f67d2c07675f6eb404802c8982b26afe88b5595b1",
+    "items": 10,
+    "in_window": 0
+   },
+   {
+    "name": "NVIDIA",
+    "url": "https://blogs.nvidia.com/feed/",
+    "kind": "feed",
+    "status": 200,
+    "error": "",
+    "sha": "0c40f8bdcb70e6ed40cae5a531f7ce120ffec0f54c529bbf9aa9cffa8e25de22",
+    "items": 18,
+    "in_window": 0
+   },
+   {
+    "name": "NVIDIA Developer",
+    "url": "https://developer.nvidia.com/blog/feed",
+    "kind": "feed",
+    "status": 200,
+    "error": "",
+    "sha": "e04ba33ecd642261959bbcab6a019ee369d27ba25f87beb76c6f2bf160f4d5af",
+    "items": 100,
+    "in_window": 0
+   },
+   {
+    "name": "Hugging Face",
+    "url": "https://huggingface.co/blog/feed.xml",
+    "kind": "feed",
+    "status": 200,
+    "error": "",
+    "sha": "709423aabb8182fe9f3c9d6ce8614787f8687382f97c60d0014605b4a8edc9cf",
+    "items": 100,
+    "in_window": 0
+   },
+   {
+    "name": "Apple Machine Learning Research",
+    "url": "https://machinelearning.apple.com/rss.xml",
+    "kind": "feed",
+    "status": 200,
+    "error": "",
+    "sha": "f1c0cbc893b71f42405b89b8850f51c0cb46d2ce0221f0416026c319549bee9f",
+    "items": 10,
+    "in_window": 0
+   },
+   {
+    "name": "AWS Machine Learning",
+    "url": "https://aws.amazon.com/blogs/machine-learning/feed/",
+    "kind": "feed",
+    "status": 200,
+    "error": "",
+    "sha": "9df51b236c6c3b2ebe50f561f7f600fe1d3498516d7981eb2eea6d8041c32e44",
+    "items": 20,
+    "in_window": 3
+   },
+   {
+    "name": "BAIR",
+    "url": "https://bair.berkeley.edu/blog/feed.xml",
+    "kind": "feed",
+    "status": 200,
+    "error": "",
+    "sha": "bbbe56a6fadd91dc01c7a4797c00984a6b68e6f765d1410725f15090a22e1a50",
+    "items": 10,
+    "in_window": 0
+   },
+   {
+    "name": "AINews (smol.ai)",
+    "url": "https://news.smol.ai/rss.xml",
+    "kind": "feed",
+    "status": 200,
+    "error": "",
+    "sha": "0b0025b703f93bef5c6e24572afe0bc3a81283ee79c00dcfe461b91addbb690b",
+    "items": 716,
+    "in_window": 0
+   }
+  ],
+  "news_window": [
+   "2026-12-28T00:00:00Z",
+   "2026-12-29T00:00:00Z"
+  ]
+ },
+ "daily_4w": {
+  "2026-12-01": 1613,
+  "2026-12-02": 993,
+  "2026-12-03": 722,
+  "2026-12-04": 792,
+  "2026-12-07": 632,
+  "2026-12-08": 1625,
+  "2026-12-09": 789,
+  "2026-12-10": 708,
+  "2026-12-11": 686,
+  "2026-12-14": 677,
+  "2026-12-15": 1410,
+  "2026-12-16": 770,
+  "2026-12-17": 683,
+  "2026-12-18": 800,
+  "2026-12-21": 708,
+  "2026-12-22": 1553,
+  "2026-12-23": 728,
+  "2026-12-24": 671,
+  "2026-12-25": 591,
+  "2026-12-28": 0
+ },
+ "rlm": {
+  "trajectory_sha": "0b239094442f86f1ab91551d3dfcd87b8523d1d17619389609736631b763caaf",
+  "iterations": 15,
+  "sub_calls": 30
+ },
+ "keywords": {
+  "rule": "Counts are papers whose title or abstract contains one of the keyword's phrases (porter-stemmed, as the theme trends); the baseline is the papers in scope first submitted in the 12 weeks before the issue, its own papers excluded. new: fewer than 5 baseline papers; rising: at least 5 papers and a rate at least 1.5 times the baseline rate; hot: at least 15 papers (and 1% of the issue) at a rate at least 0.67 times the baseline rate; steady: otherwise.",
+  "score": "log2(1 + n) · log2(1 + (n + 3) / (E + 3)), E = issue papers × (baseline papers with the phrase + 0.5) / baseline papers",
+  "issue_papers": 328,
+  "baseline": {
+   "since": "2026-10-06",
+   "until": "2026-12-29",
+   "papers": 45232,
+   "other_fields": 45643
+  },
+  "candidates": [
+   {
+    "phrase": "Monocular",
+    "label": "rising",
+    "n": 10,
+    "of": 328,
+    "per_1k": 30.49,
+    "baseline": {
+     "n": 414,
+     "papers": 45232,
+     "per_1k": 9.15,
+     "weeks": 12
+    },
+    "lift": 3.33,
+    "score": 5.75
+   },
+   {
+    "phrase": "cross-validation",
+    "label": "rising",
+    "n": 8,
+    "of": 328,
+    "per_1k": 24.39,
+    "baseline": {
+     "n": 384,
+     "papers": 45232,
+     "per_1k": 8.49,
+     "weeks": 12
+    },
+    "lift": 2.87,
+    "score": 4.87
+   },
+   {
+    "phrase": "backpropagation",
+    "label": "rising",
+    "n": 7,
+    "of": 328,
+    "per_1k": 21.34,
+    "baseline": {
+     "n": 289,
+     "papers": 45232,
+     "per_1k": 6.39,
+     "weeks": 12
+    },
+    "lift": 3.33,
+    "score": 4.698
+   },
+   {
+    "phrase": "multi-objective",
+    "label": "rising",
+    "n": 7,
+    "of": 328,
+    "per_1k": 21.34,
+    "baseline": {
+     "n": 326,
+     "papers": 45232,
+     "per_1k": 7.21,
+     "weeks": 12
+    },
+    "lift": 2.96,
+    "score": 4.553
+   },
+   {
+    "phrase": "temporal-difference",
+    "label": "rising",
+    "n": 5,
+    "of": 328,
+    "per_1k": 15.24,
+    "baseline": {
+     "n": 61,
+     "papers": 45232,
+     "per_1k": 1.35,
+     "weeks": 12
+    },
+    "lift": 11.21,
+    "score": 4.477
+   },
+   {
+    "phrase": "Coding Agents",
+    "label": "rising",
+    "n": 10,
+    "of": 328,
+    "per_1k": 30.49,
+    "baseline": {
+     "n": 833,
+     "papers": 45232,
+     "per_1k": 18.42,
+     "weeks": 12
+    },
+    "lift": 1.65,
+    "score": 4.447
+   },
+   {
+    "phrase": "closed-loop",
+    "label": "steady",
+    "n": 12,
+    "of": 328,
+    "per_1k": 36.59,
+    "baseline": {
+     "n": 1204,
+     "papers": 45232,
+     "per_1k": 26.62,
+     "weeks": 12
+    },
+    "lift": 1.37,
+    "score": 4.396
+   },
+   {
+    "phrase": "denoising steps",
+    "label": "rising",
+    "n": 6,
+    "of": 328,
+    "per_1k": 18.29,
+    "baseline": {
+     "n": 257,
+     "papers": 45232,
+     "per_1k": 5.68,
+     "weeks": 12
+    },
+    "lift": 3.21,
+    "score": 4.241
+   },
+   {
+    "phrase": "Generalist",
+    "label": "rising",
+    "n": 6,
+    "of": 328,
+    "per_1k": 18.29,
+    "baseline": {
+     "n": 273,
+     "papers": 45232,
+     "per_1k": 6.04,
+     "weeks": 12
+    },
+    "lift": 3.03,
+    "score": 4.179
+   },
+   {
+    "phrase": "visually similar",
+    "label": "rising",
+    "n": 5,
+    "of": 328,
+    "per_1k": 15.24,
+    "baseline": {
+     "n": 127,
+     "papers": 45232,
+     "per_1k": 2.81,
+     "weeks": 12
+    },
+    "lift": 5.41,
+    "score": 4.145
+   },
+   {
+    "phrase": "trails",
+    "label": "rising",
+    "n": 6,
+    "of": 328,
+    "per_1k": 18.29,
+    "baseline": {
+     "n": 291,
+     "papers": 45232,
+     "per_1k": 6.43,
+     "weeks": 12
+    },
+    "lift": 2.84,
+    "score": 4.112
+   },
+   {
+    "phrase": "base model",
+    "label": "steady",
+    "n": 11,
+    "of": 328,
+    "per_1k": 33.54,
+    "baseline": {
+     "n": 1243,
+     "papers": 45232,
+     "per_1k": 27.48,
+     "weeks": 12
+    },
+    "lift": 1.22,
+    "score": 3.995
+   },
+   {
+    "phrase": "generative models",
+    "label": "steady",
+    "n": 11,
+    "of": 328,
+    "per_1k": 33.54,
+    "baseline": {
+     "n": 1255,
+     "papers": 45232,
+     "per_1k": 27.75,
+     "weeks": 12
+    },
+    "lift": 1.21,
+    "score": 3.975
+   },
+   {
+    "phrase": "test split",
+    "label": "rising",
+    "n": 5,
+    "of": 328,
+    "per_1k": 15.24,
+    "baseline": {
+     "n": 167,
+     "papers": 45232,
+     "per_1k": 3.69,
+     "weeks": 12
+    },
+    "lift": 4.12,
+    "score": 3.968
+   },
+   {
+    "phrase": "diffusion models",
+    "label": "steady",
+    "n": 10,
+    "of": 328,
+    "per_1k": 30.49,
+    "baseline": {
+     "n": 1141,
+     "papers": 45232,
+     "per_1k": 25.23,
+     "weeks": 12
+    },
+    "lift": 1.21,
+    "score": 3.827
+   },
+   {
+    "phrase": "noise level",
+    "label": "rising",
+    "n": 5,
+    "of": 328,
+    "per_1k": 15.24,
+    "baseline": {
+     "n": 214,
+     "papers": 45232,
+     "per_1k": 4.73,
+     "weeks": 12
+    },
+    "lift": 3.21,
+    "score": 3.781
+   },
+   {
+    "phrase": "inference procedure",
+    "label": "steady",
+    "n": 4,
+    "of": 328,
+    "per_1k": 12.2,
+    "baseline": {
+     "n": 48,
+     "papers": 45232,
+     "per_1k": 1.06,
+     "weeks": 12
+    },
+    "lift": 11.37,
+    "score": 3.778
+   },
+   {
+    "phrase": "multiview",
+    "label": "steady",
+    "n": 4,
+    "of": 328,
+    "per_1k": 12.2,
+    "baseline": {
+     "n": 54,
+     "papers": 45232,
+     "per_1k": 1.19,
+     "weeks": 12
+    },
+    "lift": 10.12,
+    "score": 3.748
+   },
+   {
+    "phrase": "text-only",
+    "label": "rising",
+    "n": 5,
+    "of": 328,
+    "per_1k": 15.24,
+    "baseline": {
+     "n": 237,
+     "papers": 45232,
+     "per_1k": 5.24,
+     "weeks": 12
+    },
+    "lift": 2.9,
+    "score": 3.696
+   },
+   {
+    "phrase": "trainable parameters",
+    "label": "rising",
+    "n": 5,
+    "of": 328,
+    "per_1k": 15.24,
+    "baseline": {
+     "n": 243,
+     "papers": 45232,
+     "per_1k": 5.37,
+     "weeks": 12
+    },
+    "lift": 2.83,
+    "score": 3.675
+   },
+   {
+    "phrase": "DeepSeek",
+    "label": "rising",
+    "n": 6,
+    "of": 328,
+    "per_1k": 18.29,
+    "baseline": {
+     "n": 432,
+     "papers": 45232,
+     "per_1k": 9.55,
+     "weeks": 12
+    },
+    "lift": 1.91,
+    "score": 3.657
+   },
+   {
+    "phrase": "LiDAR",
+    "label": "rising",
+    "n": 6,
+    "of": 328,
+    "per_1k": 18.29,
+    "baseline": {
+     "n": 432,
+     "papers": 45232,
+     "per_1k": 9.55,
+     "weeks": 12
+    },
+    "lift": 1.91,
+    "score": 3.657
+   },
+   {
+    "phrase": "source-target",
+    "label": "steady",
+    "n": 4,
+    "of": 328,
+    "per_1k": 12.2,
+    "baseline": {
+     "n": 76,
+     "papers": 45232,
+     "per_1k": 1.68,
+     "weeks": 12
+    },
+    "lift": 7.21,
+    "score": 3.646
+   },
+   {
+    "phrase": "Llama-3",
+    "label": "rising",
+    "n": 6,
+    "of": 328,
+    "per_1k": 18.29,
+    "baseline": {
+     "n": 450,
+     "papers": 45232,
+     "per_1k": 9.95,
+     "weeks": 12
+    },
+    "lift": 1.84,
+    "score": 3.606
+   },
+   {
+    "phrase": "Gaussian Splatting",
+    "label": "rising",
+    "n": 6,
+    "of": 328,
+    "per_1k": 18.29,
+    "baseline": {
+     "n": 474,
+     "papers": 45232,
+     "per_1k": 10.48,
+     "weeks": 12
+    },
+    "lift": 1.74,
+    "score": 3.541
+   },
+   {
+    "phrase": "3D reconstruction",
+    "label": "rising",
+    "n": 5,
+    "of": 328,
+    "per_1k": 15.24,
+    "baseline": {
+     "n": 297,
+     "papers": 45232,
+     "per_1k": 6.57,
+     "weeks": 12
+    },
+    "lift": 2.32,
+    "score": 3.493
+   },
+   {
+    "phrase": "visual features",
+    "label": "rising",
+    "n": 5,
+    "of": 328,
+    "per_1k": 15.24,
+    "baseline": {
+     "n": 316,
+     "papers": 45232,
+     "per_1k": 6.99,
+     "weeks": 12
+    },
+    "lift": 2.18,
+    "score": 3.433
+   },
+   {
+    "phrase": "low-rank adaptation",
+    "label": "rising",
+    "n": 5,
+    "of": 328,
+    "per_1k": 15.24,
+    "baseline": {
+     "n": 317,
+     "papers": 45232,
+     "per_1k": 7.01,
+     "weeks": 12
+    },
+    "lift": 2.17,
+    "score": 3.43
+   },
+   {
+    "phrase": "World Models",
+    "label": "steady",
+    "n": 10,
+    "of": 328,
+    "per_1k": 30.49,
+    "baseline": {
+     "n": 1406,
+     "papers": 45232,
+     "per_1k": 31.08,
+     "weeks": 12
+    },
+    "lift": 0.98,
+    "score": 3.422
+   },
+   {
+    "phrase": "Joint-Embedding Predictive Architecture",
+    "label": "steady",
+    "n": 4,
+    "of": 328,
+    "per_1k": 12.2,
+    "baseline": {
+     "n": 136,
+     "papers": 45232,
+     "per_1k": 3.01,
+     "weeks": 12
+    },
+    "lift": 4.04,
+    "score": 3.394
+   },
+   {
+    "phrase": "Recursive Self-Improvement",
+    "label": "rising",
+    "n": 5,
+    "of": 328,
+    "per_1k": 15.24,
+    "baseline": {
+     "n": 331,
+     "papers": 45232,
+     "per_1k": 7.32,
+     "weeks": 12
+    },
+    "lift": 2.08,
+    "score": 3.388
+   },
+   {
+    "phrase": "motion capture",
+    "label": "steady",
+    "n": 4,
+    "of": 328,
+    "per_1k": 12.2,
+    "baseline": {
+     "n": 138,
+     "papers": 45232,
+     "per_1k": 3.05,
+     "weeks": 12
+    },
+    "lift": 3.98,
+    "score": 3.386
+   },
+   {
+    "phrase": "sharply",
+    "label": "rising",
+    "n": 5,
+    "of": 328,
+    "per_1k": 15.24,
+    "baseline": {
+     "n": 336,
+     "papers": 45232,
+     "per_1k": 7.43,
+     "weeks": 12
+    },
+    "lift": 2.05,
+    "score": 3.373
+   },
+   {
+    "phrase": "higher mean",
+    "label": "steady",
+    "n": 4,
+    "of": 328,
+    "per_1k": 12.2,
+    "baseline": {
+     "n": 146,
+     "papers": 45232,
+     "per_1k": 3.23,
+     "weeks": 12
+    },
+    "lift": 3.77,
+    "score": 3.356
+   },
+   {
+    "phrase": "cheap",
+    "label": "rising",
+    "n": 5,
+    "of": 328,
+    "per_1k": 15.24,
+    "baseline": {
+     "n": 352,
+     "papers": 45232,
+     "per_1k": 7.78,
+     "weeks": 12
+    },
+    "lift": 1.96,
+    "score": 3.326
+   },
+   {
+    "phrase": "SGD",
+    "label": "steady",
+    "n": 4,
+    "of": 328,
+    "per_1k": 12.2,
+    "baseline": {
+     "n": 154,
+     "papers": 45232,
+     "per_1k": 3.4,
+     "weeks": 12
+    },
+    "lift": 3.57,
+    "score": 3.326
+   },
+   {
+    "phrase": "weight updates",
+    "label": "steady",
+    "n": 4,
+    "of": 328,
+    "per_1k": 12.2,
+    "baseline": {
+     "n": 157,
+     "papers": 45232,
+     "per_1k": 3.47,
+     "weeks": 12
+    },
+    "lift": 3.5,
+    "score": 3.315
+   },
+   {
+    "phrase": "KV cache",
+    "label": "steady",
+    "n": 6,
+    "of": 328,
+    "per_1k": 18.29,
+    "baseline": {
+     "n": 575,
+     "papers": 45232,
+     "per_1k": 12.71,
+     "weeks": 12
+    },
+    "lift": 1.44,
+    "score": 3.293
+   },
+   {
+    "phrase": "lower mean",
+    "label": "steady",
+    "n": 4,
+    "of": 328,
+    "per_1k": 12.2,
+    "baseline": {
+     "n": 165,
+     "papers": 45232,
+     "per_1k": 3.65,
+     "weeks": 12
+    },
+    "lift": 3.33,
+    "score": 3.286
+   },
+   {
+    "phrase": "held-out test",
+    "label": "steady",
+    "n": 4,
+    "of": 328,
+    "per_1k": 12.2,
+    "baseline": {
+     "n": 171,
+     "papers": 45232,
+     "per_1k": 3.78,
+     "weeks": 12
+    },
+    "lift": 3.22,
+    "score": 3.264
+   }
+  ],
+  "left_out": [
+   {
+    "phrase": "backpropagation",
+    "count": 7,
+    "reason": "Appears incidentally across training, hardware, and RL papers rather than as today's coherent theme."
+   },
+   {
+    "phrase": "closed-loop",
+    "count": 12,
+    "reason": "Generic cross-domain control modifier, not a specific topic."
+   },
+   {
+    "phrase": "Generalist",
+    "count": 6,
+    "reason": "Generic adjective; papers span unrelated policies and architectures."
+   },
+   {
+    "phrase": "visually similar",
+    "count": 5,
+    "reason": "Descriptive similarity phrase, not a topic."
+   },
+   {
+    "phrase": "trails",
+    "count": 6,
+    "reason": "Ambiguous common word from varied abstracts."
+   },
+   {
+    "phrase": "base model",
+    "count": 11,
+    "reason": "Generic architecture term used across unrelated papers."
+   },
+   {
+    "phrase": "generative models",
+    "count": 11,
+    "reason": "Broad umbrella; specific generative work is covered elsewhere."
+   },
+   {
+    "phrase": "test split",
+    "count": 5,
+    "reason": "Evaluation boilerplate."
+   },
+   {
+    "phrase": "diffusion models",
+    "count": 10,
+    "reason": "Broad model family; covered by the more specific diffusion sampling keyword."
+   },
+   {
+    "phrase": "inference procedure",
+    "count": 4,
+    "reason": "Generic phrase spanning statistics and LLM evaluation."
+   },
+   {
+    "phrase": "multiview",
+    "count": 4,
+    "reason": "Overlaps 3D reconstruction and Gaussian Splatting; not a distinct theme today."
+   },
+   {
+    "phrase": "text-only",
+    "count": 5,
+    "reason": "Modality descriptor, not a topic."
+   },
+   {
+    "phrase": "trainable parameters",
+    "count": 5,
+    "reason": "Efficiency and architecture boilerplate."
+   },
+   {
+    "phrase": "DeepSeek",
+    "count": 6,
+    "reason": "Model name used mainly as a baseline, not a topic."
+   },
+   {
+    "phrase": "source-target",
+    "count": 4,
+    "reason": "Generic relation phrase from unrelated papers."
+   },
+   {
+    "phrase": "Llama-3",
+    "count": 6,
+    "reason": "Model name used as a baseline, not a topic."
+   },
+   {
+    "phrase": "visual features",
+    "count": 5,
+    "reason": "Generic representation term."
+   },
+   {
+    "phrase": "motion capture",
+    "count": 4,
+    "reason": "Specific but narrow; not central enough among today's candidates."
+   },
+   {
+    "phrase": "sharply",
+    "count": 5,
+    "reason": "Generic adverb from varied abstracts."
+   },
+   {
+    "phrase": "higher mean",
+    "count": 4,
+    "reason": "Statistical descriptor, not a topic."
+   },
+   {
+    "phrase": "cheap",
+    "count": 5,
+    "reason": "Generic adjective."
+   },
+   {
+    "phrase": "SGD",
+    "count": 4,
+    "reason": "Narrow optimizer analysis, not a central theme today."
+   },
+   {
+    "phrase": "weight updates",
+    "count": 4,
+    "reason": "Generic phrase spanning auditing, fairness, and adaptation."
+   },
+   {
+    "phrase": "lower mean",
+    "count": 4,
+    "reason": "Statistical descriptor, not a topic."
+   },
+   {
+    "phrase": "held-out test",
+    "count": 4,
+    "reason": "Evaluation boilerplate."
+   }
+  ]
+ },
+ "titles": {
+  "2612.41458": "Unconditionally Secure Authentication for AI Emergency Shutdown Commands",
+  "2612.41462": "Say More (or Less): Balancing Utility and Security in Dual LLM Prompt Injection Defenses",
+  "2612.41474": "Trust Rules as Explicit MPC: Three Thresholds Match Receding-Horizon Control of Drone Search Fleets",
+  "2612.41475": "Training Deep Networks as Teams of Reinforcement Learning Agents",
+  "2612.41478": "Accent Bias in Automatic Speech Recognition for South and Southeast Asian English Speakers",
+  "2612.41482": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
+  "2612.41491": "Visual Vital Neurons: A Sparse Neuron Set Maintains Visual Viability in Large Vision-Language Models",
+  "2612.41493": "Compositional Gender Associations in Language Models",
+  "2612.41504": "Trajectory-Adaptive UAV GPS Spoofing Detection via Unsupervised Domain Adaptation with a Learnable Alignment Matrix",
+  "2612.41507": "When the Shape Is Right but the Dots Are Wrong: A Small Verifier and a Real Benchmark for Sindhi OCR Errors",
+  "2612.41513": "JETO: Joint Estimation of Treatment Assignment and Outcomes for Heterogeneous Treatment Effect Analysis",
+  "2612.41517": "AgentTreadmill: Scalable and Sustained Network Deception Against AI Agents",
+  "2612.41519": "GSAC: Guided Soft Actor Critic using Heterogeneous Demonstrations",
+  "2612.41522": "Nyx: Sub-Second Non-Interactive Homomorphic LLM Inference on a Single GPU",
+  "2612.41525": "Back to State: Explicit Physical State World Models for Continuous Control",
+  "2612.41526": "Learned Rhythmic Transport for Compact Persian Poetic Meter Recognition",
+  "2612.41529": "MeshPrior: Training-Time 3D Supervision for Photorealistic Generation",
+  "2612.41550": "Compact Ordinal Interfaces for Monotone-Invariant Cross-Domain Transfer in Chest X-Ray Vision-Language Models",
+  "2612.41557": "Wide Sparse Networks at the Speed of Narrow Dense Ones: N:M Activation and Weight Sparsity for Off-Policy Reinforcement Learning",
+  "2612.41561": "TurkicLex: A Lexical Knowledge Graph for the Turkic Languages",
+  "2612.41563": "Multi-Level Ensemble Learning with Large Language Models for Systematic Literature Screening in Non-Alcoholic Fatty Liver Disease: A Bagging and Meta-Learning Framework",
+  "2612.41565": "Measuring the calibration of non-binary ratings",
+  "2612.41567": "Visual Grounding and Explainability for Prompt-Driven Radiology Report Generation",
+  "2612.41578": "DrivENVS: Generative Novel View Synthesis from Monocular Driving Videos",
+  "2612.41579": "CAVAL: Calibrated Runtime Action Verification for LLM Agents without a Trusted Runtime Reference",
+  "2612.41589": "A Reliable Reading of LLMs' Internal Representation of Code Correctness",
+  "2612.41595": "The Variance of Cross-Validation in the Proportional Regime: Exact Laws and Critical Learners",
+  "2612.41598": "Predicting Annotators' Offensive Judgments Using Moral Profiles, Demographic, and In-Context Exemplars",
+  "2612.41600": "LyapEvolve: Recursive LLM Self-Improvement via Feedback Prompting for Lyapunov-Based Control Synthesis",
+  "2612.41602": "Faster Nested Cross-Validation",
+  "2612.41608": "Should SFT Prefer the Familiar? Diversity Collapse and Recovery via Model Merging",
+  "2612.41615": "Security of Subagent Delegation in Coding Agents: Risk Depends on the Model and the Attack",
+  "2612.41621": "Listwise Preference Optimization for Diffusion Model-based Limited-angle CT Reconstruction",
+  "2612.41622": "TAMD: Training-free Token-level Adaptive Max-min Decoding for Multiple Objectives",
+  "2612.41623": "3DProgramWorld: Learning Programmatic World Models for Dense 3D Dynamics",
+  "2612.41626": "SHARC-Drive: Hardware-Aware Simulation for Real-Time Autonomous Driving",
+  "2612.41627": "PhyloBandits: Contextual Bandits with Action-Dependent Support for Evidence-Adaptive Phylogenetic Inference",
+  "2612.41628": "Khronos-2: Lifelong Spatio-Temporal Metric-Semantic SLAM with Bounded Memory",
+  "2612.41630": "Can One Contract Teach a Switch? Contract-Conditioned Preference Training, and How Evaluations Manufacture Switches",
+  "2612.41639": "Tarot: Optimizing RL Post-Training with Predictive Filter and Group-Utility-Aware Scheduler",
+  "2612.41642": "Large-Scale Combinatorial Optimizations Using Reinforcement Learning: GPU-based Massively Parallel Environments and Benchmark",
+  "2612.41645": "HippoMapping: A Hippocampal-Inspired Cognitive Mapping",
+  "2612.41651": "GaussTrace: Persistent 3D Trajectories for Dynamic Gaussian Reconstruction from Monocular Video",
+  "2612.41652": "Face2Blood: A Physiological Foundation Model for Predicting Blood-Related Health Indicators from Face Videos",
+  "2612.41656": "Energy-Based Models: A Tutorial from Hopfield Networks to Joint-Embedding Predictive Architectures",
+  "2612.41662": "Uni-MemRSI: Recursive Self-Improvement through Generalizable Memory for Robot-Use Agents",
+  "2612.41667": "When and Why Gating Helps Attention",
+  "2612.41668": "Batch-Invariant LLM Serving by Fixing the Reduction Order in GPU Kernels",
+  "2612.41670": "FrameRA: Frame-Anchored Low-Rank Adaptation for RLVR",
+  "2612.41679": "PACE: Proxy-Assisted Continuous Exploration for UAV Active Scene Reconstruction",
+  "2612.41683": "Intent Debt Paid, Cognitive Debt Remains: An Empirical Study of Developer Understanding and Intent Traceability in Pre-Coding Review for LLM Coding Agents",
+  "2612.41685": "Kinematic Spectral Preview: Compact Curvature Encoding for Learning-Based Path Tracking in Automated Driving",
+  "2612.41686": "Swinging Like Tarzan: Learning Coordinated Continuous Bar-Skipping Brachiation for Humanoids",
+  "2612.41688": "ActMVS++: Online Monocular Active Reconstruction with Accurate Pose Estimation and Hierarchical Planning",
+  "2612.41689": "AfterSWE: What Coding Agents Leave Behind",
+  "2612.41691": "Just Look at the Weights: Auditing LoRA Adapters Without Running the Model",
+  "2612.41704": "Fair Generalization in Medical Imaging: Controlling Worst-Group Risk Beyond the Empirical Sample",
+  "2612.41707": "The Speed--Accuracy--Diversity Trilemma in Diffusion Language Models",
+  "2612.41708": "MoganOCR-TR and TurkishOCR-Bench: A Vision-Language OCR Model and a Page-Level Benchmark for Turkish Document Parsing",
+  "2612.41711": "MotionV2R: LLM-Assisted Clinical Report Generation from Functional Assessment Videos for Patients with Multiple Sclerosis",
+  "2612.41712": "Generalist Policy for the k-Server Problem on Graphs using Deep Reinforcement Learning with Action-Value Decomposition",
+  "2612.41716": "Solo or Spawn: Do Coding Agents Delegate When It Pays Off?",
+  "2612.41717": "Reliability-Aware Temporal Multimodal Fusion of LiDAR and 4D Radar for Adverse-Weather 3D Object Detection",
+  "2612.41719": "Did My Injection Work? The Execution-Feedback Gap in Black-Box Indirect Prompt Injection",
+  "2612.41722": "StableCtrl: Residual Optimal Control for One-Step Image Editing",
+  "2612.41725": "How Much Must a Diffusion Network Amplify Its Input? Bounds and Measurements for Noise and Clean-Data Prediction",
+  "2612.41729": "Robust Empirical Bayes for Subgroup Conformal Prediction",
+  "2612.41732": "eStrobe-Stereo: Automated Spatiotemporal Calibration of Stereo Event Cameras Using a Composite Stroboscopic Target",
+  "2612.41733": "Do We Really Need Video Pretraining for Learning Latent Actions?",
+  "2612.41736": "Narrow Neurons Mediate Broad Misalignments",
+  "2612.41737": "WareVerse: From Seeing to Interacting via Digital Twin Refinement for Warehouse Humanoids",
+  "2612.41741": "The Geometry of Latent Recovery in Categorical Admixture Models",
+  "2612.41743": "Right Format, Wrong Value: Diagnosing Argument Failures in LLM Tool Use",
+  "2612.41747": "StePO: Step-Controlled Structural Evolution and Causal Attribution for Task-Level Prompt Optimization",
+  "2612.41752": "Pathology-Oriented Unified Parameter-Efficient Fine-Tuning for Cataract Classification",
+  "2612.41753": "EEAfford: A Benchmark for Multi-End-Effector 3D Affordance Grounding",
+  "2612.41754": "Second Order Diffusion Sampling with Linear Dimension Dependence under Minimal Assumptions",
+  "2612.41763": "Gate3R: Confidence-Gated Prior Selection for Feed-Forward 3D Reconstruction",
+  "2612.41765": "Selective Transfer of Motion Priors for Monocular and Multi-View Human Motion Capture",
+  "2612.41767": "SPOT-FM: A Zero-Shot Hypothesis Test for Tabular Anomalies via In-Context Synthetic Contrasts",
+  "2612.41771": "StyleSlot: Temporal Slot Separation and Scheduled Anti-CFG Distillation for Style Transfer",
+  "2612.41779": "PerFact: Grounding Perceptual Facts for Compositional Video Reasoning",
+  "2612.41789": "Towards Optimal Quality-Speed Trade-off: The Spectral Geometry of Parallel Decoding in Masked Diffusion Language Models",
+  "2612.41791": "Doubly Robust Causal Inference in Vertically Federated Data",
+  "2612.41793": "Training-free, target-annotation-free, zero-shot whole-heart segmentation across MRI views, datasets and centres using one anatomical library",
+  "2612.41797": "SOLAR-MA: Automated ReAct with Planning-Time Determinism and Bounded Repair",
+  "2612.41799": "FieldDrive: Field-Guided One-Step Trajectory Generation and Reward Optimization for Autonomous Driving",
+  "2612.41802": "Decoupled Annealing of Image and Operator with Diffusion Models for Blind Deconvolution",
+  "2612.41807": "Resolving Structure in Singular Bayesian Learning: Sample Insertion, Thermodynamic Geometry,and Higher-Order Response",
+  "2612.41815": "Asymptotic Properties and Bias-Corrected Oblique Extensions of Random Forests in High-Dimension, Low-Sample-Size Settings",
+  "2612.41822": "A Kitchen Equipment Layout Optimization Method to Reduce Cooking Time Using Evolutionary Algorithms",
+  "2612.41823": "Will It Flip? Single-Run Detection of Answer Flips in Greedy LLM Inference",
+  "2612.41824": "SourceKV: Efficient KV Retrieval for Long-Context LLM Inference via Head-Level Index Sharing",
+  "2612.41826": "CRAFT: Coding Agents for Visual Tracking Controller Design",
+  "2612.41830": "Decoupling High-Frequency Kinematics from Open-Vocabulary Semantics for Egocentric Temporal Action Captioning",
+  "2612.41831": "Kanon: Infrastructure-Level Recursive Self-Improvement for LLM Accelerator Kernels",
+  "2612.41839": "TRIAD: A Tri-Layer Embodied Knowledge Graph for Precondition-Grounded Long-Horizon Planning",
+  "2612.41841": "JSocialFact2: A Japanese Benchmark for Evaluating LLM Responses to Misinformation Using Real-World Social Media",
+  "2612.41847": "Rethinking Rubric-Based Reinforcement Learning through Process Supervision",
+  "2612.41849": "Best-of-both-worlds Proximal Policy Optimization for Heavy-tailed Markov Decision Processes",
+  "2612.41851": "SpecAhead: Lookahead Scheduling and Speculative Decoding for Fast Autoregressive Video Diffusion",
+  "2612.41852": "DIVE-Mapping: Metric-Divergence-Guided Large-Scale Multi-Session LiDAR Mapping",
+  "2612.41858": "CADre: Agentic CAD Reverse Engineering via Programmatic Geometry Inspection",
+  "2612.41867": "Clotho-v1.x: Harness Learning as World Model Refinement from Expert Feedback",
+  "2612.41870": "Where Does the Adapter Go? Disentangling Sub-Step Deletion from Group-Scale Collateral Damage in Quantized LoRA Merging via Subspace-Compensated Folding",
+  "2612.41872": "Materialist: From Baked Appearance to Editable 3D Assets",
+  "2612.41873": "APUS-Reflex4-10M: A Unified Foundation Architecture for Zero-CoT Multimodal Decision Modeling at 10M-Token Scale",
+  "2612.41875": "JoyBench 1.0: A Benchmark and Paired Egocentric Dataset for Long-Horizon Robotic Manipulation",
+  "2612.41877": "Ample classes of VC dimension $3$ have unlabeled sample compression schemes of size $3$",
+  "2612.41881": "Scaling Physical Intelligence through Verifiable Experience",
+  "2612.41884": "Simultaneous risk certification and robustness to distributional shift for scenario decisions",
+  "2612.41888": "Optimal shot complexity for certifying gate updates in variational quantum machine learning",
+  "2612.41889": "Who Verifies the Agent? Agent Work Recorded as Human Inflates the Measured Effects of Coding-Agent Adoption",
+  "2612.41890": "Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents",
+  "2612.41895": "EAR -- Explain and Rank: a criteria-based Reinforcement Learning pipeline for GEC Feedback Comment Generation",
+  "2612.41896": "Position Without Positional Embeddings: A Directional Mechanism in NoPE Transformers",
+  "2612.41902": "When Do Gradient Subspaces Help? Step Scale, Geometry, and Transfer in Visual Adaptation",
+  "2612.41909": "DexWAR: Reliable Dexterous Manipulation via World Model-Guided Action Refinement",
+  "2612.41914": "Numerical Marginal Decoding for Video Temporal Grounding",
+  "2612.41922": "Flow-Driven Multi-Property Optimization with Preference-Conditioned Hypernetworks for Novel Crystal Material Discovery",
+  "2612.41923": "A$^3$-Nav: Hierarchical Active Perception for Training-Free Aerial Object-Goal Navigation",
+  "2612.41927": "AutoSE: A Local-First Software Engineering Agent for Small Open-Weight Models",
+  "2612.41929": "ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting",
+  "2612.41930": "Don't Lose the Reference: Preserving Visual Grounding under Token Compression",
+  "2612.41935": "Engram: Verified Shared Memory and Cost-Accounted Reuse for AI Agents",
+  "2612.41937": "PV-JEPA: Multimodal Predictive Representation Learning for Probabilistic Ultra-Short-Term Photovoltaic Power Forecasting",
+  "2612.41938": "Generating PCG from ECG Using a Diffusion Transformer Trained via Latent Flow Matching",
+  "2612.41943": "Same Math, Different Paths? How Training Data Shapes Reasoning",
+  "2612.41945": "ImiAgent: Geometry-Grounded Agentic Imitation for Robotic Manipulation",
+  "2612.41951": "When Debiasing Changes the Answer: Context, Bias, and Culture in Japanese LLMs",
+  "2612.41954": "CacheWhisper: Efficient Latent Communication for Multi-LLM Collaboration via Cache Sketch Sharing",
+  "2612.41959": "Beyond Global Thresholds: Token-Level Calibrated Adaptive Parallel Decoding for Diffusion Language Models",
+  "2612.41960": "Don't Wait for the Brain: Latency-Aware Plan Prefetching and Re-grounding for Hierarchical VLA Agents",
+  "2612.41961": "Causality Lives Between Steps: What Autoregressive Video Diffusion Needs from Its Past",
+  "2612.41967": "ReFrame: Elastic Expert-KV Memory Sharing for Mixture-of-Experts Serving",
+  "2612.41970": "Inverse Propensity Weighting for In-Context Treatment Effect Estimation",
+  "2612.41976": "Real-Time Computer Use Agents with Asymmetric Self-Play",
+  "2612.41986": "Noise-Stable Attention: A Boolean Fourier-Analytic View of Relation Selection in Vision Transformers",
+  "2612.41988": "CoMO4D: Temporally Consistent Multi-Object 4D Generation from a Single Monocular Video",
+  "2612.41990": "Decoupled Counterfactual Action Distillation: Resolving the Debiasing-Manipulation Conflict in Vision-Language-Action Models",
+  "2612.41992": "Structured Voxel Diffusion for 3D Generation",
+  "2612.41996": "The Generalist Edge: Revisiting Speculative Decoding for Looped Transformers",
+  "2612.41997": "From Trial Counts to Evidence: Effective Sample Sizes and a Reporting Standard for Real-Robot VLA Benchmarks",
+  "2612.41999": "Feather-Inspired Capacitive Sensing of Airflow and Wing Kinematics for Flapping-Wing Aerial Vehicles",
+  "2612.42000": "ProxyAnything: Scalable Video-to-Proxy Synthesis for Code World Models",
+  "2612.42001": "V2X-NeSy: Learning What Not to Transmit in Cooperative 3D Perception",
+  "2612.42002": "Are Engrams in Large Language Models the Same?",
+  "2612.42007": "CLARiM: Closed-Loop Active Perception for Relational Grounding in Mobile Manipulation",
+  "2612.42013": "Chiaro: Decoupled Style Flow via Pre-RoPE Attention and Depth Routing for Fast Unified Stylization",
+  "2612.42015": "A Leakage-Aware Benchmark for Native-Script Urdu SMS Spam Detection: Corpus, Evaluation Protocol and From-Scratch Neural Baselines",
+  "2612.42018": "Impact of Viewpoint Optimality and Localization Accuracy on UAV-based 3D Gaussian Splatting",
+  "2612.42019": "FoMo: Generative 4D Morphing for Motion Tracking",
+  "2612.42023": "SpectralMemory: Frequency-Aware Cache Control for Interactive Autoregressive Video Generation",
+  "2612.42024": "Evidence Exposure and Gap Licensing in Source-Grounded Respondent Simulation: Controlled Trade-offs in Sufficiency, Judgment, and Cost",
+  "2612.42025": "LiveHuman-Omni: Towards Unified Control of Human Appearance, Motion and Voice in Audiovisual Generation",
+  "2612.42031": "Ba-Lipi: How Much Do Language Models Lose When Sindhi Is Written in Roman Letters?",
+  "2612.42034": "From Permission Grants to Agent Delegation: How Users Understand and Manage AI Agent Authorization",
+  "2612.42043": "Hy3DUniverse: Benchmarking Coding Agents for 3D Creation",
+  "2612.42044": "DSSF: Robust Latent State Construction for JEPA-Based Visual Planning",
+  "2612.42047": "Teaching World Action Models to Put the Future into Words",
+  "2612.42058": "Conditional Flow Matching: Statistical Guarantees and Stability of Generation",
+  "2612.42059": "Decompose to Restore: Factor-Specific Adaptation for Image Restoration under Composite Degradations",
+  "2612.42070": "Coordinated Articulated Object Loco-Manipulation with Terrain-Aware Reinforcement Learning",
+  "2612.42075": "UrbanMOT: A Multi-Object Tracking Benchmark in Severely Occluded Multi-Class Environments",
+  "2612.42077": "A Spectral Perspective on Latent Diffusion Language Models",
+  "2612.42078": "Preference Elicitation through Natural Language Interaction over Multi-Objective Combinatorial Optimization",
+  "2612.42086": "Event-Triggered Near-Optimal Tracking Control for Roll-to-Roll Slot Die Coating Systems via Disturbance Observer and Actor-Critic Learning",
+  "2612.42089": "Dr. Scout: Teaching Self-Evolving Search Agents Where to Search Next",
+  "2612.42095": "Validation of MRI-Free Diffusion Priors for Low-Count Brain PET Image Reconstruction",
+  "2612.42096": "Residual Reinforcement Learning for Policy Optimization in Dual-Arm Cooperative Manipulation",
+  "2612.42100": "DuoLoc: Fusing Multi-Planar Bird's-Eye and Range Views for Real-Time LiDAR Localization",
+  "2612.42101": "Is Quantile Temporal-Difference Learning Minimax Optimal in Wasserstein Distances?",
+  "2612.42114": "Cross-Task Reuse Can Preserve a Rule While a Transformer Takes a Shortcut",
+  "2612.42115": "Learning Priors for Data-Efficient Low-Count PET Reconstruction",
+  "2612.42120": "The Impact of Input Quality and Structure on Factual Accuracy in Neural Data-to-Text Generation from Complex Data",
+  "2612.42127": "Sparse Autoencoders Reveal Temporally Stable Medical Semantics During Diffusion Recovery",
+  "2612.42133": "FieldForge-2: Conditional Crystal Flows Are Multi-Task Materials Designers",
+  "2612.42141": "PRISM: A Gait-Preserving Fourier Motion Prior for Quadrupedal Locomotion on Complex Terrain",
+  "2612.42142": "Hypergraph-guided Complex Structure Enhancement for Accurate 3D Molecule Generation",
+  "2612.42149": "Prompt-Adapted Transport Control: Contextual Tokenwise LLM Behaviour Steering via Flow Matching",
+  "2612.42150": "Assessing Implicit Gender and Racial Biases Towards Professions in Large Language Models: An Empirical Investigation",
+  "2612.42162": "Understanding Unfaithful CoT through the Think-Say Gap",
+  "2612.42163": "Divide and Conquer: Factored-Cognition Control Protocols with Untrusted Decomposition",
+  "2612.42174": "Lightweight Causal Temporal Modeling for Online Phase and Step Recognition in Robot-Assisted Radical Prostatectomy",
+  "2612.42191": "AGE: Agentic Gaussian Editing in 3D Scenarios",
+  "2612.42199": "Misattributed Confidence Intervals in Cross-Lingual Medical Editing: A Within-Report Test of Evidence Selection and Verification",
+  "2612.42200": "Palm-JEPA: Structurally Anchored Joint-Embedding Predictive Architecture for Domain-Robust Palmprint Recognition",
+  "2612.42206": "Soccer4D: Monocular Match Reconstruction via Specialist Perception and Vision-Language Reasoning",
+  "2612.42210": "Hyperspectral imaging and explainable deep learning for classifying surface conditions of silicon PV panels: Class-specific gains over RGB",
+  "2612.42213": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
+  "2612.42216": "How Good Must a Detector Be? Graded Failure Detection for LLM Multi-Agent Systems",
+  "2612.42222": "TrajScale-VLA: Trajectory Aligned Scale Autoregressive Action Generation for Vision-Language-Action Models",
+  "2612.42224": "Lookup Is Not All You Need",
+  "2612.42238": "AtomBFM: A Humanoid Behavior Foundation Model with Composable and Extensible Control Atoms",
+  "2612.42242": "EvoPMG-Nav: Recursive Self-Improvement for Navigation over Physical Memory Graphs",
+  "2612.42244": "Data-Efficient Sim-to-Real Transfer for Multi-Agent Trajectory Generation in Professional Soccer",
+  "2612.42257": "SLALOM: Streaming Localization And Long-term Object Mapping from Video",
+  "2612.42298": "Steering to Arrive on Time: Time-Aware Guiding Vector Fields",
+  "2612.42313": "Low-rank tensors for estimating multi-dimensional Markov models",
+  "2612.42318": "Does the Mask Know Where to Cut? Separating Topology from Weight Placement in Rewiring Nulls",
+  "2612.42353": "MetaCAM++ for Learned Aggregation of Class Activation Maps in Fetal Ultrasound and Natural Image Classification: Algorithm Development and Validation",
+  "2612.42361": "FILVEN: Training-Free Sparse Stereo Matching and Layered Novel View Synthesis on a CPU",
+  "2612.42367": "A Lyapunov-Based World Model Approach for Tracking-Aware Sensing-Assisted Vehicular Communication Under Random Traffic",
+  "2612.42377": "How Wrong Can the Standard Error of Cross-Validation Be? Sharp Bounds for Fitting, Choosing, and Testing on the Same Labels",
+  "2612.42447": "Learning Controllers with Certified Regions of Attraction via Fitted Value Iteration and Second-Order Taylor Bounds",
+  "2612.42479": "Robust Conformal Selection under Fine-Label Shift",
+  "2612.42538": "Learning to Accelerate the Weighted Sum Method for Multi-Objective Combinatorial Optimization",
+  "2612.42594": "PanoSpec: Draft-as-Prior for Communication-Efficient Speculative Decoding with KV Cache Offloading",
+  "2612.42739": "Multi-Source Transfer Learning via Selective Latent Graph Fusion",
+  "2612.42752": "Counterfactual Advantage-Guided Thompson Sampling for High-Dimensional Feature Selection",
+  "2612.42779": "Layer Dynamics in the Steady State of SGD",
+  "2612.42824": "X2V: Deformable 2D/3D Registration from Intraoperative X-ray to Volume via Motion Manifold Learning",
+  "2612.42829": "Fine-Grained Generalization Bounds for Deep Convolutional Neural Operators",
+  "2612.42840": "PolicyPFN, a Pretrained Transformer for Estimating Policy Effects from Panel Data",
+  "2612.42841": "Long-Run Covariance in Federated Learning: Quadratic Invariance, Singular Limits, and Higher-Order Nonlinear Corrections",
+  "2612.42867": "Pair, Freeze, Correct: Auditing Model Updates with Few Reference Labels",
+  "2612.42895": "A coding interpretation of the EM algorithm",
+  "2612.42899": "Multi-Arm Coordination With Unknown Payloads Using Self-Organizing Rough Neural Networks",
+  "2612.42909": "An End-to-End Error Analysis of MeanFlow for One-Step Generative Modeling",
+  "2612.42910": "Coordinated Multi-Arm Action Chunks with Factorized Actors and Joint Critics",
+  "2612.42929": "Cross-Scene Vector Radiomap Prediction via Flow Matching over Scatterer Parameters",
+  "2612.42949": "Learning When to Invoke OSD: Selective Postprocessing for qLDPC Decoding",
+  "2612.42991": "Robust gradient boosting for functional regression",
+  "2612.42993": "Query Limits for Cost Reduction at Fixed Quality"
+ },
+ "en": {
+  "stats": {
+   "total": 328,
+   "per_category": [
+    {
+     "category": "cs.LG",
+     "n": 121,
+     "primary": 67
+    },
+    {
+     "category": "cs.AI",
+     "n": 109,
+     "primary": 47
+    },
+    {
+     "category": "cs.CV",
+     "n": 88,
+     "primary": 68
+    },
+    {
+     "category": "cs.CL",
+     "n": 48,
+     "primary": 27
+    },
+    {
+     "category": "cs.RO",
+     "n": 41,
+     "primary": 34
+    },
+    {
+     "category": "stat.ML",
+     "n": 36,
+     "primary": 19
+    },
+    {
+     "category": "cs.IR",
+     "n": 12,
+     "primary": 9
+    },
+    {
+     "category": "cs.MA",
+     "n": 7,
+     "primary": 2
+    },
+    {
+     "category": "cs.NE",
+     "n": 4,
+     "primary": 1
+    }
+   ],
+   "avg_4w": 857.5,
+   "days_4w": 20,
+   "vs_avg": 0.38
+  },
+  "keywords": [
+   {
+    "name": "Monocular 3D reconstruction",
+    "about": "Monocular video supports driving novel view synthesis, dynamic Gaussian reconstruction, and active 3D reconstruction.",
+    "terms": [
+     "Monocular"
+    ],
+    "paper_ids": [
+     "2612.41578",
+     "2612.41651",
+     "2612.41688",
+     "2612.41645",
+     "2612.41711",
+     "2612.41732",
+     "2612.41765",
+     "2612.41988",
+     "2612.42019",
+     "2612.42206"
+    ],
+    "count": 10,
+    "trend": {
+     "label": "rising",
+     "n": 10,
+     "of": 328,
+     "per_1k": 30.49,
+     "baseline": {
+      "n": 414,
+      "papers": 45232,
+      "per_1k": 9.15,
+      "weeks": 12
+     },
+     "lift": 3.33,
+     "score": 5.75
+    }
+   },
+   {
+    "name": "Denoising steps",
+    "about": "Speculative and parallel decoding accelerate diffusion generation, while noise-level analysis and one-step editing reduce denoising steps.",
+    "terms": [
+     "denoising steps",
+     "noise level"
+    ],
+    "paper_ids": [
+     "2612.41851",
+     "2612.41959",
+     "2612.41722",
+     "2612.41725",
+     "2612.41771",
+     "2612.41802",
+     "2612.41961",
+     "2612.42013",
+     "2612.42023",
+     "2612.42949"
+    ],
+    "count": 10,
+    "trend": {
+     "label": "rising",
+     "n": 10,
+     "of": 328,
+     "per_1k": 30.49,
+     "baseline": {
+      "n": 469,
+      "papers": 45232,
+      "per_1k": 10.37,
+      "weeks": 12
+     },
+     "lift": 2.94,
+     "score": 5.532
+    }
+   },
+   {
+    "name": "Cross-validation",
+    "about": "Exact variance laws and faster nested cross-validation are developed for model selection.",
+    "terms": [
+     "cross-validation"
+    ],
+    "paper_ids": [
+     "2612.41595",
+     "2612.41602",
+     "2612.41563",
+     "2612.41815",
+     "2612.41938",
+     "2612.42210",
+     "2612.42377",
+     "2612.42752"
+    ],
+    "count": 8,
+    "trend": {
+     "label": "rising",
+     "n": 8,
+     "of": 328,
+     "per_1k": 24.39,
+     "baseline": {
+      "n": 384,
+      "papers": 45232,
+      "per_1k": 8.49,
+      "weeks": 12
+     },
+     "lift": 2.87,
+     "score": 4.87
+    }
+   },
+   {
+    "name": "Multi-objective optimization",
+    "about": "Multi-objective optimization spans token decoding, kitchen layout, and multi-property crystal discovery.",
+    "terms": [
+     "multi-objective"
+    ],
+    "paper_ids": [
+     "2612.41622",
+     "2612.41822",
+     "2612.41922",
+     "2612.41988",
+     "2612.42075",
+     "2612.42078",
+     "2612.42538"
+    ],
+    "count": 7,
+    "trend": {
+     "label": "rising",
+     "n": 7,
+     "of": 328,
+     "per_1k": 21.34,
+     "baseline": {
+      "n": 326,
+      "papers": 45232,
+      "per_1k": 7.21,
+      "weeks": 12
+     },
+     "lift": 2.96,
+     "score": 4.553
+    }
+   },
+   {
+    "name": "Temporal-difference learning",
+    "about": "Quantile temporal-difference learning is analyzed for minimax optimality in Wasserstein distances.",
+    "terms": [
+     "temporal-difference"
+    ],
+    "paper_ids": [
+     "2612.42101",
+     "2612.42096",
+     "2612.41525",
+     "2612.41830",
+     "2612.42752"
+    ],
+    "count": 5,
+    "trend": {
+     "label": "rising",
+     "n": 5,
+     "of": 328,
+     "per_1k": 15.24,
+     "baseline": {
+      "n": 61,
+      "papers": 45232,
+      "per_1k": 1.35,
+      "weeks": 12
+     },
+     "lift": 11.21,
+     "score": 4.477
+    }
+   },
+   {
+    "name": "Coding agents",
+    "about": "Studies examine subagent delegation security, developer review, leftover code, and delegation decisions in coding agents.",
+    "terms": [
+     "Coding Agents"
+    ],
+    "paper_ids": [
+     "2612.41615",
+     "2612.41683",
+     "2612.41689",
+     "2612.41716",
+     "2612.41747",
+     "2612.41826",
+     "2612.41872",
+     "2612.41889",
+     "2612.41927",
+     "2612.42043"
+    ],
+    "count": 10,
+    "trend": {
+     "label": "rising",
+     "n": 10,
+     "of": 328,
+     "per_1k": 30.49,
+     "baseline": {
+      "n": 833,
+      "papers": 45232,
+      "per_1k": 18.42,
+      "weeks": 12
+     },
+     "lift": 1.65,
+     "score": 4.447
+    }
+   },
+   {
+    "name": "LiDAR perception and mapping",
+    "about": "",
+    "terms": [
+     "LiDAR"
+    ],
+    "paper_ids": [
+     "2612.41717",
+     "2612.41852",
+     "2612.41628",
+     "2612.41600",
+     "2612.41737",
+     "2612.42100"
+    ],
+    "count": 6,
+    "trend": {
+     "label": "rising",
+     "n": 6,
+     "of": 328,
+     "per_1k": 18.29,
+     "baseline": {
+      "n": 432,
+      "papers": 45232,
+      "per_1k": 9.55,
+      "weeks": 12
+     },
+     "lift": 1.91,
+     "score": 3.657
+    }
+   },
+   {
+    "name": "Gaussian Splatting",
+    "about": "",
+    "terms": [
+     "Gaussian Splatting"
+    ],
+    "paper_ids": [
+     "2612.41651",
+     "2612.41929",
+     "2612.42018",
+     "2612.41679",
+     "2612.41737",
+     "2612.42191"
+    ],
+    "count": 6,
+    "trend": {
+     "label": "rising",
+     "n": 6,
+     "of": 328,
+     "per_1k": 18.29,
+     "baseline": {
+      "n": 474,
+      "papers": 45232,
+      "per_1k": 10.48,
+      "weeks": 12
+     },
+     "lift": 1.74,
+     "score": 3.541
+    }
+   },
+   {
+    "name": "3D reconstruction",
+    "about": "Feed-forward reconstruction, persistent generated worlds, and streaming video localization build 3D scenes.",
+    "terms": [
+     "3D reconstruction"
+    ],
+    "paper_ids": [
+     "2612.41763",
+     "2612.42213",
+     "2612.42257",
+     "2612.42000",
+     "2612.42018"
+    ],
+    "count": 5,
+    "trend": {
+     "label": "rising",
+     "n": 5,
+     "of": 328,
+     "per_1k": 15.24,
+     "baseline": {
+      "n": 297,
+      "papers": 45232,
+      "per_1k": 6.57,
+      "weeks": 12
+     },
+     "lift": 2.32,
+     "score": 3.493
+    }
+   },
+   {
+    "name": "LoRA",
+    "about": "Low-rank adapters support RLVR, quantized adapter merging, visual adaptation, and sim-to-real transfer.",
+    "terms": [
+     "low-rank adaptation"
+    ],
+    "paper_ids": [
+     "2612.41670",
+     "2612.41870",
+     "2612.41902",
+     "2612.42244",
+     "2612.42059"
+    ],
+    "count": 5,
+    "trend": {
+     "label": "rising",
+     "n": 5,
+     "of": 328,
+     "per_1k": 15.24,
+     "baseline": {
+      "n": 317,
+      "papers": 45232,
+      "per_1k": 7.01,
+      "weeks": 12
+     },
+     "lift": 2.17,
+     "score": 3.43
+    }
+   },
+   {
+    "name": "World models",
+    "about": "",
+    "terms": [
+     "World Models"
+    ],
+    "paper_ids": [
+     "2612.41525",
+     "2612.41623",
+     "2612.41737",
+     "2612.41830",
+     "2612.41851",
+     "2612.41867",
+     "2612.41909",
+     "2612.42000",
+     "2612.42044",
+     "2612.42367"
+    ],
+    "count": 10,
+    "trend": {
+     "label": "steady",
+     "n": 10,
+     "of": 328,
+     "per_1k": 30.49,
+     "baseline": {
+      "n": 1406,
+      "papers": 45232,
+      "per_1k": 31.08,
+      "weeks": 12
+     },
+     "lift": 0.98,
+     "score": 3.422
+    }
+   },
+   {
+    "name": "JEPA",
+    "about": "JEPA variants predict latent representations for visual planning, photovoltaic forecasting, and palmprint recognition.",
+    "terms": [
+     "Joint-Embedding Predictive Architecture"
+    ],
+    "paper_ids": [
+     "2612.41937",
+     "2612.42044",
+     "2612.42200",
+     "2612.41656"
+    ],
+    "count": 4,
+    "trend": {
+     "label": "steady",
+     "n": 4,
+     "of": 328,
+     "per_1k": 12.2,
+     "baseline": {
+      "n": 136,
+      "papers": 45232,
+      "per_1k": 3.01,
+      "weeks": 12
+     },
+     "lift": 4.04,
+     "score": 3.394
+    }
+   },
+   {
+    "name": "Recursive self-improvement",
+    "about": "LLM and robot agents recursively improve via feedback prompting, memory, and accelerator-kernel infrastructure.",
+    "terms": [
+     "Recursive Self-Improvement"
+    ],
+    "paper_ids": [
+     "2612.41600",
+     "2612.41662",
+     "2612.41831",
+     "2612.42242",
+     "2612.41881"
+    ],
+    "count": 5,
+    "trend": {
+     "label": "rising",
+     "n": 5,
+     "of": 328,
+     "per_1k": 15.24,
+     "baseline": {
+      "n": 331,
+      "papers": 45232,
+      "per_1k": 7.32,
+      "weeks": 12
+     },
+     "lift": 2.08,
+     "score": 3.388
+    }
+   },
+   {
+    "name": "KV cache",
+    "about": "KV retrieval, expert-cache sharing, latent cache sketches, and frequency-aware cache control speed long-context and video inference.",
+    "terms": [
+     "KV cache"
+    ],
+    "paper_ids": [
+     "2612.41824",
+     "2612.41967",
+     "2612.41954",
+     "2612.42023",
+     "2612.41851",
+     "2612.42594"
+    ],
+    "count": 6,
+    "trend": {
+     "label": "steady",
+     "n": 6,
+     "of": 328,
+     "per_1k": 18.29,
+     "baseline": {
+      "n": 575,
+      "papers": 45232,
+      "per_1k": 12.71,
+      "weeks": 12
+     },
+     "lift": 1.44,
+     "score": 3.293
+    }
+   }
+  ],
+  "themes": [
+   {
+    "name": "Causal Inference, Conformal Prediction, Learning Theory",
+    "summary": "Papers in this theme develop estimators and statistical guarantees across causal inference, conformal prediction, and learning theory. Causal work covers heterogeneous treatment effect estimation, doubly robust average treatment effect estimation on vertically federated data, propensity-weighted in-context treatment effect estimation, and a pretrained transformer for policy effects from panel data, while conformal work addresses borrowing strength across subgroups and robust conformal selection under fine-label shift with false discovery rate control. Another strand analyzes cross-validation variance and faster nested cross-validation, alongside generalization bounds, unlabeled sample compression for ample classes, singular Bayesian learning, SGD layer dynamics, federated long-run covariance, and robust functional regression.",
+    "terms": [
+     "heterogeneous treatment effect",
+     "conformal prediction",
+     "doubly robust",
+     "cross-validation"
+    ],
+    "paper_ids": [
+     "2612.41513",
+     "2612.41565",
+     "2612.41595",
+     "2612.41602",
+     "2612.41729",
+     "2612.41741",
+     "2612.41767",
+     "2612.41791",
+     "2612.41807",
+     "2612.41815",
+     "2612.41877",
+     "2612.41884",
+     "2612.41888",
+     "2612.41970",
+     "2612.42313",
+     "2612.42318",
+     "2612.42377",
+     "2612.42479",
+     "2612.42739",
+     "2612.42779",
+     "2612.42829",
+     "2612.42840",
+     "2612.42841",
+     "2612.42867",
+     "2612.42895",
+     "2612.42991"
+    ],
+    "count": 26,
+    "trend": {
+     "terms": [
+      "heterogeneous treatment effect",
+      "conformal prediction",
+      "doubly robust",
+      "cross-validation"
+     ],
+     "today": {
+      "n": 11,
+      "of": 328
+     },
+     "w1": {
+      "n": 23,
+      "papers": 1766,
+      "per_1k": 13.02
+     },
+     "w4": {
+      "n": 184,
+      "papers": 14614,
+      "per_1k": 12.59
+     },
+     "w12": {
+      "n": 579,
+      "papers": 45232,
+      "per_1k": 12.8
+     },
+     "label": "steady"
+    }
+   },
+   {
+    "name": "Reinforcement Learning for Control, Optimization, and LLM Post-Training",
+    "summary": "The papers apply reinforcement learning to continuous control and robotics, combinatorial optimization, and post-training of large language models through reward and preference-based training. They also contribute algorithmic and theoretical advances such as policy optimization, distributional temporal-difference learning, and scalable RL post-training systems. They differ in whether they emphasize control synthesis and embodied policies, optimization benchmarks and environments, or LLM reasoning and alignment training.",
+    "terms": [
+     "reinforcement learning",
+     "continuous control",
+     "combinatorial optimization",
+     "RL Post-Training"
+    ],
+    "paper_ids": [
+     "2612.41475",
+     "2612.41519",
+     "2612.41525",
+     "2612.41557",
+     "2612.41600",
+     "2612.41608",
+     "2612.41627",
+     "2612.41630",
+     "2612.41639",
+     "2612.41642",
+     "2612.41670",
+     "2612.41686",
+     "2612.41712",
+     "2612.41847",
+     "2612.41849",
+     "2612.41895",
+     "2612.41943",
+     "2612.41976",
+     "2612.42086",
+     "2612.42089",
+     "2612.42101",
+     "2612.42141",
+     "2612.42447",
+     "2612.42538",
+     "2612.42752"
+    ],
+    "count": 25,
+    "trend": {
+     "terms": [
+      "reinforcement learning",
+      "continuous control",
+      "combinatorial optimization",
+      "RL Post-Training"
+     ],
+     "today": {
+      "n": 30,
+      "of": 328
+     },
+     "w1": {
+      "n": 107,
+      "papers": 1766,
+      "per_1k": 60.59
+     },
+     "w4": {
+      "n": 988,
+      "papers": 14614,
+      "per_1k": 67.61
+     },
+     "w12": {
+      "n": 3169,
+      "papers": 45232,
+      "per_1k": 70.06
+     },
+     "label": "steady"
+    }
+   },
+   {
+    "name": "Embodied World Models and Robot Manipulation",
+    "summary": "These papers develop embodied agents for robotic manipulation, spanning vision-language-action policies, world models that predict dynamics or future outcomes, and memory or planning frameworks for long-horizon and mobile tasks. They differ in whether they learn action policies, refine actions with predicted futures, use programmatic or code-based world models, or coordinate hierarchical planners with low-level control and perception.",
+    "terms": [
+     "vision-language-action",
+     "robotic manipulation",
+     "world models",
+     "long-horizon robotic manipulation"
+    ],
+    "paper_ids": [
+     "2612.41623",
+     "2612.41662",
+     "2612.41733",
+     "2612.41737",
+     "2612.41753",
+     "2612.41830",
+     "2612.41839",
+     "2612.41875",
+     "2612.41881",
+     "2612.41909",
+     "2612.41945",
+     "2612.41960",
+     "2612.41990",
+     "2612.41997",
+     "2612.42000",
+     "2612.42007",
+     "2612.42044",
+     "2612.42047",
+     "2612.42070",
+     "2612.42096",
+     "2612.42222",
+     "2612.42238",
+     "2612.42242",
+     "2612.42899",
+     "2612.42910"
+    ],
+    "count": 25,
+    "trend": {
+     "terms": [
+      "vision-language-action",
+      "robotic manipulation",
+      "world models",
+      "long-horizon robotic manipulation"
+     ],
+     "today": {
+      "n": 19,
+      "of": 328
+     },
+     "w1": {
+      "n": 120,
+      "papers": 1766,
+      "per_1k": 67.95
+     },
+     "w4": {
+      "n": 1059,
+      "papers": 14614,
+      "per_1k": 72.46
+     },
+     "w12": {
+      "n": 2853,
+      "papers": 45232,
+      "per_1k": 63.07
+     },
+     "label": "steady"
+    }
+   },
+   {
+    "name": "Interpretability, Grounding, Bias, and Fairness in LLMs/VLMs",
+    "summary": "These papers examine how language and vision-language models represent and express grounding, social bias, fairness, and internal mechanisms through neuron-level interventions, weight audits, and attention analyses. They differ by auditing model internals, evaluating biased or culturally grounded judgments, and improving visual grounding or faithful chain-of-thought monitoring.",
+    "terms": [
+     "visual grounding",
+     "unfaithful CoT",
+     "Gender Associations",
+     "neuron-level causal interventions"
+    ],
+    "paper_ids": [
+     "2612.41491",
+     "2612.41493",
+     "2612.41589",
+     "2612.41598",
+     "2612.41667",
+     "2612.41691",
+     "2612.41736",
+     "2612.41779",
+     "2612.41896",
+     "2612.41914",
+     "2612.41930",
+     "2612.41951",
+     "2612.41986",
+     "2612.42002",
+     "2612.42024",
+     "2612.42114",
+     "2612.42120",
+     "2612.42149",
+     "2612.42150",
+     "2612.42162"
+    ],
+    "count": 20,
+    "trend": {
+     "terms": [
+      "visual grounding",
+      "unfaithful CoT",
+      "Gender Associations",
+      "neuron-level causal interventions"
+     ],
+     "today": {
+      "n": 5,
+      "of": 328
+     },
+     "w1": {
+      "n": 10,
+      "papers": 1766,
+      "per_1k": 5.66
+     },
+     "w4": {
+      "n": 80,
+      "papers": 14614,
+      "per_1k": 5.47
+     },
+     "w12": {
+      "n": 243,
+      "papers": 45232,
+      "per_1k": 5.37
+     },
+     "label": "steady"
+    }
+   },
+   {
+    "name": "Diffusion and Flow-Matching Generative Modeling",
+    "summary": "These papers advance diffusion and flow-matching generative models across theory, sampling efficiency, and applications. Several analyze noise- versus clean-data prediction, second-order sampling, and error bounds for one-step or flow-matching generation, while others address parallel decoding in diffusion language models. Application-driven works apply diffusion and flow matching to image style transfer and editing, video generation, crystal and 3D molecule design, and ECG-to-PCG synthesis.",
+    "terms": [
+     "flow matching",
+     "diffusion language models",
+     "diffusion models",
+     "one-step image editing"
+    ],
+    "paper_ids": [
+     "2612.41707",
+     "2612.41722",
+     "2612.41725",
+     "2612.41754",
+     "2612.41771",
+     "2612.41789",
+     "2612.41802",
+     "2612.41851",
+     "2612.41922",
+     "2612.41938",
+     "2612.41961",
+     "2612.41992",
+     "2612.42013",
+     "2612.42025",
+     "2612.42058",
+     "2612.42077",
+     "2612.42133",
+     "2612.42142",
+     "2612.42909",
+     "2612.42929"
+    ],
+    "count": 20,
+    "trend": {
+     "terms": [
+      "flow matching",
+      "diffusion language models",
+      "diffusion models",
+      "one-step image editing"
+     ],
+     "today": {
+      "n": 21,
+      "of": 328
+     },
+     "w1": {
+      "n": 75,
+      "papers": 1766,
+      "per_1k": 42.47
+     },
+     "w4": {
+      "n": 642,
+      "papers": 14614,
+      "per_1k": 43.93
+     },
+     "w12": {
+      "n": 2065,
+      "papers": 45232,
+      "per_1k": 45.65
+     },
+     "label": "steady"
+    }
+   },
+   {
+    "name": "3D/4D Reconstruction, Gaussian Splatting, Novel View Synthesis",
+    "summary": "The papers reconstruct static and dynamic 3D/4D scenes and synthesize novel views, covering feed-forward reconstruction, Gaussian splatting, and generative world or asset creation. They differ by emphasizing geometric accuracy and persistent mapping, editable or agentic Gaussian assets, or efficient view synthesis from monocular and multi-view inputs.",
+    "terms": [
+     "3D Gaussian Splatting",
+     "novel view synthesis",
+     "4D reconstruction",
+     "Feed-forward 3D reconstruction"
+    ],
+    "paper_ids": [
+     "2612.41529",
+     "2612.41578",
+     "2612.41628",
+     "2612.41651",
+     "2612.41763",
+     "2612.41765",
+     "2612.41858",
+     "2612.41872",
+     "2612.41929",
+     "2612.41988",
+     "2612.42018",
+     "2612.42019",
+     "2612.42191",
+     "2612.42206",
+     "2612.42213",
+     "2612.42257",
+     "2612.42361"
+    ],
+    "count": 17,
+    "trend": {
+     "terms": [
+      "3D Gaussian Splatting",
+      "novel view synthesis",
+      "4D reconstruction",
+      "Feed-forward 3D reconstruction"
+     ],
+     "today": {
+      "n": 11,
+      "of": 328
+     },
+     "w1": {
+      "n": 29,
+      "papers": 1766,
+      "per_1k": 16.42
+     },
+     "w4": {
+      "n": 199,
+      "papers": 14614,
+      "per_1k": 13.62
+     },
+     "w12": {
+      "n": 513,
+      "papers": 45232,
+      "per_1k": 11.34
+     },
+     "label": "rising"
+    }
+   },
+   {
+    "name": "Autonomous driving, UAV navigation, and 3D perception",
+    "summary": "Papers in this theme develop perception, localization, and control methods for autonomous vehicles, UAVs, and mobile robots operating in unknown or degraded environments. Work ranges from trust-based multi-drone search and time-aware guiding vector fields to trajectory-adaptive GPS spoofing detection, hippocampal-inspired cognitive mapping, and active aerial scene reconstruction. Perception-side contributions focus on robust 3D object detection via temporal LiDAR-4D radar fusion, bandwidth-efficient cooperative V2X perception, large-scale multi-session LiDAR mapping, and real-time LiDAR relocalization.",
+    "terms": [
+     "GPS spoofing detection",
+     "active reconstruction",
+     "4D Radar",
+     "aerial object-goal navigation"
+    ],
+    "paper_ids": [
+     "2612.41474",
+     "2612.41504",
+     "2612.41626",
+     "2612.41645",
+     "2612.41679",
+     "2612.41685",
+     "2612.41688",
+     "2612.41717",
+     "2612.41799",
+     "2612.41852",
+     "2612.41923",
+     "2612.41999",
+     "2612.42001",
+     "2612.42075",
+     "2612.42100",
+     "2612.42298"
+    ],
+    "count": 16,
+    "trend": {
+     "terms": [
+      "GPS spoofing detection",
+      "active reconstruction",
+      "4D Radar",
+      "aerial object-goal navigation"
+     ],
+     "today": {
+      "n": 5,
+      "of": 328
+     },
+     "w1": {
+      "n": 1,
+      "papers": 1766,
+      "per_1k": 0.57
+     },
+     "w4": {
+      "n": 9,
+      "papers": 14614,
+      "per_1k": 0.62
+     },
+     "w12": {
+      "n": 23,
+      "papers": 45232,
+      "per_1k": 0.51
+     },
+     "label": "steady"
+    }
+   },
+   {
+    "name": "Efficient LLM Inference, Speculation, and KV Serving",
+    "summary": "These papers target efficient LLM inference across speculative decoding, KV-cache management, and serving consistency. Some reduce verification and transfer costs for speculative decoding and long-context KV retrieval, while others share cache sketches across collaborating models or dynamically share expert and KV memory in MoE serving. Other work addresses batch-invariant execution and detecting answer flips under dynamic batching, alongside parallel decoding for diffusion models and pruning for Mamba prefill.",
+    "terms": [
+     "speculative decoding",
+     "KV cache",
+     "batch invariance",
+     "KV retrieval"
+    ],
+    "paper_ids": [
+     "2612.41478",
+     "2612.41482",
+     "2612.41522",
+     "2612.41668",
+     "2612.41823",
+     "2612.41824",
+     "2612.41831",
+     "2612.41870",
+     "2612.41873",
+     "2612.41954",
+     "2612.41959",
+     "2612.41967",
+     "2612.41996",
+     "2612.42594",
+     "2612.42993"
+    ],
+    "count": 15,
+    "trend": {
+     "terms": [
+      "speculative decoding",
+      "KV cache",
+      "batch invariance",
+      "KV retrieval"
+     ],
+     "today": {
+      "n": 9,
+      "of": 328
+     },
+     "w1": {
+      "n": 44,
+      "papers": 1766,
+      "per_1k": 24.92
+     },
+     "w4": {
+      "n": 289,
+      "papers": 14614,
+      "per_1k": 19.78
+     },
+     "w12": {
+      "n": 797,
+      "papers": 45232,
+      "per_1k": 17.62
+     },
+     "label": "rising"
+    }
+   },
+   {
+    "name": "Medical Reconstruction and Clinical Vision-Language AI",
+    "summary": "These papers develop methods for medical image reconstruction, segmentation, and clinical vision-language understanding. They span diffusion-based low-count PET and limited-angle CT reconstruction, training-free whole-heart MRI segmentation, radiology report generation with visual grounding, and fairness or interpretability analyses. Others address parameter-efficient adaptation, surgical workflow recognition, and motion modeling from imaging or video.",
+    "terms": [
+     "Limited-angle CT Reconstruction",
+     "Low-Count PET Reconstruction",
+     "Radiology Report Generation"
+    ],
+    "paper_ids": [
+     "2612.41550",
+     "2612.41567",
+     "2612.41621",
+     "2612.41652",
+     "2612.41704",
+     "2612.41711",
+     "2612.41752",
+     "2612.41793",
+     "2612.42095",
+     "2612.42115",
+     "2612.42127",
+     "2612.42174",
+     "2612.42353",
+     "2612.42824"
+    ],
+    "count": 14,
+    "trend": {
+     "terms": [
+      "Limited-angle CT Reconstruction",
+      "Low-Count PET Reconstruction",
+      "Radiology Report Generation"
+     ],
+     "today": {
+      "n": 3,
+      "of": 328
+     },
+     "w1": {
+      "n": 2,
+      "papers": 1766,
+      "per_1k": 1.13
+     },
+     "w4": {
+      "n": 14,
+      "papers": 14614,
+      "per_1k": 0.96
+     },
+     "w12": {
+      "n": 32,
+      "papers": 45232,
+      "per_1k": 0.71
+     },
+     "label": "steady"
+    }
+   },
+   {
+    "name": "Agent Security and Trustworthy Delegation",
+    "summary": "These papers examine how LLM agents can be attacked or safely delegated authority, covering indirect prompt injection against dual-LLM defenses, adaptive injection with execution feedback, and agentic cyberattacks countered by network deception and runtime verification. Others study trustworthy delegation and user oversight, including subagent delegation risk in coding agents, authorization and permission grants, factored-cognition control protocols with untrusted decomposition, detector evaluation in multi-agent systems, and verification of tool-call arguments and verified shared memory.",
+    "terms": [
+     "indirect prompt injection",
+     "dual LLM",
+     "subagent delegation",
+     "factored cognition"
+    ],
+    "paper_ids": [
+     "2612.41458",
+     "2612.41462",
+     "2612.41517",
+     "2612.41579",
+     "2612.41615",
+     "2612.41719",
+     "2612.41743",
+     "2612.41797",
+     "2612.41935",
+     "2612.42034",
+     "2612.42163",
+     "2612.42216",
+     "2612.42224"
+    ],
+    "count": 13,
+    "trend": {
+     "terms": [
+      "indirect prompt injection",
+      "dual LLM",
+      "subagent delegation",
+      "factored cognition"
+     ],
+     "today": {
+      "n": 5,
+      "of": 328
+     },
+     "w1": {
+      "n": 4,
+      "papers": 1766,
+      "per_1k": 2.27
+     },
+     "w4": {
+      "n": 23,
+      "papers": 14614,
+      "per_1k": 1.57
+     },
+     "w12": {
+      "n": 63,
+      "papers": 45232,
+      "per_1k": 1.39
+     },
+     "label": "steady"
+    }
+   },
+   {
+    "name": "Multilingual OCR, Scripts, and Low-Resource Language Resources",
+    "summary": "These papers build resources, benchmarks, and compact models for languages and scripts that remain underrepresented in NLP and OCR. Several address OCR errors specific to Perso-Arabic scripts, where dot confusion or wrong characters yield valid but incorrect words that spell checkers miss, and release verifiers plus hand-labelled real benchmarks alongside vision-language OCR models. Others contribute lexical knowledge graphs, poetic meter classifiers, spam-detection corpora with leakage-aware protocols, and benchmarks probing how language models degrade when a language is written in Roman letters or questioned about misinformation. They differ in whether the contribution is a new dataset or benchmark, a lightweight model, or an evaluation protocol, and span Sindhi, Turkish, Persian, Urdu, Japanese, and Turkic varieties.",
+    "terms": [
+     "Sindhi OCR Errors",
+     "Lexical Knowledge Graph",
+     "Perso-Arabic script",
+     "low-resource language"
+    ],
+    "paper_ids": [
+     "2612.41507",
+     "2612.41526",
+     "2612.41561",
+     "2612.41708",
+     "2612.41841",
+     "2612.41890",
+     "2612.42015",
+     "2612.42031",
+     "2612.42199"
+    ],
+    "count": 9,
+    "trend": {
+     "terms": [
+      "Sindhi OCR Errors",
+      "Lexical Knowledge Graph",
+      "Perso-Arabic script",
+      "low-resource language"
+     ],
+     "today": {
+      "n": 4,
+      "of": 328
+     },
+     "w1": {
+      "n": 4,
+      "papers": 1766,
+      "per_1k": 2.27
+     },
+     "w4": {
+      "n": 29,
+      "papers": 14614,
+      "per_1k": 1.98
+     },
+     "w12": {
+      "n": 119,
+      "papers": 45232,
+      "per_1k": 2.63
+     },
+     "label": "steady"
+    }
+   },
+   {
+    "name": "Coding agent benchmarks and evaluation",
+    "summary": "These papers evaluate how coding agents behave after being asked to implement open-ended requests, whether agents delegate work to subagents or work alone, and how reliably agents operate in constrained local settings. They also examine human review of agent intentions and the distortion caused when agent-authored pull requests are recorded as human work. Some work introduces benchmarks for tracking controller design and 3D creation, while others study emerging risks in developer understanding and measurement.",
+    "terms": [
+     "Coding Agents",
+     "subagents",
+     "pull requests",
+     "open-weight models"
+    ],
+    "paper_ids": [
+     "2612.41683",
+     "2612.41689",
+     "2612.41716",
+     "2612.41826",
+     "2612.41889",
+     "2612.41927",
+     "2612.42043"
+    ],
+    "count": 7,
+    "trend": {
+     "terms": [
+      "Coding Agents",
+      "subagents",
+      "pull requests",
+      "open-weight models"
+     ],
+     "today": {
+      "n": 11,
+      "of": 328
+     },
+     "w1": {
+      "n": 71,
+      "papers": 1766,
+      "per_1k": 40.2
+     },
+     "w4": {
+      "n": 490,
+      "papers": 14614,
+      "per_1k": 33.53
+     },
+     "w12": {
+      "n": 1355,
+      "papers": 45232,
+      "per_1k": 29.96
+     },
+     "label": "rising"
+    }
+   }
+  ],
+  "highlights": [
+   {
+    "paper_id": "2612.41522",
+    "title": "Nyx: Sub-Second Non-Interactive Homomorphic LLM Inference on a Single GPU",
+    "authors": "Sunghyeon Jo",
+    "categories": "cs.CR cs.DC cs.LG",
+    "upvotes": 0,
+    "significance": 5,
+    "theme": "Efficient LLM Inference, Speculation, and KV Serving",
+    "why": "Achieves the first sub-second non-interactive homomorphic LLM inference on a single GPU for an 8B model, a major systems breakthrough for private inference.",
+    "key_result": "We present Nyx , the first single-GPU, zero-round FHE inference engine to exceed one token per second on unmodified Llama-3.1-8B-Instruct with per-client keys and 128-bit security. End-to-end, Nyx achieves 945.65ms/tok (1.057 tok/s ) on a single NVIDIA B200 with client-held secret keys, 7.70GB of per-client public evaluation keys (zero extra CKKS rotations, 5.8 smaller than Bel-0), and 57.2kB per generated token via zero-key-overhead 17-bit LWE output extraction (146.2 smaller than audited transcripts).",
+    "evidence": [
+     "We present Nyx , the first single-GPU, zero-round FHE inference engine to exceed one token per second on unmodified Llama-3.1-8B-Instruct with per-client keys and 128-bit security.",
+     "End-to-end, Nyx achieves 945.65ms/tok (1.057 tok/s ) on a single NVIDIA B200 with client-held secret keys, 7.70GB of per-client public evaluation keys (zero extra CKKS rotations, 5.8 smaller than Bel-0), and 57.2kB per generated token via zero-key-overhead 17-bit LWE output extraction (146.2 smaller than audited transcripts)."
+    ],
+    "text_source": "fulltext"
+   },
+   {
+    "paper_id": "2612.41595",
+    "title": "The Variance of Cross-Validation in the Proportional Regime: Exact Laws and Critical Learners",
+    "authors": "Emmanuel Pintelas",
+    "categories": "cs.LG",
+    "upvotes": 0,
+    "significance": 5,
+    "theme": "Causal Inference, Conformal Prediction, Learning Theory",
+    "why": "Derives exact cross-validation variance laws in the proportional regime with a central limit theorem and preregistered real-data validation, fundamentally correcting standard CV uncertainty.",
+    "key_result": "For ridge with a fixed penalty the excess variance is 4R^2 (1- )^2/(1-s )^3 up to O(n^-1/2), uniformly in K, also for non-Gaussian designs; R is the risk, s=(K-2)/(K-1), and is an index estimated without labels. For unpenalised absolute and quantile losses with Gaussian data the process is critical: under squared evaluation the excess has a limit as n for each fixed K, and these limits grow like K^1/3.",
+    "evidence": [
+     "For ridge with a fixed penalty the excess variance is 4R^2 (1- )^2/(1-s )^3 up to O(n^-1/2), uniformly in K, also for non-Gaussian designs; R is the risk, s=(K-2)/(K-1), and is an index estimated without labels.",
+     "For unpenalised absolute and quantile losses with Gaussian data the process is critical: under squared evaluation the excess has a limit as n for each fixed K, and these limits grow like K^1/3."
+    ],
+    "text_source": "fulltext"
+   },
+   {
+    "paper_id": "2612.41707",
+    "title": "The Speed--Accuracy--Diversity Trilemma in Diffusion Language Models",
+    "authors": "Rongyao Cai, Tian Zhou, Linxiao Yang et al.",
+    "categories": "cs.LG",
+    "upvotes": 0,
+    "significance": 5,
+    "theme": "Diffusion and Flow-Matching Generative Modeling",
+    "why": "Provides the first formal proof of a speed-accuracy-diversity trilemma in diffusion language models, unifying observed decoding failures and yielding actionable architectural criteria.",
+    "key_result": "The paper provides the first formal proof of a Speed--Accuracy--Diversity Trilemma in factorized dLLMs: independent parallel sampling makes competing solutions collide, yielding a closed-form capacity inequality linking speed, accuracy, diversity, and coordination. It reports that unregularized RL and entropy-penalized self-distillation raise single-shot Pass@1 by pruning diversity, cutting cDV@m by up to 57.5%, while across six code models SE-PT recovers 76.5%--92.1% of the parallel--sequential gap and H-Gated reaches near-sequential accuracy at 1.61 speedup with 95% base diversity on DiffuCoder-7B.",
+    "evidence": [
+     "We provide the first formal proof of a Speed--Accuracy--Diversity Trilemma in factorized dLLMs. Independent parallel sampling makes competing solutions collide, yielding a closed-form capacity inequality linking speed, accuracy, diversity, and coordination.",
+     "Both unregularized RL and entropy-penalized self-distillation raise single-shot Pass@1 by pruning diversity, cutting cDV@m by up to 57.5%.",
+     "With explicit boundaries across six code models, SE-PT recovers 76.5%--92.1% of the parallel--sequential gap. In free generation on DiffuCoder-7B, H-Gated reaches near-sequential accuracy at 1.61 speedup with 95% base diversity."
+    ],
+    "text_source": "fulltext"
+   },
+   {
+    "paper_id": "2612.41889",
+    "title": "Who Verifies the Agent? Agent Work Recorded as Human Inflates the Measured Effects of Coding-Agent Adoption",
+    "authors": "Elena Udrescu, Alexandru Udrescu, Ana-Maria Suduc et al.",
+    "categories": "cs.SE cs.AI",
+    "upvotes": 0,
+    "significance": 5,
+    "theme": "Coding agent benchmarks and evaluation",
+    "why": "Shows that agent work recorded as human systematically inflates measured adoption effects, a critical methodological correction for coding-agent impact research.",
+    "key_result": "With only bot accounts excluded, a registered staggered difference-in-differences finds that adoption raises the share of pull requests merged with no second person by 3.1 percentage points. Without the agent pull requests recorded in a public dataset, the effect is 1.8 points (95% CI [0.4, 3.1]), and a registered test in new projects confirms the error: 1.5 points, or 57% of the apparent rise.",
+    "evidence": [
+     "With only bot accounts excluded, a registered staggered difference-in-differences finds that adoption raises the share of pull requests merged with no second person by 3.1 percentage points. Without the agent pull requests recorded in a public dataset, the effect is 1.8 points (95% CI [0.4, 3.1]).",
+     "A registered test in new projects confirms the error: 1.5 points, or 57% of the apparent rise."
+    ],
+    "text_source": "abstract"
+   },
+   {
+    "paper_id": "2612.42213",
+    "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
+    "authors": "Yuning Gong, Chenjie Cao, Tengfei Wang et al.",
+    "categories": "cs.CV",
+    "upvotes": 11,
+    "significance": 4,
+    "theme": "3D/4D Reconstruction, Gaussian Splatting, Novel View Synthesis",
+    "why": "Reconstructs persistent 3D Gaussian scenes from imperfect generated views by welding local details into a coherent scaffold, addressing a key challenge in world generation.",
+    "key_result": "Experiments on 50 scenes show higher mean visual-quality and aesthetic scores and lower mean tracking and flow-cycle errors than the compared reconstruction baselines. Ablation studies support the roles of depth alignment and learned initialization, while target reuse reduces restoration calls relative to per-step refresh.",
+    "evidence": [
+     "Experiments on 50 scenes show higher mean visual-quality and aesthetic scores and lower mean tracking and flow-cycle errors than the compared reconstruction baselines. Ablation studies support the roles of depth alignment and learned initialization, while target reuse reduces restoration calls relative to per-step refresh."
+    ],
+    "text_source": "fulltext"
+   },
+   {
+    "paper_id": "2612.41890",
+    "title": "Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents",
+    "authors": "Yangzhuo Li, Yifu Chen, Shengpeng Ji et al.",
+    "categories": "eess.AS cs.AI cs.LG cs.MM cs.SD",
+    "upvotes": 2,
+    "significance": 4,
+    "theme": "Reinforcement Learning for Control, Optimization, and LLM Post-Training",
+    "why": "Introduces a unified data, post-training, and evaluation framework for real-time dual-brain voice agents, filling a gap with a live sandbox benchmark.",
+    "key_result": "Post-trained models substantially outperform their base models and match frontier closed-source realtime voice models on WavAgentBench while preserving foundational spoken and full-duplex capabilities. On its native harness, Chronicle-Gander (RL) lifts Gander (Base) by +16.2 pp on Single-Task E2E alongside broad improvements in turn-level fidelity, user experience, delegation, and relay, with online RL contributing substantial gains over mixed SFT (Appendix Table ). Across dual harnesses, Chronicle-Gander (RL) achieves a 54.9% Single-Task E2E mean, matching or surpassing all six closed-source realtime voice front-brains, while reducing cross-harness spread to 0.3 pp compared with 9.1 pp for the shared-model mean (Figure ).",
+    "evidence": [
+     "Post-trained models substantially outperform their base models and match frontier closed-source realtime voice models on WavAgentBench while preserving foundational spoken and full-duplex capabilities.",
+     "On its native harness, Chronicle-Gander (RL) lifts Gander (Base) by +16.2 pp on Single-Task E2E alongside broad improvements in turn-level fidelity, user experience, delegation, and relay, with online RL contributing substantial gains over mixed SFT (Appendix Table ). Across dual harnesses, Chronicle-Gander (RL) achieves a 54.9% Single-Task E2E mean, matching or surpassing all six closed-source realtime voice front-brains, while reducing cross-harness spread to 0.3 pp compared with 9.1 pp for the shared-model mean (Figure )."
+    ],
+    "text_source": "fulltext"
+   },
+   {
+    "paper_id": "2612.41491",
+    "title": "Visual Vital Neurons: A Sparse Neuron Set Maintains Visual Viability in Large Vision-Language Models",
+    "authors": "Si Chen, Jie Zhao, Jiahe Fan et al.",
+    "categories": "cs.CV cs.AI",
+    "upvotes": 0,
+    "significance": 4,
+    "theme": "Interpretability, Grounding, Bias, and Fairness in LLMs/VLMs",
+    "why": "Identifies a sparse, cross-task-consistent set of visual vital neurons whose suppression induces visual aphasia, yielding practical quantization improvements and mechanistic insight.",
+    "key_result": "Using a few probe images and neuron-level causal interventions, we identify Visual Vital Neurons (VVNs), an extremely sparse and cross-task-consistent set of vision-encoder neurons. In Qwen3.5-9B , suppressing only 110 VVNs reduces TextVQA accuracy from 85.0% to 5.2%, near the 5.7% blank-image level, whereas suppressing an equal number of layer- and module-matched random neurons leaves accuracy at 84.4%.",
+    "evidence": [
+     "Using a few probe images and neuron-level causal interventions, we identify Visual Vital Neurons (VVNs), an extremely sparse and cross-task-consistent set of vision-encoder neurons.",
+     "In Qwen3.5-9B , suppressing only 110 VVNs reduces TextVQA accuracy from 85.0% to 5.2%, near the 5.7% blank-image level, whereas suppressing an equal number of layer- and module-matched random neurons leaves accuracy at 84.4%."
+    ],
+    "text_source": "fulltext"
+   },
+   {
+    "paper_id": "2612.41507",
+    "title": "When the Shape Is Right but the Dots Are Wrong: A Small Verifier and a Real Benchmark for Sindhi OCR Errors",
+    "authors": "Arsalan Kaleem, Muhammad Kaif, Kaleemullah Soomro et al.",
+    "categories": "cs.CV cs.CL cs.LG",
+    "upvotes": 0,
+    "significance": 4,
+    "theme": "Multilingual OCR, Scripts, and Low-Resource Language Resources",
+    "why": "Releases a carefully hand-labelled Sindhi OCR benchmark and a 7M-parameter verifier that matches a 2B model on dot errors, providing concrete evidence for low-resource OCR needs.",
+    "key_result": "On the real benchmark, Sindhi-Jev reaches AUROC 0.884 on all errors and 0.935 on dot errors; this matches a 2B-parameter general OCR verifier (0.885 and 0.879) at 1/280 of its size and beats OCR confidence, agreement between engines and a text-only checker.",
+    "evidence": [
+     "On this benchmark Sindhi-Jev reaches AUROC 0.884 on all errors and 0.935 on dot errors.",
+     "This matches a 2B-parameter general OCR verifier (0.885 and 0.879) at 1/280 of its size, and beats OCR confidence, agreement between engines and a text-only checker, with paired confidence intervals above zero."
+    ],
+    "text_source": "fulltext"
+   }
+  ],
+  "news": [
+   {
+    "source": "Google AI",
+    "title": "6 ways to stick to your 2027 resolutions with Search",
+    "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+    "published": "2026-12-28T16:00:00Z",
+    "fetched": true,
+    "page_status": 200,
+    "page_sha": "24df6d6ba79acd36f9334e0ea864cf765466f8daead8c73fbcc062bf21b7d797",
+    "text_from": "page",
+    "text_sha": "2cfc56b2e68820829fce0f791d33e72b9b6c67835b154276d22f9c4f427ad2c9",
+    "summary": "Google published six ways Search and AI Mode can support 2027 resolutions, including connecting Google Wallet to Personal Intelligence in the U.S. (with optional Plaid account linking) to track spending, building custom training schedules in Canvas, generating meal plans with grocery lists, adding local classes to Google Calendar, and practicing languages in Google Translate. The post cites Search trends such as \"on a budget\" reaching an all-time high in 2026, \"how to be on your phone less\" searched more than ever in 2026, and \"language courses\" hitting an all-time high in January 2026."
+   },
+   {
+    "source": "AWS Machine Learning",
+    "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+    "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+    "published": "2026-12-28T18:05:17Z",
+    "fetched": true,
+    "page_status": 200,
+    "page_sha": "49b601306cef436505a8edbbb614dab5af0c4c1d9ce106c014aab5d7a0965642",
+    "text_from": "page",
+    "text_sha": "d008ff9388784dd6667e48232290e383b3edceec4f7ac870978d59f829b5db89",
+    "summary": "WEX, working with AWS Professional Services, built a shared Model Context Protocol gateway on Amazon Bedrock AgentCore gateway and AgentCore identity that serves nearly 6,500 team members plus AI agents, with requests carrying Okta-issued identities and running under the acting user's permissions. The post describes two validated patterns — a deterministic EC2 maintenance-alert remediation workflow and a non-deterministic multi-agent development workflow with user identity propagation — and notes WEX showcased its ChatGTS and Finn assistants at AWS re:Invent 2025."
+   },
+   {
+    "source": "AWS Machine Learning",
+    "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+    "published": "2026-12-28T17:08:11Z",
+    "fetched": true,
+    "page_status": 200,
+    "page_sha": "6cec96300188585a33f6a73da7161b86e6a3cc02fb40cdcca0be012a6b42cb1b",
+    "text_from": "page",
+    "text_sha": "bfed594410798da178fb255fd2965bcded9a31a96ce85ca0893594c8ee4eca58",
+    "summary": "AWS announced the preview of Amazon Bedrock Managed Agents for OpenAI, which runs OpenAI's Codex harness as a managed agent loop on Bedrock while inference and session state stay on Bedrock and tool execution runs in the customer's own environment. Requests are authorized with IAM and signed with AWS Signature Version 4 rather than an API key, can be recorded in AWS CloudTrail, and the API follows OpenAI's Agents API; the post illustrates it with an invoice initially 15% over its approved purchase order."
+   },
+   {
+    "source": "AWS Machine Learning",
+    "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
+    "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
+    "published": "2026-12-28T16:30:45Z",
+    "fetched": true,
+    "page_status": 200,
+    "page_sha": "973c8e023cefe435c2aa1189aa23784a994657def6678bfe661fe245ecfdcef0",
+    "text_from": "page",
+    "text_sha": "f84a55d2800b6c4759334410a85560e54f364c100b28428d61df6fe61ed38946",
+    "summary": "The post explains that foundation models on Amazon Bedrock follow a three-state lifecycle — Active, Legacy and End-of-Life — visible via the modelLifecycle field in GetFoundationModel and ListFoundationModels, with EOL dates that can differ by Region and requests failing after the date. It cites an example where GetFoundationModel on Claude 3 Haiku after its November 2026 EOL returns ResourceNotFoundException, and notes that for models launched on or after September 7, 2026 the Legacy notice period is 6 months or 45 days."
+   }
+  ]
+ },
+ "zh": {
+  "stats": {
+   "total": 328,
+   "per_category": [
+    {
+     "category": "cs.LG",
+     "n": 121,
+     "primary": 67
+    },
+    {
+     "category": "cs.AI",
+     "n": 109,
+     "primary": 47
+    },
+    {
+     "category": "cs.CV",
+     "n": 88,
+     "primary": 68
+    },
+    {
+     "category": "cs.CL",
+     "n": 48,
+     "primary": 27
+    },
+    {
+     "category": "cs.RO",
+     "n": 41,
+     "primary": 34
+    },
+    {
+     "category": "stat.ML",
+     "n": 36,
+     "primary": 19
+    },
+    {
+     "category": "cs.IR",
+     "n": 12,
+     "primary": 9
+    },
+    {
+     "category": "cs.MA",
+     "n": 7,
+     "primary": 2
+    },
+    {
+     "category": "cs.NE",
+     "n": 4,
+     "primary": 1
+    }
+   ],
+   "avg_4w": 857.5,
+   "days_4w": 20,
+   "vs_avg": 0.38
+  },
+  "keywords": [
+   {
+    "name": "单目 3D 重建",
+    "about": "单目视频支持车载新视图合成、动态高斯重建和主动 3D 重建。",
+    "terms": [
+     "Monocular"
+    ],
+    "paper_ids": [
+     "2612.41578",
+     "2612.41651",
+     "2612.41688",
+     "2612.41645",
+     "2612.41711",
+     "2612.41732",
+     "2612.41765",
+     "2612.41988",
+     "2612.42019",
+     "2612.42206"
+    ],
+    "count": 10,
+    "trend": {
+     "label": "rising",
+     "n": 10,
+     "of": 328,
+     "per_1k": 30.49,
+     "baseline": {
+      "n": 414,
+      "papers": 45232,
+      "per_1k": 9.15,
+      "weeks": 12
+     },
+     "lift": 3.33,
+     "score": 5.75
+    }
+   },
+   {
+    "name": "去噪步数",
+    "about": "推测解码和并行解码加速扩散生成，而噪声水平分析和一步编辑减少去噪步数。",
+    "terms": [
+     "denoising steps",
+     "noise level"
+    ],
+    "paper_ids": [
+     "2612.41851",
+     "2612.41959",
+     "2612.41722",
+     "2612.41725",
+     "2612.41771",
+     "2612.41802",
+     "2612.41961",
+     "2612.42013",
+     "2612.42023",
+     "2612.42949"
+    ],
+    "count": 10,
+    "trend": {
+     "label": "rising",
+     "n": 10,
+     "of": 328,
+     "per_1k": 30.49,
+     "baseline": {
+      "n": 469,
+      "papers": 45232,
+      "per_1k": 10.37,
+      "weeks": 12
+     },
+     "lift": 2.94,
+     "score": 5.532
+    }
+   },
+   {
+    "name": "交叉验证",
+    "about": "针对模型选择开发了精确方差定律和更快的嵌套交叉验证。",
+    "terms": [
+     "cross-validation"
+    ],
+    "paper_ids": [
+     "2612.41595",
+     "2612.41602",
+     "2612.41563",
+     "2612.41815",
+     "2612.41938",
+     "2612.42210",
+     "2612.42377",
+     "2612.42752"
+    ],
+    "count": 8,
+    "trend": {
+     "label": "rising",
+     "n": 8,
+     "of": 328,
+     "per_1k": 24.39,
+     "baseline": {
+      "n": 384,
+      "papers": 45232,
+      "per_1k": 8.49,
+      "weeks": 12
+     },
+     "lift": 2.87,
+     "score": 4.87
+    }
+   },
+   {
+    "name": "多目标优化",
+    "about": "多目标优化涵盖 token 解码、厨房布局和多性质晶体发现。",
+    "terms": [
+     "multi-objective"
+    ],
+    "paper_ids": [
+     "2612.41622",
+     "2612.41822",
+     "2612.41922",
+     "2612.41988",
+     "2612.42075",
+     "2612.42078",
+     "2612.42538"
+    ],
+    "count": 7,
+    "trend": {
+     "label": "rising",
+     "n": 7,
+     "of": 328,
+     "per_1k": 21.34,
+     "baseline": {
+      "n": 326,
+      "papers": 45232,
+      "per_1k": 7.21,
+      "weeks": 12
+     },
+     "lift": 2.96,
+     "score": 4.553
+    }
+   },
+   {
+    "name": "时间差分学习",
+    "about": "针对 Wasserstein 距离中的极小极大最优性分析了分位数时间差分学习。",
+    "terms": [
+     "temporal-difference"
+    ],
+    "paper_ids": [
+     "2612.42101",
+     "2612.42096",
+     "2612.41525",
+     "2612.41830",
+     "2612.42752"
+    ],
+    "count": 5,
+    "trend": {
+     "label": "rising",
+     "n": 5,
+     "of": 328,
+     "per_1k": 15.24,
+     "baseline": {
+      "n": 61,
+      "papers": 45232,
+      "per_1k": 1.35,
+      "weeks": 12
+     },
+     "lift": 11.21,
+     "score": 4.477
+    }
+   },
+   {
+    "name": "编程智能体",
+    "about": "研究考察编程智能体中的子智能体委派安全、开发者审查、遗留代码和委派决策。",
+    "terms": [
+     "Coding Agents"
+    ],
+    "paper_ids": [
+     "2612.41615",
+     "2612.41683",
+     "2612.41689",
+     "2612.41716",
+     "2612.41747",
+     "2612.41826",
+     "2612.41872",
+     "2612.41889",
+     "2612.41927",
+     "2612.42043"
+    ],
+    "count": 10,
+    "trend": {
+     "label": "rising",
+     "n": 10,
+     "of": 328,
+     "per_1k": 30.49,
+     "baseline": {
+      "n": 833,
+      "papers": 45232,
+      "per_1k": 18.42,
+      "weeks": 12
+     },
+     "lift": 1.65,
+     "score": 4.447
+    }
+   },
+   {
+    "name": "LiDAR 感知与建图",
+    "about": "",
+    "terms": [
+     "LiDAR"
+    ],
+    "paper_ids": [
+     "2612.41717",
+     "2612.41852",
+     "2612.41628",
+     "2612.41600",
+     "2612.41737",
+     "2612.42100"
+    ],
+    "count": 6,
+    "trend": {
+     "label": "rising",
+     "n": 6,
+     "of": 328,
+     "per_1k": 18.29,
+     "baseline": {
+      "n": 432,
+      "papers": 45232,
+      "per_1k": 9.55,
+      "weeks": 12
+     },
+     "lift": 1.91,
+     "score": 3.657
+    }
+   },
+   {
+    "name": "Gaussian Splatting",
+    "about": "",
+    "terms": [
+     "Gaussian Splatting"
+    ],
+    "paper_ids": [
+     "2612.41651",
+     "2612.41929",
+     "2612.42018",
+     "2612.41679",
+     "2612.41737",
+     "2612.42191"
+    ],
+    "count": 6,
+    "trend": {
+     "label": "rising",
+     "n": 6,
+     "of": 328,
+     "per_1k": 18.29,
+     "baseline": {
+      "n": 474,
+      "papers": 45232,
+      "per_1k": 10.48,
+      "weeks": 12
+     },
+     "lift": 1.74,
+     "score": 3.541
+    }
+   },
+   {
+    "name": "3D 重建",
+    "about": "前馈重建、持久生成世界和流式视频定位构建 3D 场景。",
+    "terms": [
+     "3D reconstruction"
+    ],
+    "paper_ids": [
+     "2612.41763",
+     "2612.42213",
+     "2612.42257",
+     "2612.42000",
+     "2612.42018"
+    ],
+    "count": 5,
+    "trend": {
+     "label": "rising",
+     "n": 5,
+     "of": 328,
+     "per_1k": 15.24,
+     "baseline": {
+      "n": 297,
+      "papers": 45232,
+      "per_1k": 6.57,
+      "weeks": 12
+     },
+     "lift": 2.32,
+     "score": 3.493
+    }
+   },
+   {
+    "name": "LoRA",
+    "about": "低秩适配器支持 RLVR、量化适配器合并、视觉适应和仿真到现实迁移。",
+    "terms": [
+     "low-rank adaptation"
+    ],
+    "paper_ids": [
+     "2612.41670",
+     "2612.41870",
+     "2612.41902",
+     "2612.42244",
+     "2612.42059"
+    ],
+    "count": 5,
+    "trend": {
+     "label": "rising",
+     "n": 5,
+     "of": 328,
+     "per_1k": 15.24,
+     "baseline": {
+      "n": 317,
+      "papers": 45232,
+      "per_1k": 7.01,
+      "weeks": 12
+     },
+     "lift": 2.17,
+     "score": 3.43
+    }
+   },
+   {
+    "name": "世界模型",
+    "about": "",
+    "terms": [
+     "World Models"
+    ],
+    "paper_ids": [
+     "2612.41525",
+     "2612.41623",
+     "2612.41737",
+     "2612.41830",
+     "2612.41851",
+     "2612.41867",
+     "2612.41909",
+     "2612.42000",
+     "2612.42044",
+     "2612.42367"
+    ],
+    "count": 10,
+    "trend": {
+     "label": "steady",
+     "n": 10,
+     "of": 328,
+     "per_1k": 30.49,
+     "baseline": {
+      "n": 1406,
+      "papers": 45232,
+      "per_1k": 31.08,
+      "weeks": 12
+     },
+     "lift": 0.98,
+     "score": 3.422
+    }
+   },
+   {
+    "name": "JEPA",
+    "about": "JEPA 变体预测用于视觉规划、光伏预测和掌纹识别的潜在表示。",
+    "terms": [
+     "Joint-Embedding Predictive Architecture"
+    ],
+    "paper_ids": [
+     "2612.41937",
+     "2612.42044",
+     "2612.42200",
+     "2612.41656"
+    ],
+    "count": 4,
+    "trend": {
+     "label": "steady",
+     "n": 4,
+     "of": 328,
+     "per_1k": 12.2,
+     "baseline": {
+      "n": 136,
+      "papers": 45232,
+      "per_1k": 3.01,
+      "weeks": 12
+     },
+     "lift": 4.04,
+     "score": 3.394
+    }
+   },
+   {
+    "name": "递归自我改进",
+    "about": "LLM 和机器人智能体通过反馈提示、记忆和加速器内核基础设施递归改进。",
+    "terms": [
+     "Recursive Self-Improvement"
+    ],
+    "paper_ids": [
+     "2612.41600",
+     "2612.41662",
+     "2612.41831",
+     "2612.42242",
+     "2612.41881"
+    ],
+    "count": 5,
+    "trend": {
+     "label": "rising",
+     "n": 5,
+     "of": 328,
+     "per_1k": 15.24,
+     "baseline": {
+      "n": 331,
+      "papers": 45232,
+      "per_1k": 7.32,
+      "weeks": 12
+     },
+     "lift": 2.08,
+     "score": 3.388
+    }
+   },
+   {
+    "name": "KV cache",
+    "about": "KV 检索、专家缓存共享、潜在缓存摘要和频率感知的缓存控制加速长上下文和视频推理。",
+    "terms": [
+     "KV cache"
+    ],
+    "paper_ids": [
+     "2612.41824",
+     "2612.41967",
+     "2612.41954",
+     "2612.42023",
+     "2612.41851",
+     "2612.42594"
+    ],
+    "count": 6,
+    "trend": {
+     "label": "steady",
+     "n": 6,
+     "of": 328,
+     "per_1k": 18.29,
+     "baseline": {
+      "n": 575,
+      "papers": 45232,
+      "per_1k": 12.71,
+      "weeks": 12
+     },
+     "lift": 1.44,
+     "score": 3.293
+    }
+   }
+  ],
+  "themes": [
+   {
+    "name": "因果推断、共形预测、学习理论",
+    "summary": "本主题的论文在因果推断、共形预测和学习理论方面开发估计器和统计保证。因果方面的工作涵盖异质性处理效应估计、纵向联邦数据上的双稳健平均处理效应估计、倾向性加权的上下文处理效应估计，以及用于面板数据政策效应的预训练 transformer，而共形方面的工作则解决跨子组借用强度以及细粒度标签偏移下具有错误发现率控制的稳健共形选择。另一条主线分析交叉验证方差和更快的嵌套交叉验证，以及泛化界、充分类的无标签样本压缩、奇异贝叶斯学习、SGD 层动力学、联邦长期协方差和稳健函数回归。",
+    "terms": [
+     "heterogeneous treatment effect",
+     "conformal prediction",
+     "doubly robust",
+     "cross-validation"
+    ],
+    "paper_ids": [
+     "2612.41513",
+     "2612.41565",
+     "2612.41595",
+     "2612.41602",
+     "2612.41729",
+     "2612.41741",
+     "2612.41767",
+     "2612.41791",
+     "2612.41807",
+     "2612.41815",
+     "2612.41877",
+     "2612.41884",
+     "2612.41888",
+     "2612.41970",
+     "2612.42313",
+     "2612.42318",
+     "2612.42377",
+     "2612.42479",
+     "2612.42739",
+     "2612.42779",
+     "2612.42829",
+     "2612.42840",
+     "2612.42841",
+     "2612.42867",
+     "2612.42895",
+     "2612.42991"
+    ],
+    "count": 26,
+    "trend": {
+     "terms": [
+      "heterogeneous treatment effect",
+      "conformal prediction",
+      "doubly robust",
+      "cross-validation"
+     ],
+     "today": {
+      "n": 11,
+      "of": 328
+     },
+     "w1": {
+      "n": 23,
+      "papers": 1766,
+      "per_1k": 13.02
+     },
+     "w4": {
+      "n": 184,
+      "papers": 14614,
+      "per_1k": 12.59
+     },
+     "w12": {
+      "n": 579,
+      "papers": 45232,
+      "per_1k": 12.8
+     },
+     "label": "steady"
+    }
+   },
+   {
+    "name": "用于控制、优化和 LLM 后训练的强化学习",
+    "summary": "这些论文将强化学习应用于连续控制和机器人学、组合优化，以及通过奖励和偏好训练进行的大语言模型后训练。它们还贡献了算法和理论进展，如策略优化、分布式时间差分学习和可扩展的 RL 后训练系统。它们的不同之处在于，是强调控制综合和具身策略、优化基准和环境，还是 LLM 推理和对齐训练。",
+    "terms": [
+     "reinforcement learning",
+     "continuous control",
+     "combinatorial optimization",
+     "RL Post-Training"
+    ],
+    "paper_ids": [
+     "2612.41475",
+     "2612.41519",
+     "2612.41525",
+     "2612.41557",
+     "2612.41600",
+     "2612.41608",
+     "2612.41627",
+     "2612.41630",
+     "2612.41639",
+     "2612.41642",
+     "2612.41670",
+     "2612.41686",
+     "2612.41712",
+     "2612.41847",
+     "2612.41849",
+     "2612.41895",
+     "2612.41943",
+     "2612.41976",
+     "2612.42086",
+     "2612.42089",
+     "2612.42101",
+     "2612.42141",
+     "2612.42447",
+     "2612.42538",
+     "2612.42752"
+    ],
+    "count": 25,
+    "trend": {
+     "terms": [
+      "reinforcement learning",
+      "continuous control",
+      "combinatorial optimization",
+      "RL Post-Training"
+     ],
+     "today": {
+      "n": 30,
+      "of": 328
+     },
+     "w1": {
+      "n": 107,
+      "papers": 1766,
+      "per_1k": 60.59
+     },
+     "w4": {
+      "n": 988,
+      "papers": 14614,
+      "per_1k": 67.61
+     },
+     "w12": {
+      "n": 3169,
+      "papers": 45232,
+      "per_1k": 70.06
+     },
+     "label": "steady"
+    }
+   },
+   {
+    "name": "具身世界模型与机器人操作",
+    "summary": "这些论文为机器人操作开发具身智能体，涵盖视觉-语言-动作策略、预测动力学或未来结果的世界模型，以及用于长时域和移动任务的内存或规划框架。它们的不同之处在于，是学习动作策略、用预测的未来改进动作、使用程序化或基于代码的世界模型，还是将分层规划器与低级控制和感知协调起来。",
+    "terms": [
+     "vision-language-action",
+     "robotic manipulation",
+     "world models",
+     "long-horizon robotic manipulation"
+    ],
+    "paper_ids": [
+     "2612.41623",
+     "2612.41662",
+     "2612.41733",
+     "2612.41737",
+     "2612.41753",
+     "2612.41830",
+     "2612.41839",
+     "2612.41875",
+     "2612.41881",
+     "2612.41909",
+     "2612.41945",
+     "2612.41960",
+     "2612.41990",
+     "2612.41997",
+     "2612.42000",
+     "2612.42007",
+     "2612.42044",
+     "2612.42047",
+     "2612.42070",
+     "2612.42096",
+     "2612.42222",
+     "2612.42238",
+     "2612.42242",
+     "2612.42899",
+     "2612.42910"
+    ],
+    "count": 25,
+    "trend": {
+     "terms": [
+      "vision-language-action",
+      "robotic manipulation",
+      "world models",
+      "long-horizon robotic manipulation"
+     ],
+     "today": {
+      "n": 19,
+      "of": 328
+     },
+     "w1": {
+      "n": 120,
+      "papers": 1766,
+      "per_1k": 67.95
+     },
+     "w4": {
+      "n": 1059,
+      "papers": 14614,
+      "per_1k": 72.46
+     },
+     "w12": {
+      "n": 2853,
+      "papers": 45232,
+      "per_1k": 63.07
+     },
+     "label": "steady"
+    }
+   },
+   {
+    "name": "LLMs/VLMs 中的可解释性、基础性、偏见与公平性",
+    "summary": "这些论文通过神经元级干预、权重审计和注意力分析，考察语言和视觉-语言模型如何表示和表达基础性、社会偏见、公平性和内部机制。它们的不同之处在于审计模型内部、评估有偏见或文化基础性的判断，以及改进视觉基础或忠实的思维链监控。",
+    "terms": [
+     "visual grounding",
+     "unfaithful CoT",
+     "Gender Associations",
+     "neuron-level causal interventions"
+    ],
+    "paper_ids": [
+     "2612.41491",
+     "2612.41493",
+     "2612.41589",
+     "2612.41598",
+     "2612.41667",
+     "2612.41691",
+     "2612.41736",
+     "2612.41779",
+     "2612.41896",
+     "2612.41914",
+     "2612.41930",
+     "2612.41951",
+     "2612.41986",
+     "2612.42002",
+     "2612.42024",
+     "2612.42114",
+     "2612.42120",
+     "2612.42149",
+     "2612.42150",
+     "2612.42162"
+    ],
+    "count": 20,
+    "trend": {
+     "terms": [
+      "visual grounding",
+      "unfaithful CoT",
+      "Gender Associations",
+      "neuron-level causal interventions"
+     ],
+     "today": {
+      "n": 5,
+      "of": 328
+     },
+     "w1": {
+      "n": 10,
+      "papers": 1766,
+      "per_1k": 5.66
+     },
+     "w4": {
+      "n": 80,
+      "papers": 14614,
+      "per_1k": 5.47
+     },
+     "w12": {
+      "n": 243,
+      "papers": 45232,
+      "per_1k": 5.37
+     },
+     "label": "steady"
+    }
+   },
+   {
+    "name": "扩散与流匹配生成建模",
+    "summary": "这些论文在理论、采样效率和应用方面推进扩散与流匹配生成模型。若干工作分析噪声与干净数据预测、二阶采样，以及一步或流匹配生成的误差界，而另一些则处理扩散语言模型中的并行解码。应用驱动的工作将扩散和流匹配应用于图像风格迁移和编辑、视频生成、晶体和 3D 分子设计以及 ECG 到 PCG 合成。",
+    "terms": [
+     "flow matching",
+     "diffusion language models",
+     "diffusion models",
+     "one-step image editing"
+    ],
+    "paper_ids": [
+     "2612.41707",
+     "2612.41722",
+     "2612.41725",
+     "2612.41754",
+     "2612.41771",
+     "2612.41789",
+     "2612.41802",
+     "2612.41851",
+     "2612.41922",
+     "2612.41938",
+     "2612.41961",
+     "2612.41992",
+     "2612.42013",
+     "2612.42025",
+     "2612.42058",
+     "2612.42077",
+     "2612.42133",
+     "2612.42142",
+     "2612.42909",
+     "2612.42929"
+    ],
+    "count": 20,
+    "trend": {
+     "terms": [
+      "flow matching",
+      "diffusion language models",
+      "diffusion models",
+      "one-step image editing"
+     ],
+     "today": {
+      "n": 21,
+      "of": 328
+     },
+     "w1": {
+      "n": 75,
+      "papers": 1766,
+      "per_1k": 42.47
+     },
+     "w4": {
+      "n": 642,
+      "papers": 14614,
+      "per_1k": 43.93
+     },
+     "w12": {
+      "n": 2065,
+      "papers": 45232,
+      "per_1k": 45.65
+     },
+     "label": "steady"
+    }
+   },
+   {
+    "name": "3D/4D 重建、Gaussian Splatting、新视图合成",
+    "summary": "这些论文重建静态和动态的 3D/4D 场景并合成新视图，涵盖前馈重建、高斯泼溅以及生成式世界或资产创建。它们的不同之处在于强调几何精度和持久建图、可编辑或智能体化高斯资产，还是从单目和多视图输入进行高效视图合成。",
+    "terms": [
+     "3D Gaussian Splatting",
+     "novel view synthesis",
+     "4D reconstruction",
+     "Feed-forward 3D reconstruction"
+    ],
+    "paper_ids": [
+     "2612.41529",
+     "2612.41578",
+     "2612.41628",
+     "2612.41651",
+     "2612.41763",
+     "2612.41765",
+     "2612.41858",
+     "2612.41872",
+     "2612.41929",
+     "2612.41988",
+     "2612.42018",
+     "2612.42019",
+     "2612.42191",
+     "2612.42206",
+     "2612.42213",
+     "2612.42257",
+     "2612.42361"
+    ],
+    "count": 17,
+    "trend": {
+     "terms": [
+      "3D Gaussian Splatting",
+      "novel view synthesis",
+      "4D reconstruction",
+      "Feed-forward 3D reconstruction"
+     ],
+     "today": {
+      "n": 11,
+      "of": 328
+     },
+     "w1": {
+      "n": 29,
+      "papers": 1766,
+      "per_1k": 16.42
+     },
+     "w4": {
+      "n": 199,
+      "papers": 14614,
+      "per_1k": 13.62
+     },
+     "w12": {
+      "n": 513,
+      "papers": 45232,
+      "per_1k": 11.34
+     },
+     "label": "rising"
+    }
+   },
+   {
+    "name": "自动驾驶、无人机导航和 3D 感知",
+    "summary": "本主题的论文为在未知或退化环境中运行的自动驾驶汽车、无人机和移动机器人开发感知、定位和控制方法。工作范围包括基于信任的多无人机搜索、时间感知引导向量场、轨迹自适应 GPS 欺骗检测、受海马体启发的认知建图以及主动空中场景重建。感知方面的贡献侧重于通过时间 LiDAR-4D 雷达融合进行鲁棒 3D 目标检测、带宽高效的协作 V2X 感知、大规模多会话 LiDAR 建图和实时 LiDAR 重定位。",
+    "terms": [
+     "GPS spoofing detection",
+     "active reconstruction",
+     "4D Radar",
+     "aerial object-goal navigation"
+    ],
+    "paper_ids": [
+     "2612.41474",
+     "2612.41504",
+     "2612.41626",
+     "2612.41645",
+     "2612.41679",
+     "2612.41685",
+     "2612.41688",
+     "2612.41717",
+     "2612.41799",
+     "2612.41852",
+     "2612.41923",
+     "2612.41999",
+     "2612.42001",
+     "2612.42075",
+     "2612.42100",
+     "2612.42298"
+    ],
+    "count": 16,
+    "trend": {
+     "terms": [
+      "GPS spoofing detection",
+      "active reconstruction",
+      "4D Radar",
+      "aerial object-goal navigation"
+     ],
+     "today": {
+      "n": 5,
+      "of": 328
+     },
+     "w1": {
+      "n": 1,
+      "papers": 1766,
+      "per_1k": 0.57
+     },
+     "w4": {
+      "n": 9,
+      "papers": 14614,
+      "per_1k": 0.62
+     },
+     "w12": {
+      "n": 23,
+      "papers": 45232,
+      "per_1k": 0.51
+     },
+     "label": "steady"
+    }
+   },
+   {
+    "name": "高效 LLM 推理、推测解码与 KV 服务",
+    "summary": "这些论文针对高效 LLM 推理，涵盖推测解码、KV-cache 管理和服务一致性。一些工作降低推测解码和长上下文 KV 检索的验证与传输成本，而另一些则在协作模型之间共享缓存摘要，或在 MoE 服务中动态共享专家和 KV 内存。其他工作涉及批量无关执行和动态批处理下检测答案翻转，以及扩散模型的并行解码和 Mamba 预填充的剪枝。",
+    "terms": [
+     "speculative decoding",
+     "KV cache",
+     "batch invariance",
+     "KV retrieval"
+    ],
+    "paper_ids": [
+     "2612.41478",
+     "2612.41482",
+     "2612.41522",
+     "2612.41668",
+     "2612.41823",
+     "2612.41824",
+     "2612.41831",
+     "2612.41870",
+     "2612.41873",
+     "2612.41954",
+     "2612.41959",
+     "2612.41967",
+     "2612.41996",
+     "2612.42594",
+     "2612.42993"
+    ],
+    "count": 15,
+    "trend": {
+     "terms": [
+      "speculative decoding",
+      "KV cache",
+      "batch invariance",
+      "KV retrieval"
+     ],
+     "today": {
+      "n": 9,
+      "of": 328
+     },
+     "w1": {
+      "n": 44,
+      "papers": 1766,
+      "per_1k": 24.92
+     },
+     "w4": {
+      "n": 289,
+      "papers": 14614,
+      "per_1k": 19.78
+     },
+     "w12": {
+      "n": 797,
+      "papers": 45232,
+      "per_1k": 17.62
+     },
+     "label": "rising"
+    }
+   },
+   {
+    "name": "医学重建与临床视觉-语言 AI",
+    "summary": "这些论文为医学图像重建、分割和临床视觉-语言理解开发方法。它们涵盖基于扩散的低计数 PET 和有限角度 CT 重建、免训练全心 MRI 分割、带视觉基础的放射学报告生成，以及公平性或可解释性分析。其他工作涉及参数高效适配、手术工作流程识别以及从成像或视频进行运动建模。",
+    "terms": [
+     "Limited-angle CT Reconstruction",
+     "Low-Count PET Reconstruction",
+     "Radiology Report Generation"
+    ],
+    "paper_ids": [
+     "2612.41550",
+     "2612.41567",
+     "2612.41621",
+     "2612.41652",
+     "2612.41704",
+     "2612.41711",
+     "2612.41752",
+     "2612.41793",
+     "2612.42095",
+     "2612.42115",
+     "2612.42127",
+     "2612.42174",
+     "2612.42353",
+     "2612.42824"
+    ],
+    "count": 14,
+    "trend": {
+     "terms": [
+      "Limited-angle CT Reconstruction",
+      "Low-Count PET Reconstruction",
+      "Radiology Report Generation"
+     ],
+     "today": {
+      "n": 3,
+      "of": 328
+     },
+     "w1": {
+      "n": 2,
+      "papers": 1766,
+      "per_1k": 1.13
+     },
+     "w4": {
+      "n": 14,
+      "papers": 14614,
+      "per_1k": 0.96
+     },
+     "w12": {
+      "n": 32,
+      "papers": 45232,
+      "per_1k": 0.71
+     },
+     "label": "steady"
+    }
+   },
+   {
+    "name": "智能体安全与可信委派",
+    "summary": "这些论文考察 LLM 智能体如何受到攻击或安全地委派权限，涵盖针对双 LLM 防御的间接提示注入、带执行反馈的自适应注入，以及通过网络欺骗和运行时验证对抗的智能体网络攻击。其他工作研究可信委派和用户监督，包括编程智能体中的子智能体委派风险、授权和权限授予、具有不可信分解的因子化认知控制协议、多智能体系统中的检测器评估，以及工具调用参数验证和经过验证的共享内存。",
+    "terms": [
+     "indirect prompt injection",
+     "dual LLM",
+     "subagent delegation",
+     "factored cognition"
+    ],
+    "paper_ids": [
+     "2612.41458",
+     "2612.41462",
+     "2612.41517",
+     "2612.41579",
+     "2612.41615",
+     "2612.41719",
+     "2612.41743",
+     "2612.41797",
+     "2612.41935",
+     "2612.42034",
+     "2612.42163",
+     "2612.42216",
+     "2612.42224"
+    ],
+    "count": 13,
+    "trend": {
+     "terms": [
+      "indirect prompt injection",
+      "dual LLM",
+      "subagent delegation",
+      "factored cognition"
+     ],
+     "today": {
+      "n": 5,
+      "of": 328
+     },
+     "w1": {
+      "n": 4,
+      "papers": 1766,
+      "per_1k": 2.27
+     },
+     "w4": {
+      "n": 23,
+      "papers": 14614,
+      "per_1k": 1.57
+     },
+     "w12": {
+      "n": 63,
+      "papers": 45232,
+      "per_1k": 1.39
+     },
+     "label": "steady"
+    }
+   },
+   {
+    "name": "多语言 OCR、文字系统和低资源语言资源",
+    "summary": "这些论文为在 NLP 和 OCR 中仍然代表性不足的语言和文字系统构建资源、基准和紧凑模型。若干工作解决波斯-阿拉伯文字系统中特有的 OCR 错误，其中点混淆或错误字符会产生拼写检查器无法发现的有效但错误的单词，并发布验证器以及手工标注的真实基准，同时提供视觉-语言 OCR 模型。其他工作贡献词汇知识图谱、诗歌韵律分类器、带有泄漏感知协议的垃圾邮件检测语料库，以及考察当语言用罗马字母书写或被询问错误信息时语言模型如何退化的基准。它们的不同之处在于贡献是新数据集或基准、轻量级模型还是评估协议，涉及信德语、土耳其语、波斯语、乌尔都语、日语和突厥语族语言。",
+    "terms": [
+     "Sindhi OCR Errors",
+     "Lexical Knowledge Graph",
+     "Perso-Arabic script",
+     "low-resource language"
+    ],
+    "paper_ids": [
+     "2612.41507",
+     "2612.41526",
+     "2612.41561",
+     "2612.41708",
+     "2612.41841",
+     "2612.41890",
+     "2612.42015",
+     "2612.42031",
+     "2612.42199"
+    ],
+    "count": 9,
+    "trend": {
+     "terms": [
+      "Sindhi OCR Errors",
+      "Lexical Knowledge Graph",
+      "Perso-Arabic script",
+      "low-resource language"
+     ],
+     "today": {
+      "n": 4,
+      "of": 328
+     },
+     "w1": {
+      "n": 4,
+      "papers": 1766,
+      "per_1k": 2.27
+     },
+     "w4": {
+      "n": 29,
+      "papers": 14614,
+      "per_1k": 1.98
+     },
+     "w12": {
+      "n": 119,
+      "papers": 45232,
+      "per_1k": 2.63
+     },
+     "label": "steady"
+    }
+   },
+   {
+    "name": "编程智能体基准与评估",
+    "summary": "这些论文评估编程智能体在被要求实现开放式请求后的行为，智能体是将工作委派给子智能体还是独立工作，以及智能体在受限本地环境中的可靠性。它们还考察人类对智能体意图的审查，以及当智能体撰写的 pull request 被记录为人类工作时造成的失真。一些工作引入用于跟踪控制器设计和 3D 创建的基准，而另一些则研究开发者理解和测量中的新兴风险。",
+    "terms": [
+     "Coding Agents",
+     "subagents",
+     "pull requests",
+     "open-weight models"
+    ],
+    "paper_ids": [
+     "2612.41683",
+     "2612.41689",
+     "2612.41716",
+     "2612.41826",
+     "2612.41889",
+     "2612.41927",
+     "2612.42043"
+    ],
+    "count": 7,
+    "trend": {
+     "terms": [
+      "Coding Agents",
+      "subagents",
+      "pull requests",
+      "open-weight models"
+     ],
+     "today": {
+      "n": 11,
+      "of": 328
+     },
+     "w1": {
+      "n": 71,
+      "papers": 1766,
+      "per_1k": 40.2
+     },
+     "w4": {
+      "n": 490,
+      "papers": 14614,
+      "per_1k": 33.53
+     },
+     "w12": {
+      "n": 1355,
+      "papers": 45232,
+      "per_1k": 29.96
+     },
+     "label": "rising"
+    }
+   }
+  ],
+  "highlights": [
+   {
+    "paper_id": "2612.41522",
+    "title": "Nyx: Sub-Second Non-Interactive Homomorphic LLM Inference on a Single GPU",
+    "authors": "Sunghyeon Jo",
+    "categories": "cs.CR cs.DC cs.LG",
+    "upvotes": 0,
+    "significance": 5,
+    "theme": "Efficient LLM Inference, Speculation, and KV Serving",
+    "why": "在单个 GPU 上针对 8B 模型首次实现了亚秒级非交互同态 LLM 推理，这是私有推理领域的重大系统突破。",
+    "key_result": "我们提出了 Nyx，这是首个单 GPU、零轮 FHE 推理引擎，在未修改的 Llama-3.1-8B-Instruct 上以每客户端密钥和 128 位安全性实现了每秒超过一个 token。端到端，Nyx 在单个 NVIDIA B200 上使用客户端持有的私钥实现了 945.65ms/tok（1.057 tok/s），每客户端公开评估密钥为 7.70GB（零额外 CKKS 旋转，比 Bel-0 小 5.8 倍），并且通过零密钥开销的 17 位 LWE 输出提取，每个生成 token 为 57.2kB（比经审计的 transcript 小 146.2 倍）。",
+    "evidence": [
+     "We present Nyx , the first single-GPU, zero-round FHE inference engine to exceed one token per second on unmodified Llama-3.1-8B-Instruct with per-client keys and 128-bit security.",
+     "End-to-end, Nyx achieves 945.65ms/tok (1.057 tok/s ) on a single NVIDIA B200 with client-held secret keys, 7.70GB of per-client public evaluation keys (zero extra CKKS rotations, 5.8 smaller than Bel-0), and 57.2kB per generated token via zero-key-overhead 17-bit LWE output extraction (146.2 smaller than audited transcripts)."
+    ],
+    "text_source": "fulltext"
+   },
+   {
+    "paper_id": "2612.41595",
+    "title": "The Variance of Cross-Validation in the Proportional Regime: Exact Laws and Critical Learners",
+    "authors": "Emmanuel Pintelas",
+    "categories": "cs.LG",
+    "upvotes": 0,
+    "significance": 5,
+    "theme": "Causal Inference, Conformal Prediction, Learning Theory",
+    "why": "在比例区域中通过中心极限定理和预注册的真实数据验证推导出精确的交叉验证方差定律，从根本上纠正了标准 CV 的不确定性。",
+    "key_result": "对于具有固定惩罚项的岭回归，超额方差为 4R^2 (1- )^2/(1-s )^3，精确到 O(n^-1/2)，对 K 一致，也适用于非高斯设计；其中 R 是风险，s=(K-2)/(K-1)，并且是一个无需标签即可估计的指标。对于具有高斯数据的无惩罚绝对损失和分位数损失，该过程是临界的：在平方评估下，对于每个固定的 K，超额量在 n 趋于无穷时具有极限，并且这些极限以 K^1/3 的速度增长。",
+    "evidence": [
+     "For ridge with a fixed penalty the excess variance is 4R^2 (1- )^2/(1-s )^3 up to O(n^-1/2), uniformly in K, also for non-Gaussian designs; R is the risk, s=(K-2)/(K-1), and is an index estimated without labels.",
+     "For unpenalised absolute and quantile losses with Gaussian data the process is critical: under squared evaluation the excess has a limit as n for each fixed K, and these limits grow like K^1/3."
+    ],
+    "text_source": "fulltext"
+   },
+   {
+    "paper_id": "2612.41707",
+    "title": "The Speed--Accuracy--Diversity Trilemma in Diffusion Language Models",
+    "authors": "Rongyao Cai, Tian Zhou, Linxiao Yang et al.",
+    "categories": "cs.LG",
+    "upvotes": 0,
+    "significance": 5,
+    "theme": "Diffusion and Flow-Matching Generative Modeling",
+    "why": "首次形式化证明了扩散语言模型中的速度-准确性-多样性三难困境，统一了观察到的解码失败并产生可操作的架构准则。",
+    "key_result": "本文首次形式化证明了分解式 dLLMs 中的速度—准确性—多样性三难困境：独立并行采样会使相互竞争的解决方案发生碰撞，从而产生一个闭式容量不等式，将速度、准确性、多样性和协调性联系起来。论文报告称，未正则化的 RL 和熵惩罚自蒸馏通过剪枝多样性提高了单次 Pass@1，将 cDV@m 削减高达 57.5%，而在六个代码模型上，SE-PT 恢复了并行-串行差距的 76.5%--92.1%，并且 H-Gated 在 DiffuCoder-7B 上以 1.61 的加速比达到接近串行的准确性，并保持 95% 的基础多样性。",
+    "evidence": [
+     "We provide the first formal proof of a Speed--Accuracy--Diversity Trilemma in factorized dLLMs. Independent parallel sampling makes competing solutions collide, yielding a closed-form capacity inequality linking speed, accuracy, diversity, and coordination.",
+     "Both unregularized RL and entropy-penalized self-distillation raise single-shot Pass@1 by pruning diversity, cutting cDV@m by up to 57.5%.",
+     "With explicit boundaries across six code models, SE-PT recovers 76.5%--92.1% of the parallel--sequential gap. In free generation on DiffuCoder-7B, H-Gated reaches near-sequential accuracy at 1.61 speedup with 95% base diversity."
+    ],
+    "text_source": "fulltext"
+   },
+   {
+    "paper_id": "2612.41889",
+    "title": "Who Verifies the Agent? Agent Work Recorded as Human Inflates the Measured Effects of Coding-Agent Adoption",
+    "authors": "Elena Udrescu, Alexandru Udrescu, Ana-Maria Suduc et al.",
+    "categories": "cs.SE cs.AI",
+    "upvotes": 0,
+    "significance": 5,
+    "theme": "Coding agent benchmarks and evaluation",
+    "why": "表明被记录为人类工作的智能体工作系统性地夸大了测得的采用效应，这是针对编程智能体影响研究的关键方法论修正。",
+    "key_result": "仅排除机器人账户后，一项预注册的交错双重差分发现，采用使没有第二人参与合并的 pull request 比例提高了 3.1 个百分点。在排除公开数据集中记录的智能体 pull request 后，效应为 1.8 个百分点（95% CI [0.4, 3.1]），并且一项在新项目中注册的测试证实了该误差：1.5 个百分点，即表面上升幅度的 57%。",
+    "evidence": [
+     "With only bot accounts excluded, a registered staggered difference-in-differences finds that adoption raises the share of pull requests merged with no second person by 3.1 percentage points. Without the agent pull requests recorded in a public dataset, the effect is 1.8 points (95% CI [0.4, 3.1]).",
+     "A registered test in new projects confirms the error: 1.5 points, or 57% of the apparent rise."
+    ],
+    "text_source": "abstract"
+   },
+   {
+    "paper_id": "2612.42213",
+    "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
+    "authors": "Yuning Gong, Chenjie Cao, Tengfei Wang et al.",
+    "categories": "cs.CV",
+    "upvotes": 11,
+    "significance": 4,
+    "theme": "3D/4D Reconstruction, Gaussian Splatting, Novel View Synthesis",
+    "why": "通过将局部细节融合到一致的骨架中，从有缺陷的生成视图重建持久的 3D 高斯场景，解决了世界生成中的一个关键挑战。",
+    "key_result": "在 50 个场景上的实验表明，与对比的重建基线相比，平均视觉质量和美学分数更高，平均跟踪和流循环误差更低。消融研究支持深度对齐和学习初始化所起的作用，而目标重用相对于逐步刷新减少了恢复调用次数。",
+    "evidence": [
+     "Experiments on 50 scenes show higher mean visual-quality and aesthetic scores and lower mean tracking and flow-cycle errors than the compared reconstruction baselines. Ablation studies support the roles of depth alignment and learned initialization, while target reuse reduces restoration calls relative to per-step refresh."
+    ],
+    "text_source": "fulltext"
+   },
+   {
+    "paper_id": "2612.41890",
+    "title": "Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents",
+    "authors": "Yangzhuo Li, Yifu Chen, Shengpeng Ji et al.",
+    "categories": "eess.AS cs.AI cs.LG cs.MM cs.SD",
+    "upvotes": 2,
+    "significance": 4,
+    "theme": "Reinforcement Learning for Control, Optimization, and LLM Post-Training",
+    "why": "为实时双脑语音智能体引入了统一的数据、后训练和评估框架，并通过实时沙盒基准填补了空白。",
+    "key_result": "后训练模型显著优于其基础模型，并在 WavAgentBench 上追平前沿闭源实时语音模型，同时保持基础口语和全双工能力。在其原生测试平台上，Chronicle-Gander (RL) 在 Single-Task E2E 上将 Gander (Base) 提升了 +16.2 pp，同时在轮次级保真度、用户体验、委派和中继方面有广泛改进，在线 RL 相对于混合 SFT 带来了显著增益（附录表 ）。在双测试平台上，Chronicle-Gander (RL) 实现了 54.9% 的 Single-Task E2E 均值，追平或超越了全部六个闭源实时语音前端大脑，同时将跨平台差异缩小到 0.3 pp，而共享模型均值为 9.1 pp（图 ）。",
+    "evidence": [
+     "Post-trained models substantially outperform their base models and match frontier closed-source realtime voice models on WavAgentBench while preserving foundational spoken and full-duplex capabilities.",
+     "On its native harness, Chronicle-Gander (RL) lifts Gander (Base) by +16.2 pp on Single-Task E2E alongside broad improvements in turn-level fidelity, user experience, delegation, and relay, with online RL contributing substantial gains over mixed SFT (Appendix Table ). Across dual harnesses, Chronicle-Gander (RL) achieves a 54.9% Single-Task E2E mean, matching or surpassing all six closed-source realtime voice front-brains, while reducing cross-harness spread to 0.3 pp compared with 9.1 pp for the shared-model mean (Figure )."
+    ],
+    "text_source": "fulltext"
+   },
+   {
+    "paper_id": "2612.41491",
+    "title": "Visual Vital Neurons: A Sparse Neuron Set Maintains Visual Viability in Large Vision-Language Models",
+    "authors": "Si Chen, Jie Zhao, Jiahe Fan et al.",
+    "categories": "cs.CV cs.AI",
+    "upvotes": 0,
+    "significance": 4,
+    "theme": "Interpretability, Grounding, Bias, and Fairness in LLMs/VLMs",
+    "why": "识别出一组稀疏、跨任务一致的视觉关键神经元，抑制它们会诱发视觉失语症，从而带来实际的量化改进和机制性洞见。",
+    "key_result": "通过使用少量探针图像和神经元级因果干预，我们识别出视觉关键神经元（Visual Vital Neurons, VVNs），这是一组极其稀疏且跨任务一致的视觉编码器神经元。在 Qwen3.5-9B 中，仅抑制 110 个 VVNs 就能将 TextVQA 准确率从 85.0% 降低到 5.2%，接近 5.7% 的空白图像水平，而抑制相同数量的层匹配和模块匹配的随机神经元则使准确率保持在 84.4%。",
+    "evidence": [
+     "Using a few probe images and neuron-level causal interventions, we identify Visual Vital Neurons (VVNs), an extremely sparse and cross-task-consistent set of vision-encoder neurons.",
+     "In Qwen3.5-9B , suppressing only 110 VVNs reduces TextVQA accuracy from 85.0% to 5.2%, near the 5.7% blank-image level, whereas suppressing an equal number of layer- and module-matched random neurons leaves accuracy at 84.4%."
+    ],
+    "text_source": "fulltext"
+   },
+   {
+    "paper_id": "2612.41507",
+    "title": "When the Shape Is Right but the Dots Are Wrong: A Small Verifier and a Real Benchmark for Sindhi OCR Errors",
+    "authors": "Arsalan Kaleem, Muhammad Kaif, Kaleemullah Soomro et al.",
+    "categories": "cs.CV cs.CL cs.LG",
+    "upvotes": 0,
+    "significance": 4,
+    "theme": "Multilingual OCR, Scripts, and Low-Resource Language Resources",
+    "why": "发布了一个精心手工标注的信德语 OCR 基准和一个 7M 参数的验证器，该验证器在点错误上匹配 2B 模型，为低资源 OCR 需求提供了具体证据。",
+    "key_result": "在真实基准上，Sindhi-Jev 在所有错误上的 AUROC 达到 0.884，在点错误上达到 0.935；这以 1/280 的规模匹配了一个 2B 参数通用 OCR 验证器（0.885 和 0.879），并超越了 OCR 置信度、引擎间一致性以及纯文本检查器。",
+    "evidence": [
+     "On this benchmark Sindhi-Jev reaches AUROC 0.884 on all errors and 0.935 on dot errors.",
+     "This matches a 2B-parameter general OCR verifier (0.885 and 0.879) at 1/280 of its size, and beats OCR confidence, agreement between engines and a text-only checker, with paired confidence intervals above zero."
+    ],
+    "text_source": "fulltext"
+   }
+  ],
+  "news": [
+   {
+    "source": "Google AI",
+    "title": "6 ways to stick to your 2027 resolutions with Search",
+    "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+    "published": "2026-12-28T16:00:00Z",
+    "fetched": true,
+    "page_status": 200,
+    "page_sha": "24df6d6ba79acd36f9334e0ea864cf765466f8daead8c73fbcc062bf21b7d797",
+    "text_from": "page",
+    "text_sha": "2cfc56b2e68820829fce0f791d33e72b9b6c67835b154276d22f9c4f427ad2c9",
+    "summary": "Google published six ways Search and AI Mode can support 2027 resolutions, including connecting Google Wallet to Personal Intelligence in the U.S. (with optional Plaid account linking) to track spending, building custom training schedules in Canvas, generating meal plans with grocery lists, adding local classes to Google Calendar, and practicing languages in Google Translate. The post cites Search trends such as \"on a budget\" reaching an all-time high in 2026, \"how to be on your phone less\" searched more than ever in 2026, and \"language courses\" hitting an all-time high in January 2026."
+   },
+   {
+    "source": "AWS Machine Learning",
+    "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+    "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+    "published": "2026-12-28T18:05:17Z",
+    "fetched": true,
+    "page_status": 200,
+    "page_sha": "49b601306cef436505a8edbbb614dab5af0c4c1d9ce106c014aab5d7a0965642",
+    "text_from": "page",
+    "text_sha": "d008ff9388784dd6667e48232290e383b3edceec4f7ac870978d59f829b5db89",
+    "summary": "WEX 与 AWS Professional Services 合作，在 Amazon Bedrock AgentCore gateway 和 AgentCore identity 上构建了一个共享的 Model Context Protocol 网关，服务近 6,500 名团队成员以及 AI 智能体，请求携带 Okta 颁发的身份，并在操作用户的权限下运行。文章描述了两种经过验证的模式——一种确定性的 EC2 维护告警修复工作流，以及一种具有用户身份传播的非确定性多智能体开发工作流——并指出 WEX 在 AWS re:Invent 2025 上展示了其 ChatGTS 和 Finn 助手。"
+   },
+   {
+    "source": "AWS Machine Learning",
+    "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+    "published": "2026-12-28T17:08:11Z",
+    "fetched": true,
+    "page_status": 200,
+    "page_sha": "6cec96300188585a33f6a73da7161b86e6a3cc02fb40cdcca0be012a6b42cb1b",
+    "text_from": "page",
+    "text_sha": "bfed594410798da178fb255fd2965bcded9a31a96ce85ca0893594c8ee4eca58",
+    "summary": "AWS 宣布了 Amazon Bedrock Managed Agents for OpenAI 的预览版，该服务将 OpenAI 的 Codex harness 作为托管智能体循环在 Bedrock 上运行，同时推理和会话状态保留在 Bedrock 上，工具执行在客户自己的环境中运行。请求使用 IAM 授权，并使用 AWS Signature Version 4 签名而非 API 密钥，可以记录在 AWS CloudTrail 中，且 API 遵循 OpenAI 的 Agents API；文章用一个最初超出已批准采购订单 15% 的发票进行了说明。"
+   },
+   {
+    "source": "AWS Machine Learning",
+    "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
+    "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
+    "published": "2026-12-28T16:30:45Z",
+    "fetched": true,
+    "page_status": 200,
+    "page_sha": "973c8e023cefe435c2aa1189aa23784a994657def6678bfe661fe245ecfdcef0",
+    "text_from": "page",
+    "text_sha": "f84a55d2800b6c4759334410a85560e54f364c100b28428d61df6fe61ed38946",
+    "summary": "The post explains that foundation models on Amazon Bedrock follow a three-state lifecycle — Active, Legacy and End-of-Life — visible via the modelLifecycle field in GetFoundationModel and ListFoundationModels, with EOL dates that can differ by Region and requests failing after the date. It cites an example where GetFoundationModel on Claude 3 Haiku after its November 2026 EOL returns ResourceNotFoundException, and notes that for models launched on or after September 7, 2026 the Legacy notice period is 6 months or 45 days."
+   }
+  ]
+ },
+ "translation": {
+  "fallback": [
+   {
+    "field": "news.0.summary",
+    "reason": "numbers ['2026', '2027'] became ['1', '2026', '2027', '6']"
+   },
+   {
+    "field": "news.3.summary",
+    "reason": "numbers ['2026', '3', '45', '6', '7'] became ['11', '2026', '3', '45', '6', '7', '9']"
+   }
+  ]
+ },
+ "dropped": [
+  {
+   "where": "keyword Diffusion sampling",
+   "label": "Diffusion sampling",
+   "reason": "label not of its phrases or papers; first phrase used"
+  },
+  {
+   "where": "keyword Gaussian Splatting",
+   "sentence": "Dynamic Gaussian reconstruction, atlas-compressed semantics, and UAV viewpoint analysis improve 3D Gaussian Splatting.",
+   "reason": "a number or id not of its phrases"
+  },
+  {
+   "where": "keyword LiDAR perception and mapping",
+   "sentence": "LiDAR and 4D radar fuse for adverse-weather detection, while multi-session LiDAR mapping and SLAM handle large scenes.",
+   "reason": "a number or id not of its phrases"
+  },
+  {
+   "where": "keyword World models",
+   "sentence": "World models predict physical states, programmatic 3D dynamics, and digital-twin refinement for embodied agents.",
+   "reason": "a number or id not of its phrases"
+  }
+ ],
+ "disclosure": {
+  "en": "Generated by OPAL agents from arXiv and the listed sources. Paper ids, titles and quoted passages are checked by program against the library and the fetched pages; summaries are machine-written.",
+  "zh": "由 OPAL 的 agent 根据 arXiv 与所列来源自动生成。论文编号、标题与引文已由程序对照本地文献库和抓取的网页核对；摘要与综述由机器撰写。"
+ },
+ "usage": {
+  "calls": 65,
+  "tokens": 753660,
+  "by_model": {
+   "deepseek-v4-pro": {
+    "input": 52537,
+    "cache_hit": 147840,
+    "output": 72328
+   },
+   "deepseek-flash": {
+    "input": 261783,
+    "cache_hit": 23936,
+    "output": 195236
+   }
+  },
+  "cost_usd": 0.3376,
+  "wall_s": 2009.2
+ }
+}
